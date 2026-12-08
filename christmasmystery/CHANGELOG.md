@@ -1,9 +1,15 @@
-# V4.3 integration candidate
-- Integrated six approved backgrounds and provisional portrait crops; original media unchanged.
-- Retained V4.0 house scoring, question bank, specialties and browser narration; replaced obsolete opening/exploration rendering with script-driven Act I state flow.
-- Added letter branches, four rooms, three puzzles, Peeves rapport, physical challenge, journal, inventory, chimes and Act I cliffhanger.
-- Separate save key, checkpoint and GM assists. No Phase Two implementation.
-- V4.0 remains an unverified rollback candidate; V3 original unchanged.
-
-## V5 skeleton
-Added Act II/III continuation, four card-based puzzles, cache hunt, cooperative ritual, three endings, individual epilogue acknowledgments, persistent C07–C18, later GM assist, separate save key. Reused existing backgrounds. Later dialogue provisional; no new engine. Previous V4.3 retained separately.
+# Version history
+## V5.2 — The Complete Story
+- Integrate authorized Act I revision dialogue and stateful seal, mirror, frost, chart and participation interactions; remove automatic PLAYER speech.
+- Replace provisional Acts II–III route with all ten narrative scenes and authorized dialogue IDs. New triage, archive, procedure/consent and identity puzzles with evidence, retained answers, hints and explicit GM reveal.
+- Add negotiated letter demand, letter visibility/name distinction, Peeves callbacks, configurable cache clues and exact printable cache notes, actual confirmed participation, gated arrest/separate/release/resolve, equal ending previews/confirmation, and extra place-setting diagram.
+- Preserve V5.1 artwork and earlier approved visual composition. No final audio, final sprites, clock chamber or production animations authored.
+- New save namespace: preserve V5.1 storage without unsafe migration. Fresh playtest required. See TEST_REPORT for exact coverage.
+## V5.1 — The Illustrated Adventure
+Consolidated V5 artwork integration over the complete V5 skeleton. Three endings present, earlier narrative provisional. Historical notes in docs/previous_v51.
+## V5 — Full adventure skeleton
+First playable three-act structure, modular source, physical props, working endings.
+## V4 — Living Castle
+Act I foundations, narrative and puzzles. Exact intermediate release archive not recovered in this chat.
+## V3 — Prototype
+Exploration, sorting, initial castle mystery.

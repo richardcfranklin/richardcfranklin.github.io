@@ -1,0 +1,14 @@
+asset_id,filename,width_px,height_px,intended_scene,transparency,visual_state,replaces_placeholder,status,placement_layering
+SPR-01,characters/SPR-01_Headmaster.png,503,1385,Great Hall,RGBA alpha,welcoming gesture,Yes,Batch 1 integration candidate,Use feet as baseline; preserve aspect ratio.
+SPR-02,characters/SPR-02_Headmistress.png,533,1391,Great Hall,RGBA alpha,composed gesture,Yes,Batch 1 integration candidate,Use feet as baseline; preserve aspect ratio.
+SPR-03,characters/SPR-03_MischievousSpirit.png,709,1350,Courtyard,RGBA alpha,floating / mischievous,Yes,Batch 1 integration candidate,Float above baseline; partial alpha intentional; inspect on dark scenes.
+SPR-04,characters/SPR-04_CharmsProfessor.png,604,1159,Great Hall / Charms,RGBA alpha,enthusiastic gesture,Yes,Batch 1 integration candidate,Use feet as baseline; preserve aspect ratio.
+SPR-05,characters/SPR-05_SortingHat.png,616,973,Great Hall / Sorting,RGBA alpha,resting tilted hat,Yes,Batch 1 integration candidate,Center on alpha content; preserve aspect ratio.
+SPR-06,characters/SPR-06_PotionsMaster.png,327,575,Potions classroom,RGBA alpha,reserved arms crossed,Yes,Batch 1 integration candidate,Use feet as baseline; preserve aspect ratio.
+OWL-01,props/opening/OWL-01_WingsExtended.png,924,759,Castle exterior,RGBA alpha,flight wings extended,Yes,Artwork approved; integration testing pending,Anchor on body center; scale by wingspan; wing frames differ in silhouette and need registration.
+OWL-02,props/opening/OWL-02_WingsRaised.png,684,770,Castle exterior,RGBA alpha,flight wings raised,Yes,Artwork approved; integration testing pending,Anchor on body center; scale by wingspan; wing frames differ in silhouette and need registration.
+OWL-03,props/opening/OWL-03_Perched.png,928,542,Castle exterior,RGBA alpha,optional perch,Yes,Artwork approved; integration testing pending,Anchor on body center; scale by wingspan; wing frames differ in silhouette and need registration.
+TEST-01,placement_guides/TEST_BG-01_OwlScale.jpg,1000,1126,Castle exterior,No,static composition test,No,Non-production mockup,Not runtime tested; source backgrounds unchanged.
+TEST-02,placement_guides/TEST_BG-02_CharacterScale.jpg,1672,941,Great Hall,No,static composition test,No,Non-production mockup,Not runtime tested; source backgrounds unchanged.
+SPR-07,characters/SPR-07_MadamPince.png,429,1059,Library,RGBA alpha,stern resting full-body pose,Yes,Approved design; extracted sprite integration candidate,Feet baseline; preserve proportions; inspect fine hair and fringe edges.
+CON-07,concepts/CON-07_MadamPince_Approved.png,1448,1086,Library,No,approved character sheet,No,Approved design reference,Do not use as gameplay sprite.
