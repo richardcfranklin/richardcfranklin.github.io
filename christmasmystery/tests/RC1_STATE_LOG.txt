@@ -1,0 +1,10 @@
+3 reported passed simulated Act I
+3 destroy passed all 18 clues and ending
+10 concealed passed simulated Act I
+10 seal passed all 18 clues and ending
+6 opened passed simulated Act I
+6 repair passed all 18 clues and ending
+incorrect/incomplete answer, three hints, assist reveal + save reload, premature release/ending guards passed
+12,000 first-position-only Sortings: { E: 2969, S: 2975, W: 3003, T: 3053 }
+Procedure exact vector, wrong-row feedback, saved stable shuffle and 65,536 combinations passed
+RC1: comparison repeated/unchanged/wrong taps, hints, save/resume and GM reveal; separation wrong placement, save/resume and assist; all six potion permutations passed

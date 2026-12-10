@@ -1,0 +1,41 @@
+speaker,expression,filename,width,height,source,status
+DUMBLEDORE,whimsical,characters/DUMBLEDORE/EXP-01_whimsical.png,1024,1024,CHAR-01_Headmaster.png,source study extraction; provisional matte and registration
+DUMBLEDORE,stern,characters/DUMBLEDORE/EXP-01_stern.png,1024,1024,CHAR-01_Headmaster.png,source study extraction; provisional matte and registration
+DUMBLEDORE,thoughtful,characters/DUMBLEDORE/EXP-01_thoughtful.png,1024,1024,CHAR-01_Headmaster.png,source study extraction; provisional matte and registration
+DUMBLEDORE,neutral,characters/DUMBLEDORE/EXP-01_neutral.png,1024,1024,characters/dialogue/DC-SPR-01_Headmaster.png,existing sprite crop or new narrative atlas crop; provisional registration
+MCGONAGALL,stern,characters/MCGONAGALL/EXP-02_stern.png,1024,1024,CHAR-02_Headmistress.png,source study extraction; provisional matte and registration
+MCGONAGALL,composed,characters/MCGONAGALL/EXP-02_composed.png,1024,1024,CHAR-02_Headmistress.png,source study extraction; provisional matte and registration
+MCGONAGALL,warm,characters/MCGONAGALL/EXP-02_warm.png,1024,1024,CHAR-02_Headmistress.png,source study extraction; provisional matte and registration
+MCGONAGALL,neutral,characters/MCGONAGALL/EXP-02_neutral.png,1024,1024,characters/dialogue/DC-SPR-02_Headmistress.png,existing sprite crop or new narrative atlas crop; provisional registration
+PEEVES,mischievous,characters/PEEVES/EXP-03_mischievous.png,1024,1024,CHAR-03_MischievousSpirit.png,source study extraction; provisional matte and registration
+PEEVES,laughing,characters/PEEVES/EXP-03_laughing.png,1024,1024,CHAR-03_MischievousSpirit.png,source study extraction; provisional matte and registration
+PEEVES,scheming,characters/PEEVES/EXP-03_scheming.png,1024,1024,CHAR-03_MischievousSpirit.png,source study extraction; provisional matte and registration
+PEEVES,neutral,characters/PEEVES/EXP-03_neutral.png,1024,1024,characters/dialogue/DC-SPR-03_MischievousSpirit.png,existing sprite crop or new narrative atlas crop; provisional registration
+FLITWICK,enthusiastic,characters/FLITWICK/EXP-04_enthusiastic.png,1024,1024,CharmsProfessor_Original.png,source study extraction; provisional matte and registration
+FLITWICK,concentrating,characters/FLITWICK/EXP-04_concentrating.png,1024,1024,CharmsProfessor_Original.png,source study extraction; provisional matte and registration
+FLITWICK,surprised,characters/FLITWICK/EXP-04_surprised.png,1024,1024,CharmsProfessor_Original.png,source study extraction; provisional matte and registration
+FLITWICK,neutral,characters/FLITWICK/EXP-04_neutral.png,1024,1024,characters/dialogue/DC-SPR-04_CharmsProfessor.png,existing sprite crop or new narrative atlas crop; provisional registration
+SORTING HAT,resting,characters/SORTING_HAT/EXP-05_resting.png,1024,1024,EnchantedHat_Original.png,source study extraction; provisional matte and registration
+SORTING HAT,speaking,characters/SORTING_HAT/EXP-05_speaking.png,1024,1024,EnchantedHat_Original.png,source study extraction; provisional matte and registration
+SORTING HAT,proclaiming,characters/SORTING_HAT/EXP-05_proclaiming.png,1024,1024,EnchantedHat_Original.png,source study extraction; provisional matte and registration
+SORTING HAT,neutral,characters/SORTING_HAT/EXP-05_neutral.png,1024,1024,characters/masters/SPR-05_SortingHat.png,existing sprite crop or new narrative atlas crop; provisional registration
+SNAPE,stern,characters/SNAPE/EXP-06_stern.png,1024,1024,CHAR-06_PotionsMaster.png,source study extraction; provisional matte and registration
+SNAPE,sarcastic,characters/SNAPE/EXP-06_sarcastic.png,1024,1024,CHAR-06_PotionsMaster.png,source study extraction; provisional matte and registration
+SNAPE,concerned,characters/SNAPE/EXP-06_concerned.png,1024,1024,CHAR-06_PotionsMaster.png,source study extraction; provisional matte and registration
+SNAPE,neutral,characters/SNAPE/EXP-06_neutral.png,1024,1024,characters/dialogue/DC-SPR-06_PotionsMaster.png,existing sprite crop or new narrative atlas crop; provisional registration
+PINCE,stern,characters/PINCE/EXP-07_stern.png,1024,1024,madam_pince_the_watchful_librarian.png,source study extraction; provisional matte and registration
+PINCE,watchful,characters/PINCE/EXP-07_watchful.png,1024,1024,madam_pince_the_watchful_librarian.png,source study extraction; provisional matte and registration
+PINCE,satisfied,characters/PINCE/EXP-07_satisfied.png,1024,1024,madam_pince_the_watchful_librarian.png,source study extraction; provisional matte and registration
+PINCE,neutral,characters/PINCE/EXP-07_neutral.png,1024,1024,characters/dialogue/DC-SPR-07_MadamPince.png,existing sprite crop or new narrative atlas crop; provisional registration
+MARA,inspired,characters/MARA/EXP-08_inspired.png,1024,1024,CHAR-08_MaraVale.png,source study extraction; provisional matte and registration
+MARA,affectionate,characters/MARA/EXP-08_affectionate.png,1024,1024,CHAR-08_MaraVale.png,source study extraction; provisional matte and registration
+MARA,determined,characters/MARA/EXP-08_determined.png,1024,1024,CHAR-08_MaraVale.png,source study extraction; provisional matte and registration
+MARA,neutral,characters/MARA/EXP-08_neutral.png,1024,1024,gothic_storybook_character_sprite_sheet.png,existing sprite crop or new narrative atlas crop; provisional registration
+ELSPETH,laughing,characters/ELSPETH/EXP-09_laughing.png,1024,1024,ElspethVale_Original.png,source study extraction; provisional matte and registration
+ELSPETH,curious,characters/ELSPETH/EXP-09_curious.png,1024,1024,ElspethVale_Original.png,source study extraction; provisional matte and registration
+ELSPETH,sincere,characters/ELSPETH/EXP-09_sincere.png,1024,1024,ElspethVale_Original.png,source study extraction; provisional matte and registration
+ELSPETH,neutral,characters/ELSPETH/EXP-09_neutral.png,1024,1024,gothic_storybook_character_sprite_sheet.png,existing sprite crop or new narrative atlas crop; provisional registration
+KEEPER,indistinct,characters/KEEPER/EXP-10_indistinct.png,1024,1024,CHAR-09_Keeper.png,source study extraction; provisional matte and registration
+KEEPER,agitated,characters/KEEPER/EXP-10_agitated.png,1024,1024,CHAR-09_Keeper.png,source study extraction; provisional matte and registration
+KEEPER,reconciled,characters/KEEPER/EXP-10_reconciled.png,1024,1024,CHAR-09_Keeper.png,source study extraction; provisional matte and registration
+KEEPER,neutral,characters/KEEPER/EXP-10_neutral.png,1024,1024,gothic_storybook_character_sprite_sheet.png,existing sprite crop or new narrative atlas crop; provisional registration

@@ -1,0 +1,1127 @@
+{
+  "release": "V5.4 RC1 integration candidate",
+  "baseline": "Hogwarts_Christmas_V5.4_Directors_Cut_Hotfix.zip",
+  "asset_ids": {
+    "BG-01": "assets/v5/backgrounds/BG-01_CastleExterior.png",
+    "BG-02": "assets/v5/backgrounds/BG-02_GreatHall.png",
+    "BG-03": "assets/v5/backgrounds/BG-03_Library.png",
+    "BG-04": "assets/v5/backgrounds/BG-04_PotionsClassroom.png",
+    "BG-05": "assets/v5/backgrounds/BG-05_SnowyCourtyard.png",
+    "BG-06": "assets/v5/backgrounds/BG-06_AstronomyTower.png",
+    "CHAR-01": "assets/v5/reference_sheets/characters/CHAR-01_Headmaster.png",
+    "CHAR-02": "assets/v5/reference_sheets/characters/CHAR-02_Headmistress.png",
+    "CHAR-03": "assets/v5/reference_sheets/characters/CHAR-03_MischievousSpirit.png",
+    "CHAR-04": "assets/v5/reference_sheets/characters/CHAR-04_CharmsProfessor.png",
+    "CHAR-05": "assets/v5/reference_sheets/characters/CHAR-05_EnchantedHat.png",
+    "CHAR-06": "assets/v5/reference_sheets/characters/CHAR-06_PotionsMaster.png",
+    "CHAR-07": "assets/v5/reference_sheets/characters/CHAR-07_ElspethVale.png",
+    "CHAR-08": "assets/v5/reference_sheets/characters/CHAR-08_MaraVale.png",
+    "CHAR-09": "assets/v5/reference_sheets/characters/CHAR-09_Keeper.png",
+    "DUMBLEDORE": "assets/v5/characters/SPR-01_Headmaster.png",
+    "MCGONAGALL": "assets/v5/characters/SPR-02_Headmistress.png",
+    "PEEVES": "assets/v5/characters/SPR-03_MischievousSpirit.png",
+    "FLITWICK": "assets/v5/characters/SPR-04_CharmsProfessor.png",
+    "SORTING HAT": "assets/v5/characters/SPR-05_SortingHat.png",
+    "SNAPE": "assets/v5/characters/SPR-06_PotionsMaster.png",
+    "PROP-CACHE": "assets/props/cache.html",
+    "PINCE": "assets/v5/characters/SPR-07_MadamPince.png",
+    "MADAM PINCE": "assets/v5/characters/SPR-07_MadamPince.png",
+    "DC-HOME": "assets/rc1/backgrounds/DC-BG-01_ChristmasHome.png",
+    "DC-CLOCK": "assets/rc1/backgrounds/DC-BG-07_HiddenClockRoom.png",
+    "DC-FROZEN-HALL": "assets/rc1/backgrounds/DC-BG-02_FrozenGreatHall.png",
+    "DC-FROZEN-LIB": "assets/rc1/backgrounds/DC-BG-03_FrozenLibrary.png",
+    "DC-FROZEN-COURT": "assets/rc1/backgrounds/DC-BG-05_FrozenCourtyard.png"
+  },
+  "audio": {
+    "thirteen_bells": "assets/audio/thirteen_bells.wav",
+    "embedded_offline_copy": "js/bell-track.js",
+    "source": "Original offline modal synthesis; no field recording or external dependency"
+  },
+  "files": [
+    {
+      "path": "assets/audio/thirteen_bells.wav",
+      "sha256": "8b31dc7e11393a9d445edd533e0ecc8ab9c96c97b4f8907a81b784374fcba419",
+      "bytes": 815894
+    },
+    {
+      "path": "assets/images/academy.webp",
+      "sha256": "04d15ee129a6699918343f37a01b41513b45dc3000d35ad332630ee627e549ee",
+      "bytes": 422396
+    },
+    {
+      "path": "assets/images/alchemy.webp",
+      "sha256": "3a10a8ca545061c3beef5935b8a2d1035763a7cf99e37f3d8f1ab23ff53be2ab",
+      "bytes": 14736
+    },
+    {
+      "path": "assets/images/common-room.webp",
+      "sha256": "90e7d3d3a8a784a840709b6b026e7b271b96c2120126d1f0799902ce7b6ae381",
+      "bytes": 15410
+    },
+    {
+      "path": "assets/images/courtyard.webp",
+      "sha256": "3a82c83fbd2363ca6d9346b902817583b7c8bdbb1cb41d39ad2b6a0f642504b0",
+      "bytes": 15814
+    },
+    {
+      "path": "assets/images/gallery.webp",
+      "sha256": "1d46c724c1a01efae585b8490249c2e4f07f785ece2e35892350c2a21433deaa",
+      "bytes": 16930
+    },
+    {
+      "path": "assets/images/hat.webp",
+      "sha256": "4a335bc4be6680976782b8c8c219a57df1d4e1003cdb26ba867f213fc43d65f6",
+      "bytes": 62810
+    },
+    {
+      "path": "assets/images/headmaster-and-deputy.webp",
+      "sha256": "6932694024e303e5d6bd43c4a3007642798e47061ccd63651c0ab8c61a79ca22",
+      "bytes": 128194
+    },
+    {
+      "path": "assets/images/library.webp",
+      "sha256": "41fa7701a96824bfc1d09c1ebe9b846a62250b593fa89f921ae1ec57950fa255",
+      "bytes": 16662
+    },
+    {
+      "path": "assets/images/observatory.webp",
+      "sha256": "3f39f1d87f6cb2d8153513d2f0b35450ba5098ea4c081cfef18247c48a5e6032",
+      "bytes": 17264
+    },
+    {
+      "path": "assets/manifest.json",
+      "sha256": "2208acb0b678b52737aee865e84ca1807e4e5a909ffea7b72015cf2536d5c5c3",
+      "bytes": 1608
+    },
+    {
+      "path": "assets/props/cache.html",
+      "sha256": "ca86bd2bece36f099b57b273f4b5810fd4eae828773526867b90c43149681257",
+      "bytes": 1454
+    },
+    {
+      "path": "assets/props/invitations.html",
+      "sha256": "48472deeada5e04d3bd04f73cd2fb4f69242aea77b6c42b3865b02da6eec29e1",
+      "bytes": 1703
+    },
+    {
+      "path": "assets/rc1/RC1_preview.jpg",
+      "sha256": "54cacd2137040338ff48881eec102edbbdb7c7463ed5d16ebc89af1510f7d8d5",
+      "bytes": 249124
+    },
+    {
+      "path": "assets/rc1/README.md",
+      "sha256": "88cc10f1225cfe8b87370cedf850804c2e134dcfdf37e21dfe8852e5cb042642",
+      "bytes": 2355
+    },
+    {
+      "path": "assets/rc1/asset_manifest.csv",
+      "sha256": "38271fc8a2129e748887bbde7ce0e357a06e811a0c7eb39f2076fde7756bdc38",
+      "bytes": 22454
+    },
+    {
+      "path": "assets/rc1/backgrounds/DC-BG-01_ChristmasHome.png",
+      "sha256": "c2a3cafbd8a81522a822d15a2aa561f9388330f87327bdd780c02ccdc71fd946",
+      "bytes": 4312094
+    },
+    {
+      "path": "assets/rc1/backgrounds/DC-BG-02_FrozenGreatHall.png",
+      "sha256": "bdad2de74e8c045532b3c3e1a20cf3260aebac49a33adfb5b641ca9c1152ac86",
+      "bytes": 3101019
+    },
+    {
+      "path": "assets/rc1/backgrounds/DC-BG-03_FrozenLibrary.png",
+      "sha256": "b2fb3a47d74c8490559260ab57c8b5a1b8b40c33417191315932f8c9f468756b",
+      "bytes": 3409412
+    },
+    {
+      "path": "assets/rc1/backgrounds/DC-BG-05_FrozenCourtyard.png",
+      "sha256": "e74d928288ad668ebee3af53669ae0338ae68aa958703e0a326373301dbb76dd",
+      "bytes": 3927999
+    },
+    {
+      "path": "assets/rc1/backgrounds/DC-BG-07_HiddenClockRoom.png",
+      "sha256": "fb23e83a37722dac1b27ea8b7bdf4b64b2a0514b9135b83f7791bc2220fd86e0",
+      "bytes": 3826078
+    },
+    {
+      "path": "assets/rc1/branding/DC-CREST.png",
+      "sha256": "b21b9107d92de9120b4ec7dd49ff5bee5f0693a0a168102458eb0f9e26a2d0f3",
+      "bytes": 3280612
+    },
+    {
+      "path": "assets/rc1/characters/new/DC-SPR-08_MaraDialogue.png",
+      "sha256": "b5a24d85635345ab74ce62789f59c77b761c875dce0289694140f8d5f80d117a",
+      "bytes": 309390
+    },
+    {
+      "path": "assets/rc1/characters/new/DC-SPR-08_MaraFull.png",
+      "sha256": "977d08259f4c26d5dc36beec8217c0057cabff280a59005aa1d03b7d285c899f",
+      "bytes": 264595
+    },
+    {
+      "path": "assets/rc1/characters/new/DC-SPR-09_ElspethDialogue.png",
+      "sha256": "7a04b76683724349b6cfdd5ee606991575838638c54f08f3b594e17533a3dd47",
+      "bytes": 305715
+    },
+    {
+      "path": "assets/rc1/characters/new/DC-SPR-09_ElspethFull.png",
+      "sha256": "1c4909719d48e94cd3eeb0d3ca0f6483e1a0726017159c2b98084c0f7f452c86",
+      "bytes": 264103
+    },
+    {
+      "path": "assets/rc1/characters/new/DC-SPR-10_KeeperReaching.png",
+      "sha256": "9321c87f3aebc6ffa4373f89f0dd7d6fcc22f7ebc303e2f3d58f2df912bec594",
+      "bytes": 437941
+    },
+    {
+      "path": "assets/rc1/characters/new/DC-SPR-10_KeeperShade.png",
+      "sha256": "cb51c6716cadbf25d41c601810567181b89c3e04903aeaafd16f51c34f33646a",
+      "bytes": 369042
+    },
+    {
+      "path": "assets/rc1/expressions/README.md",
+      "sha256": "5942b603653bd927f23ccc1243164299671ac6e2d141d10bb756fc3a40a62202",
+      "bytes": 1257
+    },
+    {
+      "path": "assets/rc1/expressions/asset_manifest.csv",
+      "sha256": "ca85f0e8252f72c2e7a27267ae2f56ee5f3b864a68a1d85446d9e116f955db5d",
+      "bytes": 6557
+    },
+    {
+      "path": "assets/rc1/expressions/characters/DUMBLEDORE/EXP-01_neutral.png",
+      "sha256": "4709b71ab92552cf649f4a7f199c794d10ec8c3d8512b4343878d580d7b7e11f",
+      "bytes": 627871
+    },
+    {
+      "path": "assets/rc1/expressions/characters/DUMBLEDORE/EXP-01_stern.png",
+      "sha256": "99643f4130c36a63b4da522faa8cfb7116023d3edf0ea24dd0afd97844aa27e4",
+      "bytes": 785185
+    },
+    {
+      "path": "assets/rc1/expressions/characters/DUMBLEDORE/EXP-01_thoughtful.png",
+      "sha256": "ad973cee860fb7a603578d03ace1b55e1c8e539f99154d7de9917fa77ef9f6a9",
+      "bytes": 805557
+    },
+    {
+      "path": "assets/rc1/expressions/characters/DUMBLEDORE/EXP-01_whimsical.png",
+      "sha256": "67743069e68c829491be1c39418a9dabec7ff43bab18f6e4d8c84b82aa00404e",
+      "bytes": 757674
+    },
+    {
+      "path": "assets/rc1/expressions/characters/ELSPETH/EXP-09_curious.png",
+      "sha256": "b2d2687d8042c80e100680f4ec88c9ce5c93175549a91f5895d41c693d3758f2",
+      "bytes": 938968
+    },
+    {
+      "path": "assets/rc1/expressions/characters/ELSPETH/EXP-09_laughing.png",
+      "sha256": "aff96dc7c012b874036964689018032acb15f14b71f05671f1d101e01b2e3dee",
+      "bytes": 943859
+    },
+    {
+      "path": "assets/rc1/expressions/characters/ELSPETH/EXP-09_neutral.png",
+      "sha256": "772a30aa3ee553e6fb63304c5fe2263e8ee3495efe9ed7d1487adf5f540c2cf8",
+      "bytes": 790203
+    },
+    {
+      "path": "assets/rc1/expressions/characters/ELSPETH/EXP-09_sincere.png",
+      "sha256": "c9c33bf62fe654ad2fc183d778411c5e3145cce51e66224a16e4354cdfc50414",
+      "bytes": 972812
+    },
+    {
+      "path": "assets/rc1/expressions/characters/FLITWICK/EXP-04_concentrating.png",
+      "sha256": "81d61b8313c09dbf473e3c14693211db7b40ed172e735f2795f86ea966965bed",
+      "bytes": 793221
+    },
+    {
+      "path": "assets/rc1/expressions/characters/FLITWICK/EXP-04_enthusiastic.png",
+      "sha256": "f004100fb34fc73ade8771185f632775c41b13c1d6ceb44bfdafe3faa1573241",
+      "bytes": 868807
+    },
+    {
+      "path": "assets/rc1/expressions/characters/FLITWICK/EXP-04_neutral.png",
+      "sha256": "bd4fdc5f46e992d7b40a45fe3c816e4b22b0b0c8c1d8ecdb8ca983846c22016a",
+      "bytes": 865814
+    },
+    {
+      "path": "assets/rc1/expressions/characters/FLITWICK/EXP-04_surprised.png",
+      "sha256": "1fe3ca2dc8d8972e8af30d11d1ffad012e9fb598849707b7a2e5c5c4bd078e39",
+      "bytes": 956502
+    },
+    {
+      "path": "assets/rc1/expressions/characters/KEEPER/EXP-10_agitated.png",
+      "sha256": "eb9bce7e1331ffe10684b911daaeed6a49e9b2d005245ff39ab8efa126c97d2d",
+      "bytes": 825499
+    },
+    {
+      "path": "assets/rc1/expressions/characters/KEEPER/EXP-10_indistinct.png",
+      "sha256": "a95a107069a9e3dda5cbc2c0283ce70e6b2c74f5411244c031d3aadfefa1ae8a",
+      "bytes": 826128
+    },
+    {
+      "path": "assets/rc1/expressions/characters/KEEPER/EXP-10_neutral.png",
+      "sha256": "e4431bb017c68c83b5684ddbd90c65903dfb27842c5dd6de5cbaafd05ea9fc42",
+      "bytes": 683085
+    },
+    {
+      "path": "assets/rc1/expressions/characters/KEEPER/EXP-10_reconciled.png",
+      "sha256": "307484e73ed4d4b5a80148bf75f1688ab4fec8e67aaf8751f7330367c53f6af2",
+      "bytes": 956191
+    },
+    {
+      "path": "assets/rc1/expressions/characters/MARA/EXP-08_affectionate.png",
+      "sha256": "46de69e5ac9627ecdf3decfe94cab3947b0736ca0cf43c739f576d9e3c5bc141",
+      "bytes": 1152564
+    },
+    {
+      "path": "assets/rc1/expressions/characters/MARA/EXP-08_determined.png",
+      "sha256": "19437109b506eaa46497cc0faa5e86e3b3d15d7424fec2b919f80f561a1e0210",
+      "bytes": 1195011
+    },
+    {
+      "path": "assets/rc1/expressions/characters/MARA/EXP-08_inspired.png",
+      "sha256": "756e56683b6d1a5597ee52630709c1e1d6d82d7138cebfc44d437b3316d72b6b",
+      "bytes": 948128
+    },
+    {
+      "path": "assets/rc1/expressions/characters/MARA/EXP-08_neutral.png",
+      "sha256": "5e07f691c4033d3bf65dede291df9b4a7bb6971ff0a46767712c0d8fbec9f72b",
+      "bytes": 662143
+    },
+    {
+      "path": "assets/rc1/expressions/characters/MCGONAGALL/EXP-02_composed.png",
+      "sha256": "51d02a44beb729fcaef7bc0a99f2699b677c791477f148223541c2d48455b4dd",
+      "bytes": 804909
+    },
+    {
+      "path": "assets/rc1/expressions/characters/MCGONAGALL/EXP-02_neutral.png",
+      "sha256": "3c69790bd98508924788c374bc40713d8affdf0632453bb158636e02107dcc26",
+      "bytes": 679135
+    },
+    {
+      "path": "assets/rc1/expressions/characters/MCGONAGALL/EXP-02_stern.png",
+      "sha256": "c834974eb470b3997cb23766586472b5f6f8e42f899251cdac06a254b51b1c15",
+      "bytes": 724638
+    },
+    {
+      "path": "assets/rc1/expressions/characters/MCGONAGALL/EXP-02_warm.png",
+      "sha256": "b01f4e6ff45fa71d49dbb28565f26396ea671662f1b157b3625b9870e04f071d",
+      "bytes": 666346
+    },
+    {
+      "path": "assets/rc1/expressions/characters/PEEVES/EXP-03_laughing.png",
+      "sha256": "c37e090c95385f04edc3d4a73b13f01f81de57d0cc2fc0d941092af43b14174f",
+      "bytes": 901254
+    },
+    {
+      "path": "assets/rc1/expressions/characters/PEEVES/EXP-03_mischievous.png",
+      "sha256": "688d42e5a88ccc128ecb453bf1ff978c1d7a631529b88eeaff12ef0722c4938d",
+      "bytes": 953478
+    },
+    {
+      "path": "assets/rc1/expressions/characters/PEEVES/EXP-03_neutral.png",
+      "sha256": "9d83c7b58afafb88eeeb44071fd01560b9792b636973a77978d3eb8eb7295b8f",
+      "bytes": 771601
+    },
+    {
+      "path": "assets/rc1/expressions/characters/PEEVES/EXP-03_scheming.png",
+      "sha256": "dfa85925392bbaa2510d19a093ceb4829a452299d65b2f020a6958458d245814",
+      "bytes": 946644
+    },
+    {
+      "path": "assets/rc1/expressions/characters/PINCE/EXP-07_neutral.png",
+      "sha256": "2e7aa9f7faa654dc62be56a45852fc567e51007af468289b25c67c13af831c8d",
+      "bytes": 783947
+    },
+    {
+      "path": "assets/rc1/expressions/characters/PINCE/EXP-07_satisfied.png",
+      "sha256": "c1ec28d6f6159fe874e51c16fd259951fff6f12f7520aef2d2fc30b8ce13db53",
+      "bytes": 974181
+    },
+    {
+      "path": "assets/rc1/expressions/characters/PINCE/EXP-07_stern.png",
+      "sha256": "0df4c01667a414ac45f218949835d8d10ff4426d567bf23836fa48e7c8ec0edc",
+      "bytes": 983072
+    },
+    {
+      "path": "assets/rc1/expressions/characters/PINCE/EXP-07_watchful.png",
+      "sha256": "08bf8c15d1ac5a18f02db62065e277dec9349f29d85cb092586e967a9d8b4a7c",
+      "bytes": 1021697
+    },
+    {
+      "path": "assets/rc1/expressions/characters/SNAPE/EXP-06_concerned.png",
+      "sha256": "55ff6282e25ab9b1afd8e66e1a872635aef571212df28fe93b17efaa1df2a26f",
+      "bytes": 877159
+    },
+    {
+      "path": "assets/rc1/expressions/characters/SNAPE/EXP-06_neutral.png",
+      "sha256": "eb1dd97a2647287c4a913f1f2f512be8d70b4ada1d1d966b9a21cfb85fa65f37",
+      "bytes": 693037
+    },
+    {
+      "path": "assets/rc1/expressions/characters/SNAPE/EXP-06_sarcastic.png",
+      "sha256": "b192128c27c70c0ce416fd0c8128240d316caa071db688007f08dbd35c8b94a3",
+      "bytes": 720211
+    },
+    {
+      "path": "assets/rc1/expressions/characters/SNAPE/EXP-06_stern.png",
+      "sha256": "6358074d4fa65038ae931526a9ba8dce07a6d0f09e06cdfa46fe9e9481934e36",
+      "bytes": 760979
+    },
+    {
+      "path": "assets/rc1/expressions/characters/SORTING_HAT/EXP-05_neutral.png",
+      "sha256": "c90005a3f066b8e9f72321a778cb41d97e5a1ed406e4b3af6e6cd3c9dd77da97",
+      "bytes": 529163
+    },
+    {
+      "path": "assets/rc1/expressions/characters/SORTING_HAT/EXP-05_proclaiming.png",
+      "sha256": "9b54d89bf02fdea6155c8cd9c8b96ba373667515b0c5dd29c08daaae1c599422",
+      "bytes": 834923
+    },
+    {
+      "path": "assets/rc1/expressions/characters/SORTING_HAT/EXP-05_resting.png",
+      "sha256": "5363228d584eae9dafb227aa9efbb65516ba7dd52743f8f321a4f94a5878a971",
+      "bytes": 622039
+    },
+    {
+      "path": "assets/rc1/expressions/characters/SORTING_HAT/EXP-05_speaking.png",
+      "sha256": "d8ece3d12d883014b6f3ec3e3bed2bb64e94d310d4d20ce0f3c0550cc17addc6",
+      "bytes": 629934
+    },
+    {
+      "path": "assets/rc1/expressions/expression_map.csv",
+      "sha256": "1bdf211d6b03cc220121aedcd9124c5142d07b3216d9014f2dd5578bae1cb555",
+      "bytes": 40176
+    },
+    {
+      "path": "assets/rc1/expressions/expression_map.json",
+      "sha256": "0687a6ea54a8ab6715e90bd68a02961f1c698cfd217917229309cf4ac15a2200",
+      "bytes": 33946
+    },
+    {
+      "path": "assets/rc1/expressions/preview_contact_sheet.jpg",
+      "sha256": "dd5e784212043aa9d87edd9cb982fa73b09e90dba897d4091d4df56e524b6aa8",
+      "bytes": 396307
+    },
+    {
+      "path": "assets/rc1/memories/DC-MEM-01_SistersChristmas.png",
+      "sha256": "c267d55715b0f3afd728cf116a60ea513225f86e3460532ecbacd5d5098bd3e7",
+      "bytes": 3723733
+    },
+    {
+      "path": "assets/rc1/prior_increment/README.md",
+      "sha256": "c2813ea56acbb4f3e72651446342945f593c3b329fea6614929992a14c9d3cfc",
+      "bytes": 1541
+    },
+    {
+      "path": "assets/rc1/prior_increment/animation/owl/DC-OWL-01_Extended.png",
+      "sha256": "7f7e1d003e0947eb10d3c790cf840d33f1566d2220bf8a9ea879e33ca53da006",
+      "bytes": 348845
+    },
+    {
+      "path": "assets/rc1/prior_increment/animation/owl/DC-OWL-02_Raised.png",
+      "sha256": "560406d6d1638301991771fce3c2a26096a9951dc357062c115f3b029d5435e0",
+      "bytes": 337766
+    },
+    {
+      "path": "assets/rc1/prior_increment/animation/owl/DC-OWL-03_Lowered.png",
+      "sha256": "de70c0bfee4c4e85dae0bbb9f5d7d513a59db9aa8274e5caa9fde0532ab1f7d7",
+      "bytes": 198912
+    },
+    {
+      "path": "assets/rc1/prior_increment/animation/owl/DC-OWL-04_Perched.png",
+      "sha256": "a07767b87dad25e4385b03779cc4edb0c87d744821d1cbeda78fbfaeeded54f8",
+      "bytes": 151507
+    },
+    {
+      "path": "assets/rc1/prior_increment/asset_manifest.csv",
+      "sha256": "0782822eb2c726b80a822893485d9b9eba878a898a5c5d9834268e90b12c8e4f",
+      "bytes": 4720
+    },
+    {
+      "path": "assets/rc1/prior_increment/characters/dialogue/DC-SPR-01_Headmaster.png",
+      "sha256": "1fd73d988f6ccb31caf30d99c45fc921977bd7923fc9b15308ab8123f2c3be85",
+      "bytes": 417251
+    },
+    {
+      "path": "assets/rc1/prior_increment/characters/dialogue/DC-SPR-02_Headmistress.png",
+      "sha256": "b329e4a1a37ae72163c7cf4b706a685b3ab212554d07ee94d62de296630d1e43",
+      "bytes": 415590
+    },
+    {
+      "path": "assets/rc1/prior_increment/characters/dialogue/DC-SPR-03_MischievousSpirit.png",
+      "sha256": "ba7e82ffd874490691f0a95fd3ff9af43c6edbda5b073c35445df1a0c3e224fd",
+      "bytes": 481628
+    },
+    {
+      "path": "assets/rc1/prior_increment/characters/dialogue/DC-SPR-04_CharmsProfessor.png",
+      "sha256": "045e9b721f35b17b800dd8b3dc702062c04378518b24e34145401fdfff06b9ae",
+      "bytes": 596388
+    },
+    {
+      "path": "assets/rc1/prior_increment/characters/dialogue/DC-SPR-06_PotionsMaster.png",
+      "sha256": "196aa9ab423b44647ef673bf79b3b9ace285f7127a1d3e9406f5872d4682b396",
+      "bytes": 122426
+    },
+    {
+      "path": "assets/rc1/prior_increment/characters/dialogue/DC-SPR-07_MadamPince.png",
+      "sha256": "629950cfa053da89274710191dc5c05b9a387fbafddf1930be1340b2cf7074fc",
+      "bytes": 533711
+    },
+    {
+      "path": "assets/rc1/prior_increment/characters/masters/SPR-01_Headmaster.png",
+      "sha256": "e720043a65d34cea379a07aac9aadcff0cc83142541cc4990fa11ca57826fe6f",
+      "bytes": 787781
+    },
+    {
+      "path": "assets/rc1/prior_increment/characters/masters/SPR-02_Headmistress.png",
+      "sha256": "913f05bf816bea688120679cbc8081162927732a9e992a8baeaea6a90142d2a5",
+      "bytes": 871895
+    },
+    {
+      "path": "assets/rc1/prior_increment/characters/masters/SPR-03_MischievousSpirit.png",
+      "sha256": "6b48d1e378b305157314f436e9a8841a0f8ea3b5e21c1cfe5a924df138c4b07a",
+      "bytes": 720158
+    },
+    {
+      "path": "assets/rc1/prior_increment/characters/masters/SPR-04_CharmsProfessor.png",
+      "sha256": "6f842cf8925669b9f6237f94dc546187c20c08af8c61ef9348895bf0f3e4092c",
+      "bytes": 949651
+    },
+    {
+      "path": "assets/rc1/prior_increment/characters/masters/SPR-05_SortingHat.png",
+      "sha256": "2a1f07c730489b0a33056c86dc32245658f2b38b285c512cb4081a06608b4ecf",
+      "bytes": 581594
+    },
+    {
+      "path": "assets/rc1/prior_increment/characters/masters/SPR-06_PotionsMaster.png",
+      "sha256": "5f18be641de4ac831e4b05c29416968f6327a30887db1d9b8d09b65381778c9f",
+      "bytes": 253179
+    },
+    {
+      "path": "assets/rc1/prior_increment/characters/masters/SPR-07_MadamPince.png",
+      "sha256": "15084a4b599d7b7b18ae71d759d06669b8ba149f3b60d1f679de55f2cd14ffd6",
+      "bytes": 978737
+    },
+    {
+      "path": "assets/rc1/prior_increment/preview_contact_sheet.jpg",
+      "sha256": "f3508619a26436bb122eaac3d52cda2f984cbb5c5dd33f5b933b1fef9d067297",
+      "bytes": 131563
+    },
+    {
+      "path": "assets/rc1/prior_increment/props/letters/CLK-05_CanonicalEmblem.png",
+      "sha256": "519a85ff3ef74f31c543aae55cdba660758b2a2b59d4bcfe7a1abdbfd5c28db3",
+      "bytes": 15826
+    },
+    {
+      "path": "assets/rc1/prior_increment/reference_only/CLK-03_Seal_Draft.png",
+      "sha256": "67dfa137c1e67f3230d5b50a9d90f378b7f57a4a517acfce69a44a6b0a7959e2",
+      "bytes": 159721
+    },
+    {
+      "path": "assets/rc1/prior_increment/reference_only/CLK-04_Envelope_Draft.png",
+      "sha256": "6696515ff4b75cc4dfd6d42bcbcf40429013f164b80116fea177d9f2e8197b2a",
+      "bytes": 218567
+    },
+    {
+      "path": "assets/rc1/props/general/DC-PROP-Armor.png",
+      "sha256": "e07ee0debcb419c3c3e9f65b62dc757a9a5349ddaa8cb7b1d4b7e1ee7fc4a42f",
+      "bytes": 794155
+    },
+    {
+      "path": "assets/rc1/props/general/DC-PROP-Feather.png",
+      "sha256": "03d12e08b6b72b9e02438bb9ac36b1226a9993771df7dc3c917996bf4e1e1a21",
+      "bytes": 277818
+    },
+    {
+      "path": "assets/rc1/props/general/DC-PROP-HatStool_Draft.png",
+      "sha256": "f5a424990fc8a1d2e6f2e8cb130c6d7ce4f3633c38358d11bd628a02e97ded51",
+      "bytes": 432974
+    },
+    {
+      "path": "assets/rc1/props/general/DC-PROP-SortingSetup.png",
+      "sha256": "2a4c3b357d93711be4af2e260d0f6a30064c5e68575126198056bc55d607f928",
+      "bytes": 346793
+    },
+    {
+      "path": "assets/rc1/props/general/DC-PROP-Stool.png",
+      "sha256": "25b4a22df1d17e2b5b7e42fe2a262c3c2b8f7f8d3dda0ee854517370f5445fca",
+      "bytes": 230936
+    },
+    {
+      "path": "assets/rc1/props/letters/DC-LETTER-ExtraEnvelope.png",
+      "sha256": "f8440b9affd19b415e452e8448f407dba94df83bb02428570ddc116cac299010",
+      "bytes": 496416
+    },
+    {
+      "path": "assets/rc1/props/letters/DC-LETTER-Glow.png",
+      "sha256": "6dc8af33016c23c3c12484b5bab995bd9fa570fc764ae44f17f07f2e8c67194b",
+      "bytes": 294337
+    },
+    {
+      "path": "assets/rc1/props/letters/DC-LETTER-Invitation.png",
+      "sha256": "9061099ae215fedfb887595e63d7001c6095bb1437ec802c83679fdb5c13e33c",
+      "bytes": 598397
+    },
+    {
+      "path": "assets/rc1/props/letters/DC-LETTER-NormalEnvelope.png",
+      "sha256": "e4e6681f9541dffc4140285e1d9f690bbe8cc96782007747546e08c76bffcb67",
+      "bytes": 315369
+    },
+    {
+      "path": "assets/rc1/props/letters/DC-LETTER-OpenedLetter.png",
+      "sha256": "c1cc4ce3954fbd9ffafc27f35b015c32497fe7834d9d2db5a568d3d3630d2ef0",
+      "bytes": 593571
+    },
+    {
+      "path": "assets/rc1/props/letters/DC-SEAL-01_Closeup.png",
+      "sha256": "bf62d0f160e53ecbd0496882dc941b0b97be96d39e7ff9f22ef9ba8d0b743134",
+      "bytes": 3783711
+    },
+    {
+      "path": "assets/rc1/props/letters/DC-SEAL-02_Isolated.png",
+      "sha256": "921ccd9f783b7031b26152f98fa78c3cb8e1dd2aae92292166da3196567d2a6e",
+      "bytes": 2537965
+    },
+    {
+      "path": "assets/rc1/reference_only/a_detailed_illustration_sheet_on_a_transparent_che.png",
+      "sha256": "5b7d20f12884c86b0cfd529fc60e803008d8982545f5245805827c6bb1045e3e",
+      "bytes": 2859802
+    },
+    {
+      "path": "assets/rc1/reference_only/a_transparent_background_png_asset_sheet_no_backg.png",
+      "sha256": "f1d19666c75ca41355accba8b614b1b89f9855c3773f43cc77db3d5821a03f93",
+      "bytes": 2674921
+    },
+    {
+      "path": "assets/rc1/reference_only/gothic_13_hour_clock_stationery_set.png",
+      "sha256": "c71f5261e7af91f061195302bc1112fbcfc55333173e3a80507f9061a725196d",
+      "bytes": 2544792
+    },
+    {
+      "path": "assets/rc1/reference_only/gothic_sorting_stool_and_enchanted_armor.png",
+      "sha256": "e5fdcab29deb5b8ebe70e83969f69458cbcbc8fd1c043f246081719418eb3948",
+      "bytes": 1916311
+    },
+    {
+      "path": "assets/rc1/reference_only/gothic_storybook_character_sprite_sheet.png",
+      "sha256": "e8cfc7c42b387ee401930d16e365ee53698d3490e7d1d7d700906f92a0b8d5cc",
+      "bytes": 2178162
+    },
+    {
+      "path": "assets/runtime/ELSPETH.png",
+      "sha256": "c9c89e042115966033815ce6b313b9cb16fc24cbfa1d07b99825d1c2d5affa86",
+      "bytes": 126990
+    },
+    {
+      "path": "assets/runtime/KEEPER.png",
+      "sha256": "adc7b076124a54f110534e5346bf55e799c052984f9ed2944ecaa75141152644",
+      "bytes": 638240
+    },
+    {
+      "path": "assets/runtime/MARA.png",
+      "sha256": "0fbc1145efb0d23a1a8ec8da05d8988ec440ce7032d888bdca383d4c698785ab",
+      "bytes": 520057
+    },
+    {
+      "path": "assets/runtime/library-candle-mask.png",
+      "sha256": "d3e8291339b692d5de7f1848be7bd8c537a2d7447e53635ff537c51479526d0b",
+      "bytes": 3562
+    },
+    {
+      "path": "assets/v5/README.md",
+      "sha256": "c5c4e6a1a3417c9de5d3f74e890306b2b5566af1a287846329108b4ffb437cf0",
+      "bytes": 3056
+    },
+    {
+      "path": "assets/v5/animation/owl/OWL-V5-01_Extended.png",
+      "sha256": "19c5b9ca413ea2cfc37b97d2988fad6dd4820205b8122226309e31bc6b190435",
+      "bytes": 369132
+    },
+    {
+      "path": "assets/v5/animation/owl/OWL-V5-02_Raised.png",
+      "sha256": "0fbae798e21e0d97b45dcff0fbeaa88faca78ecb8661525526bd13e8a0d6ae65",
+      "bytes": 358966
+    },
+    {
+      "path": "assets/v5/animation/owl/OWL-V5-03_Lowered.png",
+      "sha256": "58a34670f6ee80716a7754fb8b1922b3eb1d8f2fea41a2b27bfe16522ad5a756",
+      "bytes": 171785
+    },
+    {
+      "path": "assets/v5/animation/owl/OWL-V5-04_Perched.png",
+      "sha256": "a07767b87dad25e4385b03779cc4edb0c87d744821d1cbeda78fbfaeeded54f8",
+      "bytes": 151507
+    },
+    {
+      "path": "assets/v5/asset_manifest.csv",
+      "sha256": "9a5e7009cdfea6c270272ba94c1d04d9be2e9e62c4692c1ee1170c56680bb299",
+      "bytes": 14528
+    },
+    {
+      "path": "assets/v5/backgrounds/BG-01_CastleExterior.png",
+      "sha256": "3b859fd0e41630d461bbd1d0a2610040e95e8cca48de2d93a32f0edbde0fee5d",
+      "bytes": 3752184
+    },
+    {
+      "path": "assets/v5/backgrounds/BG-02_GreatHall.png",
+      "sha256": "8831ae6abc27b8e474c3ebb4a816869572912466de19faae9d99ad5e8f34784d",
+      "bytes": 3520483
+    },
+    {
+      "path": "assets/v5/backgrounds/BG-03_Library.png",
+      "sha256": "1810eb20598bfd3f13fcb8ee9da578faf4fc90a51e15244fbe4e8e5433431a3a",
+      "bytes": 3432147
+    },
+    {
+      "path": "assets/v5/backgrounds/BG-04_PotionsClassroom.png",
+      "sha256": "da87913ceaa3e8b06aebe3757eb9b20a6fb4bccd4ce7772a49371c554a9f40b2",
+      "bytes": 3523560
+    },
+    {
+      "path": "assets/v5/backgrounds/BG-05_SnowyCourtyard.png",
+      "sha256": "522bdf2411bf87bb06ec007168a261a247b75620d12cb9dbf65d15420009807a",
+      "bytes": 3690122
+    },
+    {
+      "path": "assets/v5/backgrounds/BG-06_AstronomyTower.png",
+      "sha256": "dd00135c863107e97877151e7536d971de51a8ad59d69b92ea85e0764bed8f2e",
+      "bytes": 3684667
+    },
+    {
+      "path": "assets/v5/characters/SPR-01_Headmaster.png",
+      "sha256": "e720043a65d34cea379a07aac9aadcff0cc83142541cc4990fa11ca57826fe6f",
+      "bytes": 787781
+    },
+    {
+      "path": "assets/v5/characters/SPR-02_Headmistress.png",
+      "sha256": "913f05bf816bea688120679cbc8081162927732a9e992a8baeaea6a90142d2a5",
+      "bytes": 871895
+    },
+    {
+      "path": "assets/v5/characters/SPR-03_MischievousSpirit.png",
+      "sha256": "6b48d1e378b305157314f436e9a8841a0f8ea3b5e21c1cfe5a924df138c4b07a",
+      "bytes": 720158
+    },
+    {
+      "path": "assets/v5/characters/SPR-04_CharmsProfessor.png",
+      "sha256": "6f842cf8925669b9f6237f94dc546187c20c08af8c61ef9348895bf0f3e4092c",
+      "bytes": 949651
+    },
+    {
+      "path": "assets/v5/characters/SPR-05_SortingHat.png",
+      "sha256": "2a1f07c730489b0a33056c86dc32245658f2b38b285c512cb4081a06608b4ecf",
+      "bytes": 581594
+    },
+    {
+      "path": "assets/v5/characters/SPR-06_PotionsMaster.png",
+      "sha256": "5f18be641de4ac831e4b05c29416968f6327a30887db1d9b8d09b65381778c9f",
+      "bytes": 253179
+    },
+    {
+      "path": "assets/v5/characters/SPR-07_MadamPince.png",
+      "sha256": "15084a4b599d7b7b18ae71d759d06669b8ba149f3b60d1f679de55f2cd14ffd6",
+      "bytes": 978737
+    },
+    {
+      "path": "assets/v5/concepts/CON-07_MadamPince_Approved.png",
+      "sha256": "07e63bba972b21d5552978f58da37633964e47f93d26feb0d40ccddbad504955",
+      "bytes": 3585967
+    },
+    {
+      "path": "assets/v5/effects/FX-01_Steam.png",
+      "sha256": "060eea593b45da32dce4b7c50ddec77df09c5e39191f3b0b7cdc43f9a59e791a",
+      "bytes": 125835
+    },
+    {
+      "path": "assets/v5/effects/FX-02_Frost.png",
+      "sha256": "3fb5361445b0a4beddf0b8ed532cdbc8013e8658b133eb5ff3aee9e636c790fe",
+      "bytes": 242795
+    },
+    {
+      "path": "assets/v5/effects/FX-03_Transfer.png",
+      "sha256": "ab42111cc5193fa050ac1185e1bb58756f6e918a87b4e3092cc188aeeabc253c",
+      "bytes": 184992
+    },
+    {
+      "path": "assets/v5/effects/FX-04_ClockGlowDetail.png",
+      "sha256": "189d06046e7029d965f639aec3b3e6fb7e3963a260fc3b2d96108176795252b3",
+      "bytes": 329485
+    },
+    {
+      "path": "assets/v5/effects/FX-05_SealGlow.png",
+      "sha256": "fa88679a6fa16c203e4dbfe0d4fbf4a25ac426a090a34f7f15e054cfa4ea4112",
+      "bytes": 255133
+    },
+    {
+      "path": "assets/v5/effects/FX-06_ClockFrostDetail.png",
+      "sha256": "8dbcca5dbd38a210d06771d1c41a11eac3b25a7ee4d496811a16ff48abcbde63",
+      "bytes": 329029
+    },
+    {
+      "path": "assets/v5/placement_guides/TEST_BG-01_OwlScale.jpg",
+      "sha256": "b2a0f574bedb30dc848f66d180e3103e26c1fd02e4e815e25a7d305ac07b7ce2",
+      "bytes": 558479
+    },
+    {
+      "path": "assets/v5/placement_guides/TEST_BG-02_CharacterScale.jpg",
+      "sha256": "b8562cbe59dec7c9b08c20b3740e4e9e4bad561d91da7eb17a30d6591c1b43e3",
+      "bytes": 564242
+    },
+    {
+      "path": "assets/v5/placement_guides/TEST_BG-03_Layered.jpg",
+      "sha256": "ae66f13e32cb97510242a9c8b37d3226f1423c05f3f0a70c3189fd9a3736bb80",
+      "bytes": 894124
+    },
+    {
+      "path": "assets/v5/placement_guides/TEST_SPR-07_Alpha.jpg",
+      "sha256": "ff3465966c0614beea9dc22bfe3daaa1e6878589686fbd47906dbbd3279c8cf7",
+      "bytes": 82683
+    },
+    {
+      "path": "assets/v5/placement_guides/astronomy_positions.csv",
+      "sha256": "5f273b572ac796ad29a00cb0ffb8fbaad23616ded9ea271935107964eb868a33",
+      "bytes": 409
+    },
+    {
+      "path": "assets/v5/placement_guides/gothic_library_hidden_object_integration_mockup.png",
+      "sha256": "2b159817b9642f6aabb9861a5990dd60d80242012e70ed7a076bfd0088f697e2",
+      "bytes": 3273032
+    },
+    {
+      "path": "assets/v5/placement_guides/library_placement.csv",
+      "sha256": "b569581b1e090843a490b7a2a3f9feff20ee6b7e35834a9d7e5eee2a2e7c9b7c",
+      "bytes": 501
+    },
+    {
+      "path": "assets/v5/placement_guides/potions_puzzle_integration_mockup.png",
+      "sha256": "a1b3efb00610fe58463fa9f1f8968199017c9339f03b154bc00b48e5fa092166",
+      "bytes": 3357169
+    },
+    {
+      "path": "assets/v5/props/astronomy/AST-01_Chart.png",
+      "sha256": "94e5f84913f378345bb90612cae538562e058ddd199579f5711fd4d7381c9600",
+      "bytes": 163153
+    },
+    {
+      "path": "assets/v5/props/astronomy/AST-01_Chart.svg",
+      "sha256": "924f4db50c034931af428ddc3a379fd455b00fb5d74e0dee8a1168555c0b6dcb",
+      "bytes": 3575
+    },
+    {
+      "path": "assets/v5/props/astronomy/AST-02_Gold.png",
+      "sha256": "100b752bfd21db60c88c4591a6e73e15d4f5beb4e9efc10d98ca0e226cdc627a",
+      "bytes": 4729
+    },
+    {
+      "path": "assets/v5/props/astronomy/AST-03_Silver.png",
+      "sha256": "5b417a3677bfc70f574b064002479b4af3648e556ad03768103dfd30560e6b53",
+      "bytes": 3144
+    },
+    {
+      "path": "assets/v5/props/astronomy/AST-04_Copper.png",
+      "sha256": "17bab41bbfd5252d2f2ffc6d829ba0228f8783de15e0f441d1842d10c9943ecd",
+      "bytes": 4073
+    },
+    {
+      "path": "assets/v5/props/astronomy/AST-05_XIII.png",
+      "sha256": "c0f9c1824c74f1a028b049a3d0562bf548cd7f8bdb6fdf1d0a7ce978da442567",
+      "bytes": 2588
+    },
+    {
+      "path": "assets/v5/props/astronomy/AST-06_Annotation.txt",
+      "sha256": "f1b521a97edf62c43dd327a823dee91931433cfcadd724f343397489b66feaa5",
+      "bytes": 164
+    },
+    {
+      "path": "assets/v5/props/clock/CLK-01_Mechanism.png",
+      "sha256": "b6f916b9bdd57bdb6d8a9213bd16f71dbe380ce6a19c4ecc23a4b6ebb527d452",
+      "bytes": 1179795
+    },
+    {
+      "path": "assets/v5/props/clock/CLK-02_Emblem_Draft.png",
+      "sha256": "845e17de43ee6ae2fcc87f1b5733df5f2b41901fd90343bbeff859f86c45b3ce",
+      "bytes": 268194
+    },
+    {
+      "path": "assets/v5/props/clock/CLK-03_Seal_Draft.png",
+      "sha256": "67dfa137c1e67f3230d5b50a9d90f378b7f57a4a517acfce69a44a6b0a7959e2",
+      "bytes": 159721
+    },
+    {
+      "path": "assets/v5/props/clock/CLK-04_Envelope_Draft.png",
+      "sha256": "6696515ff4b75cc4dfd6d42bcbcf40429013f164b80116fea177d9f2e8197b2a",
+      "bytes": 218567
+    },
+    {
+      "path": "assets/v5/props/clock/CLK-05_CanonicalEmblem.png",
+      "sha256": "39547eea12c3de5b251b45fe49517e6192ad45cd7126430dd53916c9d7b3b06a",
+      "bytes": 16014
+    },
+    {
+      "path": "assets/v5/props/clock/CLK-05_CanonicalEmblem.svg",
+      "sha256": "a5a0d8b76f8f517fbef2b01de82409cd362ffe88b9e15ea752fbd1a7ad49961b",
+      "bytes": 762
+    },
+    {
+      "path": "assets/v5/props/library/OBJ-LIB-01_Quill.png",
+      "sha256": "78fada8cd538a55ecf759e44241aa9f46f4809e9d08960101d5179d302f5d885",
+      "bytes": 193456
+    },
+    {
+      "path": "assets/v5/props/library/OBJ-LIB-02_Hourglass.png",
+      "sha256": "fa22e541c476788784cba6d8be6500a65af19928e2b1e5f46f9c8ab0fda5e673",
+      "bytes": 141994
+    },
+    {
+      "path": "assets/v5/props/library/OBJ-LIB-03_Mirror_Fading.png",
+      "sha256": "26ea5c57219e76883c99431ee3682cb95d5e9fada8e42de50aab7f0cc280040c",
+      "bytes": 169512
+    },
+    {
+      "path": "assets/v5/props/library/OBJ-LIB-03_Mirror_Ordinary.png",
+      "sha256": "1948b641843b3507838f5bb72306e3e923bd2f1f7be230048fe9d9d62314a05e",
+      "bytes": 180679
+    },
+    {
+      "path": "assets/v5/props/library/OBJ-LIB-03_Mirror_Reverse_Draft.png",
+      "sha256": "d20c2a7f58e401e110f44031ed86b0470b2965a471738da0340ea4e835638e92",
+      "bytes": 184201
+    },
+    {
+      "path": "assets/v5/props/library/OBJ-LIB-03_Mirror_Warm.png",
+      "sha256": "136fc13d98b97eb6dbb463b5a5d9ac4295c915df79758a651a733a5dea0d781d",
+      "bytes": 176791
+    },
+    {
+      "path": "assets/v5/props/library/OBJ-LIB-04_Emblem_Legacy.png",
+      "sha256": "422b5cd522fade820b913eb119c085f80887ec4c966a237298e443d3122b8053",
+      "bytes": 131992
+    },
+    {
+      "path": "assets/v5/props/library/OBJ-LIB-05_Scroll.png",
+      "sha256": "87e433753645fded56b2cfa3b19c9bb1b3742f6af0dd2a2c630c340d5d270687",
+      "bytes": 109118
+    },
+    {
+      "path": "assets/v5/props/library/OBJ-LIB-06_InkBottle.png",
+      "sha256": "1522f3cad044a17fa42682716f7fd9875bbf8805d9a36bbfbd6bce8dfa1c1612",
+      "bytes": 104799
+    },
+    {
+      "path": "assets/v5/props/library/OBJ-LIB-07_Book.png",
+      "sha256": "9b270b4056238392431131ffefb49b9c7d8f0d3bfb0e234c30dda009243f2e37",
+      "bytes": 114326
+    },
+    {
+      "path": "assets/v5/props/library/OBJ-LIB-08_Armillary.png",
+      "sha256": "bc548558263fba40f465c52debc8a663fd789412c1a4c1b709faf721ba489b73",
+      "bytes": 99465
+    },
+    {
+      "path": "assets/v5/props/library/OBJ-LIB-09_Specimen.png",
+      "sha256": "029a14c594269a9460d53871174c5212545f4dfc7c39b8799567ebc0f9a14ffb",
+      "bytes": 97192
+    },
+    {
+      "path": "assets/v5/props/library/OBJ-LIB-10_Candle.png",
+      "sha256": "599b2a908d24fa6ebd2fc0027dc4a38262b25807f2b9fd9823843a8996530757",
+      "bytes": 48113
+    },
+    {
+      "path": "assets/v5/props/opening/OWL-01_WingsExtended.png",
+      "sha256": "9b9f03b3c6e6cda25bc642f9063d97d93ec4774a145a08f541c8907021818cc1",
+      "bytes": 335565
+    },
+    {
+      "path": "assets/v5/props/opening/OWL-02_WingsRaised.png",
+      "sha256": "b35b7ceaeeadf6888ddb4d7c5303f1a1f6222e9370dbb0721cc09bfa8cbdfd3d",
+      "bytes": 376888
+    },
+    {
+      "path": "assets/v5/props/opening/OWL-03_Perched.png",
+      "sha256": "f423aee2b4e0c1c3048403b5eb4a549963dcf371268da415e33c90cb54e1fac5",
+      "bytes": 196184
+    },
+    {
+      "path": "assets/v5/props/potions/POT-01_BottleA.png",
+      "sha256": "0c6119b26cd68617b86786d3619b883108453956f49169e24c8bd5a91593aae7",
+      "bytes": 147413
+    },
+    {
+      "path": "assets/v5/props/potions/POT-02_BottleB.png",
+      "sha256": "8eaafecce6258a93135b16ba0e3d83231f90e6371502be21214ac81b3559f158",
+      "bytes": 121601
+    },
+    {
+      "path": "assets/v5/props/potions/POT-03_BottleC.png",
+      "sha256": "efd4a50c603eb1ed2d22fe0b2a828e225a779a80cd66bc54605718174d3d9bc8",
+      "bytes": 147659
+    },
+    {
+      "path": "assets/v5/props/potions/POT-04_LabelWarming.png",
+      "sha256": "7374aaaf4f4ee19e23d6faa03b60f1f73f5aa92ba0be53d7293e39d7a688ab7a",
+      "bytes": 142740
+    },
+    {
+      "path": "assets/v5/props/potions/POT-05_LabelCooling.png",
+      "sha256": "eaaeaaed17518e6aa796976a8d33316c8ca7455da1cf84db7dd71796c23ec72b",
+      "bytes": 140822
+    },
+    {
+      "path": "assets/v5/props/potions/POT-06_LabelTransfer.png",
+      "sha256": "faa52371ca3e0b94df0847a4b14a3f97a9c38f7fe017e5dff83f552a63db0d55",
+      "bytes": 142148
+    },
+    {
+      "path": "assets/v5/props/potions/POT-07_Cup.png",
+      "sha256": "def3cdc0582b18fcd45683210c369cc6b7bd50dcbd8f685898ef8f394f0062e9",
+      "bytes": 113780
+    },
+    {
+      "path": "assets/v5/props/potions/POT-08_CupAlternate.png",
+      "sha256": "5acae49adb9bcd8cc591c96a325190b5e27893fbe025652f3846a67827102f17",
+      "bytes": 113369
+    },
+    {
+      "path": "assets/v5/props/potions/POT-09_Dropper.png",
+      "sha256": "b5ddeaf3a5e56277704492db1e8f4e1c6a8162851558b99d55118bd9bb2d4168",
+      "bytes": 113010
+    },
+    {
+      "path": "assets/v5/reference_sheets/CharmsProfessor_Original.png",
+      "sha256": "1ed22b79736ded64b8791e35b65a91c801abc533a5311d9c1e83fe01b03b5071",
+      "bytes": 3348044
+    },
+    {
+      "path": "assets/v5/reference_sheets/ElspethVale_Original.png",
+      "sha256": "2f6e5300b7a5831dd1a600328b3cb1223999928132abe572c328ff3d8dc17c39",
+      "bytes": 3392926
+    },
+    {
+      "path": "assets/v5/reference_sheets/EnchantedHat_Original.png",
+      "sha256": "c202851d39e1a15240d09ca1743abe10679fe6361f61a41b2d4b6e047a9fad0c",
+      "bytes": 3203793
+    },
+    {
+      "path": "assets/v5/reference_sheets/Round02_RevisedComposite.png",
+      "sha256": "d13ec920f45b0c96977ac34ad6210e3b8d8a4ad33cd871cf35a79b13a5384b8e",
+      "bytes": 3762191
+    },
+    {
+      "path": "assets/v5/reference_sheets/Round03_MaraKeeper_RevisedComposite.png",
+      "sha256": "be6eb03a5834835830e64e1e0a6d9ddb48b4c1b94ab9a023d412a88078503ec0",
+      "bytes": 3449760
+    },
+    {
+      "path": "assets/v5/reference_sheets/alchemy_potion_sprite_atlas.png",
+      "sha256": "42b3fdd8aee6677c9b5af9392ec74e310f8a516a82042925e66809a114de92f7",
+      "bytes": 1964853
+    },
+    {
+      "path": "assets/v5/reference_sheets/characters/CHAR-01_Headmaster.png",
+      "sha256": "f0773d6c3c51d81003ba417aeaf0ff54be3b0964b336833daaf19edf3b981978",
+      "bytes": 3276661
+    },
+    {
+      "path": "assets/v5/reference_sheets/characters/CHAR-02_Headmistress.png",
+      "sha256": "6a1b2138a259335ea70614fe166470f7d118cbeaad801636eb1a6c39be7019bf",
+      "bytes": 3214808
+    },
+    {
+      "path": "assets/v5/reference_sheets/characters/CHAR-03_MischievousSpirit.png",
+      "sha256": "761dfffbbeac8725e350363850429f927a6b55931cc8ceacdf439e4f74ec1d62",
+      "bytes": 2896689
+    },
+    {
+      "path": "assets/v5/reference_sheets/characters/CHAR-04_CharmsProfessor.png",
+      "sha256": "926aa4e8cdbc06817c0ef706460046ab728fd7fbc8e7dba1ed7de3504098d226",
+      "bytes": 871961
+    },
+    {
+      "path": "assets/v5/reference_sheets/characters/CHAR-05_EnchantedHat.png",
+      "sha256": "df710486880515b062b751df4d865cf1ad6107c5d5e16185d415fdb5a52e592b",
+      "bytes": 839683
+    },
+    {
+      "path": "assets/v5/reference_sheets/characters/CHAR-06_PotionsMaster.png",
+      "sha256": "41b2c8ead934f008a23af2b3409b19b8c5d0853b3f8fee542b0d6550bef5780e",
+      "bytes": 850714
+    },
+    {
+      "path": "assets/v5/reference_sheets/characters/CHAR-07_ElspethVale.png",
+      "sha256": "8b656f81e55c7440bc8ce3ac3d6a16e49af70d16cf0c088cfa6a2d3c6896a269",
+      "bytes": 866797
+    },
+    {
+      "path": "assets/v5/reference_sheets/characters/CHAR-08_MaraVale.png",
+      "sha256": "eb1417cb3dd9383f646dbbf51a2e2789d4f307e706573881ff891b8c219166cb",
+      "bytes": 3898378
+    },
+    {
+      "path": "assets/v5/reference_sheets/characters/CHAR-09_Keeper.png",
+      "sha256": "93c51d953d819c570e665784aacb3cc267663e49ffa7530809e61dd4da95eea2",
+      "bytes": 1530991
+    },
+    {
+      "path": "assets/v5/reference_sheets/gothic_library_relic_sprite_atlas.png",
+      "sha256": "adcf3940fae5d092ec5e1ff106e44d48320e69ab57c2ef419dca1e06d45d327f",
+      "bytes": 1950595
+    },
+    {
+      "path": "assets/v5/reference_sheets/gothic_messenger_owls_sprite_sheet.png",
+      "sha256": "b5f517ac09b918fad035939f839db4a9d5b0095601274781bd7d2bdd70994e1e",
+      "bytes": 1186191
+    },
+    {
+      "path": "assets/v5/reference_sheets/gothic_potion_sprite_atlas.png",
+      "sha256": "d110ceeed93bcdf4ed3dbfadcca7793c93a939389dcd6b393916aec04fe09448",
+      "bytes": 1925546
+    },
+    {
+      "path": "assets/v5/reference_sheets/library_puzzle_objects_catalog.png",
+      "sha256": "094d098e5e3728b8bacf7a0af8b58d2ab7adc915cda47977b2072e9cb879591b",
+      "bytes": 3179490
+    },
+    {
+      "path": "assets/v5/reference_sheets/ornate_steampunk_clockwork_sprite_atlas.png",
+      "sha256": "926af987afcf971b0e4e77cf36eb14332bf8d42f4bd8ed98b208bea08320782a",
+      "bytes": 2990131
+    },
+    {
+      "path": "assets/v5/reference_sheets/the_thirteenth_bell_potion_review_sheet.png",
+      "sha256": "6318b88a729450f90595ad59615449ad950b8c3f97c73abee790445c7107ce3b",
+      "bytes": 3163005
+    },
+    {
+      "path": "assets/v5/reference_sheets/the_thirteenth_bell_puzzle_review.png",
+      "sha256": "266b219b0e5eaf650d44cd38e0b1df861e8138a7fb2b1c4166cf5ca4bbe3de48",
+      "bytes": 3433933
+    },
+    {
+      "path": "assets/v5/reference_sheets/the_thirteenth_bell_review_sheet.png",
+      "sha256": "89a9d40567c4751dd9225eaab06f85775ff3861a827d870038a219c7b5a3325b",
+      "bytes": 3500625
+    },
+    {
+      "path": "assets/v5/source_documents/batch01_README.md",
+      "sha256": "a504cdd9c0681446b1839246ea192d2e291a238d0a55b06939d70c735355a53d",
+      "bytes": 668
+    },
+    {
+      "path": "assets/v5/source_documents/batch01_asset_manifest.csv",
+      "sha256": "f5813a3dbc4c6d035dceae026d936a849db734e238f14ffa5c43e11194de513a",
+      "bytes": 2703
+    },
+    {
+      "path": "assets/v5/source_documents/phase_one_README.md",
+      "sha256": "484b84aca71224cee87cabbd916af0cacd515b013c213254c8e4df0b815b3e65",
+      "bytes": 1757
+    },
+    {
+      "path": "assets/v5/source_documents/phase_one_asset_manifest.csv",
+      "sha256": "ad846a3e89d81ff7df7a872d5a0736aa6f905b5612fecfad3aa4615f4e3fc2ab",
+      "bytes": 4170
+    }
+  ]
+}

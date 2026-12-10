@@ -1,0 +1,6 @@
+# V5.4 expression increment — draft
+40 expression assets (three extracted studies and one existing neutral per character). Not six unique expressions per character. Source artwork retained; no new expressions generated in this increment. Alpha removal is approximate, particularly on faded ink studies and ghost wisps; inspect on dark backgrounds. 1024 canvas is resampled, not native resolution. Eye-line matching is approximate, not animation-grade registration.
+
+Mapping: actual SCRIPT array (zero-based scene:line) and AUTH keys from supplied V5.4 hotfix. Act I manual cues; later-act mapping is provisional keyword-based and needs Story review. UNKNOWN FIGURE uses indistinct Keeper; do not expose character name or asset path to player-facing UI. Preserve conditional branches and dialogue. Other dynamic dialogue sources not mapped; fallback neutral. Do not mirror lettering, watches or emblems. Orient character toward scene center using inner image transform; keep motion on outer wrapper.
+
+No game code altered. Do not replace full-body masters. Inspect preview and approve individual assets before shipping. Missing unique expressions: use neutral or closest study temporarily; request new matched artwork only where dramatic beat requires it.

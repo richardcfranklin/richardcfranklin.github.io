@@ -1,0 +1,1 @@
+25 jump fixtures rendered; all endings reachable; separation to release; test reload and normal save/checkpoint isolation; cancel passed.

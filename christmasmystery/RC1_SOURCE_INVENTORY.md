@@ -1,0 +1,175 @@
+# Source inventory
+Hotfix executable baseline; Sprint1 Story Handoff; RC1 Art supplement; Puzzle Department text handoff (stability, no speculative redesign).
+
+## Art manifest verification
+- backgrounds/DC-BG-01_ChristmasHome.png: exists=True, checksum=True
+- backgrounds/DC-BG-02_FrozenGreatHall.png: exists=True, checksum=True
+- backgrounds/DC-BG-03_FrozenLibrary.png: exists=True, checksum=True
+- backgrounds/DC-BG-05_FrozenCourtyard.png: exists=True, checksum=True
+- backgrounds/DC-BG-07_HiddenClockRoom.png: exists=True, checksum=True
+- branding/DC-CREST.png: exists=True, checksum=True
+- characters/new/DC-SPR-08_MaraDialogue.png: exists=True, checksum=True
+- characters/new/DC-SPR-08_MaraFull.png: exists=True, checksum=True
+- characters/new/DC-SPR-09_ElspethDialogue.png: exists=True, checksum=True
+- characters/new/DC-SPR-09_ElspethFull.png: exists=True, checksum=True
+- characters/new/DC-SPR-10_KeeperReaching.png: exists=True, checksum=True
+- characters/new/DC-SPR-10_KeeperShade.png: exists=True, checksum=True
+- expressions/characters/DUMBLEDORE/EXP-01_neutral.png: exists=True, checksum=True
+- expressions/characters/DUMBLEDORE/EXP-01_stern.png: exists=True, checksum=True
+- expressions/characters/DUMBLEDORE/EXP-01_thoughtful.png: exists=True, checksum=True
+- expressions/characters/DUMBLEDORE/EXP-01_whimsical.png: exists=True, checksum=True
+- expressions/characters/ELSPETH/EXP-09_curious.png: exists=True, checksum=True
+- expressions/characters/ELSPETH/EXP-09_laughing.png: exists=True, checksum=True
+- expressions/characters/ELSPETH/EXP-09_neutral.png: exists=True, checksum=True
+- expressions/characters/ELSPETH/EXP-09_sincere.png: exists=True, checksum=True
+- expressions/characters/FLITWICK/EXP-04_concentrating.png: exists=True, checksum=True
+- expressions/characters/FLITWICK/EXP-04_enthusiastic.png: exists=True, checksum=True
+- expressions/characters/FLITWICK/EXP-04_neutral.png: exists=True, checksum=True
+- expressions/characters/FLITWICK/EXP-04_surprised.png: exists=True, checksum=True
+- expressions/characters/KEEPER/EXP-10_agitated.png: exists=True, checksum=True
+- expressions/characters/KEEPER/EXP-10_indistinct.png: exists=True, checksum=True
+- expressions/characters/KEEPER/EXP-10_neutral.png: exists=True, checksum=True
+- expressions/characters/KEEPER/EXP-10_reconciled.png: exists=True, checksum=True
+- expressions/characters/MARA/EXP-08_affectionate.png: exists=True, checksum=True
+- expressions/characters/MARA/EXP-08_determined.png: exists=True, checksum=True
+- expressions/characters/MARA/EXP-08_inspired.png: exists=True, checksum=True
+- expressions/characters/MARA/EXP-08_neutral.png: exists=True, checksum=True
+- expressions/characters/MCGONAGALL/EXP-02_composed.png: exists=True, checksum=True
+- expressions/characters/MCGONAGALL/EXP-02_neutral.png: exists=True, checksum=True
+- expressions/characters/MCGONAGALL/EXP-02_stern.png: exists=True, checksum=True
+- expressions/characters/MCGONAGALL/EXP-02_warm.png: exists=True, checksum=True
+- expressions/characters/PEEVES/EXP-03_laughing.png: exists=True, checksum=True
+- expressions/characters/PEEVES/EXP-03_mischievous.png: exists=True, checksum=True
+- expressions/characters/PEEVES/EXP-03_neutral.png: exists=True, checksum=True
+- expressions/characters/PEEVES/EXP-03_scheming.png: exists=True, checksum=True
+- expressions/characters/PINCE/EXP-07_neutral.png: exists=True, checksum=True
+- expressions/characters/PINCE/EXP-07_satisfied.png: exists=True, checksum=True
+- expressions/characters/PINCE/EXP-07_stern.png: exists=True, checksum=True
+- expressions/characters/PINCE/EXP-07_watchful.png: exists=True, checksum=True
+- expressions/characters/SNAPE/EXP-06_concerned.png: exists=True, checksum=True
+- expressions/characters/SNAPE/EXP-06_neutral.png: exists=True, checksum=True
+- expressions/characters/SNAPE/EXP-06_sarcastic.png: exists=True, checksum=True
+- expressions/characters/SNAPE/EXP-06_stern.png: exists=True, checksum=True
+- expressions/characters/SORTING_HAT/EXP-05_neutral.png: exists=True, checksum=True
+- expressions/characters/SORTING_HAT/EXP-05_proclaiming.png: exists=True, checksum=True
+- expressions/characters/SORTING_HAT/EXP-05_resting.png: exists=True, checksum=True
+- expressions/characters/SORTING_HAT/EXP-05_speaking.png: exists=True, checksum=True
+- expressions/preview_contact_sheet.jpg: exists=True, checksum=True
+- memories/DC-MEM-01_SistersChristmas.png: exists=True, checksum=True
+- prior_increment/animation/owl/DC-OWL-01_Extended.png: exists=True, checksum=True
+- prior_increment/animation/owl/DC-OWL-02_Raised.png: exists=True, checksum=True
+- prior_increment/animation/owl/DC-OWL-03_Lowered.png: exists=True, checksum=True
+- prior_increment/animation/owl/DC-OWL-04_Perched.png: exists=True, checksum=True
+- prior_increment/characters/dialogue/DC-SPR-01_Headmaster.png: exists=True, checksum=True
+- prior_increment/characters/dialogue/DC-SPR-02_Headmistress.png: exists=True, checksum=True
+- prior_increment/characters/dialogue/DC-SPR-03_MischievousSpirit.png: exists=True, checksum=True
+- prior_increment/characters/dialogue/DC-SPR-04_CharmsProfessor.png: exists=True, checksum=True
+- prior_increment/characters/dialogue/DC-SPR-06_PotionsMaster.png: exists=True, checksum=True
+- prior_increment/characters/dialogue/DC-SPR-07_MadamPince.png: exists=True, checksum=True
+- prior_increment/characters/masters/SPR-01_Headmaster.png: exists=True, checksum=True
+- prior_increment/characters/masters/SPR-02_Headmistress.png: exists=True, checksum=True
+- prior_increment/characters/masters/SPR-03_MischievousSpirit.png: exists=True, checksum=True
+- prior_increment/characters/masters/SPR-04_CharmsProfessor.png: exists=True, checksum=True
+- prior_increment/characters/masters/SPR-05_SortingHat.png: exists=True, checksum=True
+- prior_increment/characters/masters/SPR-06_PotionsMaster.png: exists=True, checksum=True
+- prior_increment/characters/masters/SPR-07_MadamPince.png: exists=True, checksum=True
+- prior_increment/preview_contact_sheet.jpg: exists=True, checksum=True
+- prior_increment/props/letters/CLK-05_CanonicalEmblem.png: exists=True, checksum=True
+- prior_increment/reference_only/CLK-03_Seal_Draft.png: exists=True, checksum=True
+- prior_increment/reference_only/CLK-04_Envelope_Draft.png: exists=True, checksum=True
+- props/general/DC-PROP-Armor.png: exists=True, checksum=True
+- props/general/DC-PROP-Feather.png: exists=True, checksum=True
+- props/general/DC-PROP-HatStool_Draft.png: exists=True, checksum=True
+- props/general/DC-PROP-SortingSetup.png: exists=True, checksum=True
+- props/general/DC-PROP-Stool.png: exists=True, checksum=True
+- props/letters/DC-LETTER-ExtraEnvelope.png: exists=True, checksum=True
+- props/letters/DC-LETTER-Glow.png: exists=True, checksum=True
+- props/letters/DC-LETTER-Invitation.png: exists=True, checksum=True
+- props/letters/DC-LETTER-NormalEnvelope.png: exists=True, checksum=True
+- props/letters/DC-LETTER-OpenedLetter.png: exists=True, checksum=True
+- props/letters/DC-SEAL-01_Closeup.png: exists=True, checksum=True
+- props/letters/DC-SEAL-02_Isolated.png: exists=True, checksum=True
+- reference_only/a_detailed_illustration_sheet_on_a_transparent_che.png: exists=True, checksum=True
+- reference_only/a_transparent_background_png_asset_sheet_no_backg.png: exists=True, checksum=True
+- reference_only/gothic_13_hour_clock_stationery_set.png: exists=True, checksum=True
+- reference_only/gothic_sorting_stool_and_enchanted_armor.png: exists=True, checksum=True
+- reference_only/gothic_storybook_character_sprite_sheet.png: exists=True, checksum=True
+- expressions/characters/DUMBLEDORE/EXP-01_whimsical.png: exists=True, checksum=True
+- expressions/characters/DUMBLEDORE/EXP-01_stern.png: exists=True, checksum=True
+- expressions/characters/DUMBLEDORE/EXP-01_thoughtful.png: exists=True, checksum=True
+- expressions/characters/DUMBLEDORE/EXP-01_neutral.png: exists=True, checksum=True
+- expressions/characters/MCGONAGALL/EXP-02_stern.png: exists=True, checksum=True
+- expressions/characters/MCGONAGALL/EXP-02_composed.png: exists=True, checksum=True
+- expressions/characters/MCGONAGALL/EXP-02_warm.png: exists=True, checksum=True
+- expressions/characters/MCGONAGALL/EXP-02_neutral.png: exists=True, checksum=True
+- expressions/characters/PEEVES/EXP-03_mischievous.png: exists=True, checksum=True
+- expressions/characters/PEEVES/EXP-03_laughing.png: exists=True, checksum=True
+- expressions/characters/PEEVES/EXP-03_scheming.png: exists=True, checksum=True
+- expressions/characters/PEEVES/EXP-03_neutral.png: exists=True, checksum=True
+- expressions/characters/FLITWICK/EXP-04_enthusiastic.png: exists=True, checksum=True
+- expressions/characters/FLITWICK/EXP-04_concentrating.png: exists=True, checksum=True
+- expressions/characters/FLITWICK/EXP-04_surprised.png: exists=True, checksum=True
+- expressions/characters/FLITWICK/EXP-04_neutral.png: exists=True, checksum=True
+- expressions/characters/SORTING_HAT/EXP-05_resting.png: exists=True, checksum=True
+- expressions/characters/SORTING_HAT/EXP-05_speaking.png: exists=True, checksum=True
+- expressions/characters/SORTING_HAT/EXP-05_proclaiming.png: exists=True, checksum=True
+- expressions/characters/SORTING_HAT/EXP-05_neutral.png: exists=True, checksum=True
+- expressions/characters/SNAPE/EXP-06_stern.png: exists=True, checksum=True
+- expressions/characters/SNAPE/EXP-06_sarcastic.png: exists=True, checksum=True
+- expressions/characters/SNAPE/EXP-06_concerned.png: exists=True, checksum=True
+- expressions/characters/SNAPE/EXP-06_neutral.png: exists=True, checksum=True
+- expressions/characters/PINCE/EXP-07_stern.png: exists=True, checksum=True
+- expressions/characters/PINCE/EXP-07_watchful.png: exists=True, checksum=True
+- expressions/characters/PINCE/EXP-07_satisfied.png: exists=True, checksum=True
+- expressions/characters/PINCE/EXP-07_neutral.png: exists=True, checksum=True
+- expressions/characters/MARA/EXP-08_inspired.png: exists=True, checksum=True
+- expressions/characters/MARA/EXP-08_affectionate.png: exists=True, checksum=True
+- expressions/characters/MARA/EXP-08_determined.png: exists=True, checksum=True
+- expressions/characters/MARA/EXP-08_neutral.png: exists=True, checksum=True
+- expressions/characters/ELSPETH/EXP-09_laughing.png: exists=True, checksum=True
+- expressions/characters/ELSPETH/EXP-09_curious.png: exists=True, checksum=True
+- expressions/characters/ELSPETH/EXP-09_sincere.png: exists=True, checksum=True
+- expressions/characters/ELSPETH/EXP-09_neutral.png: exists=True, checksum=True
+- expressions/characters/KEEPER/EXP-10_indistinct.png: exists=True, checksum=True
+- expressions/characters/KEEPER/EXP-10_agitated.png: exists=True, checksum=True
+- expressions/characters/KEEPER/EXP-10_reconciled.png: exists=True, checksum=True
+- expressions/characters/KEEPER/EXP-10_neutral.png: exists=True, checksum=True
+- prior_increment/characters/masters/SPR-01_Headmaster.png: exists=True, checksum=True
+- prior_increment/characters/dialogue/DC-SPR-01_Headmaster.png: exists=True, checksum=True
+- prior_increment/characters/masters/SPR-02_Headmistress.png: exists=True, checksum=True
+- prior_increment/characters/dialogue/DC-SPR-02_Headmistress.png: exists=True, checksum=True
+- prior_increment/characters/masters/SPR-03_MischievousSpirit.png: exists=True, checksum=True
+- prior_increment/characters/dialogue/DC-SPR-03_MischievousSpirit.png: exists=True, checksum=True
+- prior_increment/characters/masters/SPR-04_CharmsProfessor.png: exists=True, checksum=True
+- prior_increment/characters/dialogue/DC-SPR-04_CharmsProfessor.png: exists=True, checksum=True
+- prior_increment/characters/masters/SPR-06_PotionsMaster.png: exists=True, checksum=True
+- prior_increment/characters/dialogue/DC-SPR-06_PotionsMaster.png: exists=True, checksum=True
+- prior_increment/characters/masters/SPR-07_MadamPince.png: exists=True, checksum=True
+- prior_increment/characters/dialogue/DC-SPR-07_MadamPince.png: exists=True, checksum=True
+- prior_increment/characters/masters/SPR-05_SortingHat.png: exists=True, checksum=True
+- prior_increment/animation/owl/DC-OWL-01_Extended.png: exists=True, checksum=True
+- prior_increment/animation/owl/DC-OWL-02_Raised.png: exists=True, checksum=True
+- prior_increment/animation/owl/DC-OWL-03_Lowered.png: exists=True, checksum=True
+- prior_increment/animation/owl/DC-OWL-04_Perched.png: exists=True, checksum=True
+- prior_increment/props/letters/CLK-05_CanonicalEmblem.png: exists=True, checksum=True
+- prior_increment/reference_only/CLK-03_Seal_Draft.png: exists=True, checksum=True
+- prior_increment/reference_only/CLK-04_Envelope_Draft.png: exists=True, checksum=True
+
+## Source files
+- 01_DIRECTORS_CUT/V5_4_ART_CUES.md
+- 01_DIRECTORS_CUT/V5_4_CHANGELOG.md
+- 01_DIRECTORS_CUT/V5_4_PUZZLE_SPEC.md
+- 01_DIRECTORS_CUT/V5_4_REVISED_SCRIPT.md
+- 01_DIRECTORS_CUT/V5_4_STORY_CONTINUITY.md
+- 01_DIRECTORS_CUT/V5_4_VOICE_DIRECTION.md
+- 02_PERFORMANCE/ART_REQUESTS_AND_STAGING.md
+- 02_PERFORMANCE/HOTFIX_EXPRESSION_MAP_REVIEWED.csv
+- 02_PERFORMANCE/HOTFIX_EXPRESSION_MAP_REVIEWED.json
+- 02_PERFORMANCE/PERFORMANCE_DIRECTION.md
+- 02_PERFORMANCE/START_HERE.md
+- 03_REFERENCE/ACT1_GM_BASELINE.md
+- 03_REFERENCE/GM_AND_PHYSICAL_PROPS.md
+- 03_REFERENCE/NARRATIVE_BIBLE_v1.0.md
+- START_HERE.md
+
+Revised spoken ID entries: 139; Act I matched replacements: 6

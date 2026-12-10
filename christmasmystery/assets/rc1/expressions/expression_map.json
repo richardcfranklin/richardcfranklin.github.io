@@ -1,0 +1,1130 @@
+{
+  "0:3": {
+    "speaker": "DUMBLEDORE",
+    "expression": "whimsical",
+    "asset": "characters/DUMBLEDORE/EXP-01_whimsical.png",
+    "method": "manual Act I beat"
+  },
+  "0:4": {
+    "speaker": "DUMBLEDORE",
+    "expression": "thoughtful",
+    "asset": "characters/DUMBLEDORE/EXP-01_thoughtful.png",
+    "method": "manual Act I beat"
+  },
+  "1:0": {
+    "speaker": "DUMBLEDORE",
+    "expression": "whimsical",
+    "asset": "characters/DUMBLEDORE/EXP-01_whimsical.png",
+    "method": "manual Act I beat"
+  },
+  "1:1": {
+    "speaker": "MCGONAGALL",
+    "expression": "stern",
+    "asset": "characters/MCGONAGALL/EXP-02_stern.png",
+    "method": "manual Act I beat"
+  },
+  "1:2": {
+    "speaker": "DUMBLEDORE",
+    "expression": "whimsical",
+    "asset": "characters/DUMBLEDORE/EXP-01_whimsical.png",
+    "method": "manual Act I beat"
+  },
+  "1:3": {
+    "speaker": "MCGONAGALL",
+    "expression": "composed",
+    "asset": "characters/MCGONAGALL/EXP-02_composed.png",
+    "method": "manual Act I beat"
+  },
+  "1:4": {
+    "speaker": "SORTING HAT",
+    "expression": "speaking",
+    "asset": "characters/SORTING_HAT/EXP-05_speaking.png",
+    "method": "manual Act I beat"
+  },
+  "1:5": {
+    "speaker": "MCGONAGALL",
+    "expression": "composed",
+    "asset": "characters/MCGONAGALL/EXP-02_composed.png",
+    "method": "manual Act I beat"
+  },
+  "1:6": {
+    "speaker": "DUMBLEDORE",
+    "expression": "whimsical",
+    "asset": "characters/DUMBLEDORE/EXP-01_whimsical.png",
+    "method": "manual Act I beat"
+  },
+  "1:7": {
+    "speaker": "MCGONAGALL",
+    "expression": "stern",
+    "asset": "characters/MCGONAGALL/EXP-02_stern.png",
+    "method": "manual Act I beat"
+  },
+  "1:8": {
+    "speaker": "DUMBLEDORE",
+    "expression": "whimsical",
+    "asset": "characters/DUMBLEDORE/EXP-01_whimsical.png",
+    "method": "manual Act I beat"
+  },
+  "1:9": {
+    "speaker": "MCGONAGALL",
+    "expression": "stern",
+    "asset": "characters/MCGONAGALL/EXP-02_stern.png",
+    "method": "manual Act I beat"
+  },
+  "2:0": {
+    "speaker": "MADAM PINCE",
+    "expression": "stern",
+    "asset": "characters/PINCE/EXP-07_stern.png",
+    "method": "manual Act I beat"
+  },
+  "2:1": {
+    "speaker": "MADAM PINCE",
+    "expression": "watchful",
+    "asset": "characters/PINCE/EXP-07_watchful.png",
+    "method": "manual Act I beat"
+  },
+  "2:2": {
+    "speaker": "PINCE",
+    "expression": "watchful",
+    "asset": "characters/PINCE/EXP-07_watchful.png",
+    "method": "manual Act I beat"
+  },
+  "2:3": {
+    "speaker": "PINCE",
+    "expression": "watchful",
+    "asset": "characters/PINCE/EXP-07_watchful.png",
+    "method": "manual Act I beat"
+  },
+  "2:4": {
+    "speaker": "PINCE",
+    "expression": "satisfied",
+    "asset": "characters/PINCE/EXP-07_satisfied.png",
+    "method": "manual Act I beat"
+  },
+  "3:0": {
+    "speaker": "SNAPE",
+    "expression": "sarcastic",
+    "asset": "characters/SNAPE/EXP-06_sarcastic.png",
+    "method": "manual Act I beat"
+  },
+  "3:1": {
+    "speaker": "SNAPE",
+    "expression": "stern",
+    "asset": "characters/SNAPE/EXP-06_stern.png",
+    "method": "manual Act I beat"
+  },
+  "3:2": {
+    "speaker": "SNAPE",
+    "expression": "stern",
+    "asset": "characters/SNAPE/EXP-06_stern.png",
+    "method": "manual Act I beat"
+  },
+  "3:3": {
+    "speaker": "SNAPE",
+    "expression": "stern",
+    "asset": "characters/SNAPE/EXP-06_stern.png",
+    "method": "manual Act I beat"
+  },
+  "3:4": {
+    "speaker": "SNAPE",
+    "expression": "sarcastic",
+    "asset": "characters/SNAPE/EXP-06_sarcastic.png",
+    "method": "manual Act I beat"
+  },
+  "3:5": {
+    "speaker": "SNAPE",
+    "expression": "neutral",
+    "asset": "characters/SNAPE/EXP-06_neutral.png",
+    "method": "manual Act I beat"
+  },
+  "3:6": {
+    "speaker": "SNAPE",
+    "expression": "stern",
+    "asset": "characters/SNAPE/EXP-06_stern.png",
+    "method": "manual Act I beat"
+  },
+  "3:7": {
+    "speaker": "SNAPE",
+    "expression": "concerned",
+    "asset": "characters/SNAPE/EXP-06_concerned.png",
+    "method": "manual Act I beat"
+  },
+  "3:9": {
+    "speaker": "SNAPE",
+    "expression": "concerned",
+    "asset": "characters/SNAPE/EXP-06_concerned.png",
+    "method": "manual Act I beat"
+  },
+  "4:0": {
+    "speaker": "PEEVES",
+    "expression": "laughing",
+    "asset": "characters/PEEVES/EXP-03_laughing.png",
+    "method": "manual Act I beat"
+  },
+  "4:1": {
+    "speaker": "PEEVES",
+    "expression": "mischievous",
+    "asset": "characters/PEEVES/EXP-03_mischievous.png",
+    "method": "manual Act I beat"
+  },
+  "4:3": {
+    "speaker": "PEEVES",
+    "expression": "scheming",
+    "asset": "characters/PEEVES/EXP-03_scheming.png",
+    "method": "manual Act I beat"
+  },
+  "4:5": {
+    "speaker": "PEEVES",
+    "expression": "laughing",
+    "asset": "characters/PEEVES/EXP-03_laughing.png",
+    "method": "manual Act I beat"
+  },
+  "4:6": {
+    "speaker": "PEEVES",
+    "expression": "scheming",
+    "asset": "characters/PEEVES/EXP-03_scheming.png",
+    "method": "manual Act I beat"
+  },
+  "6:0": {
+    "speaker": "FLITWICK",
+    "expression": "enthusiastic",
+    "asset": "characters/FLITWICK/EXP-04_enthusiastic.png",
+    "method": "manual Act I beat"
+  },
+  "6:1": {
+    "speaker": "FLITWICK",
+    "expression": "concentrating",
+    "asset": "characters/FLITWICK/EXP-04_concentrating.png",
+    "method": "manual Act I beat"
+  },
+  "7:0": {
+    "speaker": "DUMBLEDORE",
+    "expression": "whimsical",
+    "asset": "characters/DUMBLEDORE/EXP-01_whimsical.png",
+    "method": "manual Act I beat"
+  },
+  "7:1": {
+    "speaker": "MCGONAGALL",
+    "expression": "stern",
+    "asset": "characters/MCGONAGALL/EXP-02_stern.png",
+    "method": "manual Act I beat"
+  },
+  "7:2": {
+    "speaker": "MCGONAGALL",
+    "expression": "stern",
+    "asset": "characters/MCGONAGALL/EXP-02_stern.png",
+    "method": "manual Act I beat"
+  },
+  "7:3": {
+    "speaker": "DUMBLEDORE",
+    "expression": "whimsical",
+    "asset": "characters/DUMBLEDORE/EXP-01_whimsical.png",
+    "method": "manual Act I beat"
+  },
+  "7:4": {
+    "speaker": "MCGONAGALL",
+    "expression": "composed",
+    "asset": "characters/MCGONAGALL/EXP-02_composed.png",
+    "method": "manual Act I beat"
+  },
+  "7:5": {
+    "speaker": "FLITWICK",
+    "expression": "surprised",
+    "asset": "characters/FLITWICK/EXP-04_surprised.png",
+    "method": "manual Act I beat"
+  },
+  "7:6": {
+    "speaker": "MCGONAGALL",
+    "expression": "composed",
+    "asset": "characters/MCGONAGALL/EXP-02_composed.png",
+    "method": "manual Act I beat"
+  },
+  "7:7": {
+    "speaker": "DUMBLEDORE",
+    "expression": "stern",
+    "asset": "characters/DUMBLEDORE/EXP-01_stern.png",
+    "method": "manual Act I beat"
+  },
+  "7:8": {
+    "speaker": "MCGONAGALL",
+    "expression": "stern",
+    "asset": "characters/MCGONAGALL/EXP-02_stern.png",
+    "method": "manual Act I beat"
+  },
+  "A2-01-E01-02": {
+    "speaker": "MCGONAGALL",
+    "expression": "stern",
+    "asset": "characters/MCGONAGALL/EXP-02_stern.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-01-E01-03": {
+    "speaker": "FLITWICK",
+    "expression": "surprised",
+    "asset": "characters/FLITWICK/EXP-04_surprised.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-01-E01-04": {
+    "speaker": "DUMBLEDORE",
+    "expression": "stern",
+    "asset": "characters/DUMBLEDORE/EXP-01_stern.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-01-E01-05": {
+    "speaker": "MCGONAGALL",
+    "expression": "composed",
+    "asset": "characters/MCGONAGALL/EXP-02_composed.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-01-LR": {
+    "speaker": "DUMBLEDORE",
+    "expression": "thoughtful",
+    "asset": "characters/DUMBLEDORE/EXP-01_thoughtful.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-01-LO": {
+    "speaker": "MCGONAGALL",
+    "expression": "composed",
+    "asset": "characters/MCGONAGALL/EXP-02_composed.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-01-LC": {
+    "speaker": "MCGONAGALL",
+    "expression": "neutral",
+    "asset": "characters/MCGONAGALL/EXP-02_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-01-LC1": {
+    "speaker": "MCGONAGALL",
+    "expression": "warm",
+    "asset": "characters/MCGONAGALL/EXP-02_warm.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-01-LC2": {
+    "speaker": "MCGONAGALL",
+    "expression": "neutral",
+    "asset": "characters/MCGONAGALL/EXP-02_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-01-P01-INTRO": {
+    "speaker": "MCGONAGALL",
+    "expression": "stern",
+    "asset": "characters/MCGONAGALL/EXP-02_stern.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-01-P01-WRONG": {
+    "speaker": "MCGONAGALL",
+    "expression": "stern",
+    "asset": "characters/MCGONAGALL/EXP-02_stern.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-01-P01-CORRECT": {
+    "speaker": "MCGONAGALL",
+    "expression": "warm",
+    "asset": "characters/MCGONAGALL/EXP-02_warm.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-01-P01-ASSIST": {
+    "speaker": "FLITWICK",
+    "expression": "concentrating",
+    "asset": "characters/FLITWICK/EXP-04_concentrating.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-01-E02-01": {
+    "speaker": "DUMBLEDORE",
+    "expression": "stern",
+    "asset": "characters/DUMBLEDORE/EXP-01_stern.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-01-E02-02": {
+    "speaker": "FLITWICK",
+    "expression": "concentrating",
+    "asset": "characters/FLITWICK/EXP-04_concentrating.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-01-E02-03": {
+    "speaker": "MCGONAGALL",
+    "expression": "neutral",
+    "asset": "characters/MCGONAGALL/EXP-02_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-01-E02-TRUST": {
+    "speaker": "MCGONAGALL",
+    "expression": "neutral",
+    "asset": "characters/MCGONAGALL/EXP-02_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-01-E02-CAUTION": {
+    "speaker": "MCGONAGALL",
+    "expression": "neutral",
+    "asset": "characters/MCGONAGALL/EXP-02_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-01-E02-04": {
+    "speaker": "DUMBLEDORE",
+    "expression": "stern",
+    "asset": "characters/DUMBLEDORE/EXP-01_stern.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-02-E01-02": {
+    "speaker": "PINCE",
+    "expression": "watchful",
+    "asset": "characters/PINCE/EXP-07_watchful.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-02-E01-04": {
+    "speaker": "PINCE",
+    "expression": "watchful",
+    "asset": "characters/PINCE/EXP-07_watchful.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-02-E01-05": {
+    "speaker": "PINCE",
+    "expression": "watchful",
+    "asset": "characters/PINCE/EXP-07_watchful.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-02-E01-06": {
+    "speaker": "PINCE",
+    "expression": "watchful",
+    "asset": "characters/PINCE/EXP-07_watchful.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-02-E01-07": {
+    "speaker": "PINCE",
+    "expression": "neutral",
+    "asset": "characters/PINCE/EXP-07_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-02-P01-INTRO": {
+    "speaker": "PINCE",
+    "expression": "watchful",
+    "asset": "characters/PINCE/EXP-07_watchful.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-02-P01-WRONG": {
+    "speaker": "PINCE",
+    "expression": "stern",
+    "asset": "characters/PINCE/EXP-07_stern.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-02-P01-CORRECT": {
+    "speaker": "PINCE",
+    "expression": "watchful",
+    "asset": "characters/PINCE/EXP-07_watchful.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-02-P01-ASSIST": {
+    "speaker": "PINCE",
+    "expression": "watchful",
+    "asset": "characters/PINCE/EXP-07_watchful.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-02-E02-01": {
+    "speaker": "MCGONAGALL",
+    "expression": "neutral",
+    "asset": "characters/MCGONAGALL/EXP-02_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-02-E02-02": {
+    "speaker": "PINCE",
+    "expression": "watchful",
+    "asset": "characters/PINCE/EXP-07_watchful.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-02-PEE-H": {
+    "speaker": "PEEVES",
+    "expression": "laughing",
+    "asset": "characters/PEEVES/EXP-03_laughing.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-02-PEE-N": {
+    "speaker": "PEEVES",
+    "expression": "scheming",
+    "asset": "characters/PEEVES/EXP-03_scheming.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-02-PEE-L": {
+    "speaker": "PEEVES",
+    "expression": "neutral",
+    "asset": "characters/PEEVES/EXP-03_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-02-PEE-L1": {
+    "speaker": "PEEVES",
+    "expression": "scheming",
+    "asset": "characters/PEEVES/EXP-03_scheming.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-02-PEE-L2": {
+    "speaker": "PEEVES",
+    "expression": "scheming",
+    "asset": "characters/PEEVES/EXP-03_scheming.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-02-PEE-L3": {
+    "speaker": "PEEVES",
+    "expression": "neutral",
+    "asset": "characters/PEEVES/EXP-03_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-02-PEE-C": {
+    "speaker": "PEEVES",
+    "expression": "mischievous",
+    "asset": "characters/PEEVES/EXP-03_mischievous.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-02-PEE-GM": {
+    "speaker": "PINCE",
+    "expression": "watchful",
+    "asset": "characters/PINCE/EXP-07_watchful.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-03-E01-02": {
+    "speaker": "UNKNOWN FIGURE",
+    "expression": "indistinct",
+    "asset": "characters/KEEPER/EXP-10_indistinct.png",
+    "method": "reveal-safe override"
+  },
+  "A2-03-E01-03": {
+    "speaker": "UNKNOWN FIGURE",
+    "expression": "indistinct",
+    "asset": "characters/KEEPER/EXP-10_indistinct.png",
+    "method": "reveal-safe override"
+  },
+  "A2-03-E01-04": {
+    "speaker": "MCGONAGALL",
+    "expression": "neutral",
+    "asset": "characters/MCGONAGALL/EXP-02_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-03-E01-05": {
+    "speaker": "UNKNOWN FIGURE",
+    "expression": "indistinct",
+    "asset": "characters/KEEPER/EXP-10_indistinct.png",
+    "method": "reveal-safe override"
+  },
+  "A2-03-D01-A": {
+    "speaker": "UNKNOWN FIGURE",
+    "expression": "indistinct",
+    "asset": "characters/KEEPER/EXP-10_indistinct.png",
+    "method": "reveal-safe override"
+  },
+  "A2-03-D01-B": {
+    "speaker": "UNKNOWN FIGURE",
+    "expression": "indistinct",
+    "asset": "characters/KEEPER/EXP-10_indistinct.png",
+    "method": "reveal-safe override"
+  },
+  "A2-03-D01-C": {
+    "speaker": "UNKNOWN FIGURE",
+    "expression": "indistinct",
+    "asset": "characters/KEEPER/EXP-10_indistinct.png",
+    "method": "reveal-safe override"
+  },
+  "A2-03-E02-01": {
+    "speaker": "UNKNOWN FIGURE",
+    "expression": "indistinct",
+    "asset": "characters/KEEPER/EXP-10_indistinct.png",
+    "method": "reveal-safe override"
+  },
+  "A2-03-E02-02": {
+    "speaker": "MCGONAGALL",
+    "expression": "neutral",
+    "asset": "characters/MCGONAGALL/EXP-02_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-03-E02-03": {
+    "speaker": "UNKNOWN FIGURE",
+    "expression": "indistinct",
+    "asset": "characters/KEEPER/EXP-10_indistinct.png",
+    "method": "reveal-safe override"
+  },
+  "A2-03-E02-04": {
+    "speaker": "MCGONAGALL",
+    "expression": "neutral",
+    "asset": "characters/MCGONAGALL/EXP-02_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-04-E01-01": {
+    "speaker": "PINCE",
+    "expression": "neutral",
+    "asset": "characters/PINCE/EXP-07_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-04-E01-02": {
+    "speaker": "MCGONAGALL",
+    "expression": "neutral",
+    "asset": "characters/MCGONAGALL/EXP-02_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-04-FIND-K": {
+    "speaker": "PINCE",
+    "expression": "stern",
+    "asset": "characters/PINCE/EXP-07_stern.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-04-FIND-R": {
+    "speaker": "PINCE",
+    "expression": "neutral",
+    "asset": "characters/PINCE/EXP-07_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-04-FIND-N": {
+    "speaker": "MCGONAGALL",
+    "expression": "neutral",
+    "asset": "characters/MCGONAGALL/EXP-02_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-04-E02-01": {
+    "speaker": "MCGONAGALL",
+    "expression": "stern",
+    "asset": "characters/MCGONAGALL/EXP-02_stern.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-05-E01-01": {
+    "speaker": "MCGONAGALL",
+    "expression": "neutral",
+    "asset": "characters/MCGONAGALL/EXP-02_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-05-E01-02": {
+    "speaker": "PINCE",
+    "expression": "neutral",
+    "asset": "characters/PINCE/EXP-07_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-05-P01-INTRO": {
+    "speaker": "MCGONAGALL",
+    "expression": "stern",
+    "asset": "characters/MCGONAGALL/EXP-02_stern.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-05-P01-WRONG": {
+    "speaker": "MCGONAGALL",
+    "expression": "neutral",
+    "asset": "characters/MCGONAGALL/EXP-02_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-05-P01-CORRECT": {
+    "speaker": "MCGONAGALL",
+    "expression": "neutral",
+    "asset": "characters/MCGONAGALL/EXP-02_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-05-P01-MEM-INTRO": {
+    "speaker": "PINCE",
+    "expression": "watchful",
+    "asset": "characters/PINCE/EXP-07_watchful.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-05-P01-MEM-WRONG": {
+    "speaker": "PINCE",
+    "expression": "watchful",
+    "asset": "characters/PINCE/EXP-07_watchful.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-05-P01-MEM-CORRECT": {
+    "speaker": "MCGONAGALL",
+    "expression": "neutral",
+    "asset": "characters/MCGONAGALL/EXP-02_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-05-P01-MEM-02": {
+    "speaker": "PINCE",
+    "expression": "neutral",
+    "asset": "characters/PINCE/EXP-07_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-05-P01-ASSIST": {
+    "speaker": "MCGONAGALL",
+    "expression": "stern",
+    "asset": "characters/MCGONAGALL/EXP-02_stern.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-05-E02-02": {
+    "speaker": "MCGONAGALL",
+    "expression": "stern",
+    "asset": "characters/MCGONAGALL/EXP-02_stern.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-06-CS01-01": {
+    "speaker": "ELSPETH",
+    "expression": "laughing",
+    "asset": "characters/ELSPETH/EXP-09_laughing.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-06-CS01-02": {
+    "speaker": "MARA",
+    "expression": "affectionate",
+    "asset": "characters/MARA/EXP-08_affectionate.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-06-CS01-03": {
+    "speaker": "ELSPETH",
+    "expression": "laughing",
+    "asset": "characters/ELSPETH/EXP-09_laughing.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-06-CS01-04": {
+    "speaker": "MARA",
+    "expression": "neutral",
+    "asset": "characters/MARA/EXP-08_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-06-CS01-05": {
+    "speaker": "MARA",
+    "expression": "inspired",
+    "asset": "characters/MARA/EXP-08_inspired.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-06-CS01-06": {
+    "speaker": "ELSPETH",
+    "expression": "sincere",
+    "asset": "characters/ELSPETH/EXP-09_sincere.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-06-CS01-07": {
+    "speaker": "MARA",
+    "expression": "affectionate",
+    "asset": "characters/MARA/EXP-08_affectionate.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-06-CS01-08": {
+    "speaker": "ELSPETH",
+    "expression": "neutral",
+    "asset": "characters/ELSPETH/EXP-09_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-06-CS01-09": {
+    "speaker": "MARA",
+    "expression": "neutral",
+    "asset": "characters/MARA/EXP-08_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-06-CS01-10": {
+    "speaker": "ELSPETH",
+    "expression": "neutral",
+    "asset": "characters/ELSPETH/EXP-09_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-06-P01-INTRO": {
+    "speaker": "MCGONAGALL",
+    "expression": "composed",
+    "asset": "characters/MCGONAGALL/EXP-02_composed.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-06-P01-WRONG": {
+    "speaker": "MCGONAGALL",
+    "expression": "neutral",
+    "asset": "characters/MCGONAGALL/EXP-02_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-06-P01-CORRECT": {
+    "speaker": "MCGONAGALL",
+    "expression": "neutral",
+    "asset": "characters/MCGONAGALL/EXP-02_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-06-P01-ASSIST": {
+    "speaker": "MCGONAGALL",
+    "expression": "neutral",
+    "asset": "characters/MCGONAGALL/EXP-02_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-06-E02-02": {
+    "speaker": "DUMBLEDORE",
+    "expression": "thoughtful",
+    "asset": "characters/DUMBLEDORE/EXP-01_thoughtful.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A2-06-E02-03": {
+    "speaker": "MCGONAGALL",
+    "expression": "stern",
+    "asset": "characters/MCGONAGALL/EXP-02_stern.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-01-E01-02": {
+    "speaker": "FLITWICK",
+    "expression": "concentrating",
+    "asset": "characters/FLITWICK/EXP-04_concentrating.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-01-E01-03": {
+    "speaker": "DUMBLEDORE",
+    "expression": "stern",
+    "asset": "characters/DUMBLEDORE/EXP-01_stern.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-01-E01-04": {
+    "speaker": "KEEPER",
+    "expression": "agitated",
+    "asset": "characters/KEEPER/EXP-10_agitated.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-01-CB-A": {
+    "speaker": "KEEPER",
+    "expression": "neutral",
+    "asset": "characters/KEEPER/EXP-10_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-01-CB-B": {
+    "speaker": "KEEPER",
+    "expression": "neutral",
+    "asset": "characters/KEEPER/EXP-10_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-01-CB-C": {
+    "speaker": "KEEPER",
+    "expression": "neutral",
+    "asset": "characters/KEEPER/EXP-10_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-01-E01-05": {
+    "speaker": "MCGONAGALL",
+    "expression": "stern",
+    "asset": "characters/MCGONAGALL/EXP-02_stern.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-01-E02-01": {
+    "speaker": "KEEPER",
+    "expression": "agitated",
+    "asset": "characters/KEEPER/EXP-10_agitated.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-01-E02-02": {
+    "speaker": "DUMBLEDORE",
+    "expression": "neutral",
+    "asset": "characters/DUMBLEDORE/EXP-01_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-01-E02-03": {
+    "speaker": "FLITWICK",
+    "expression": "neutral",
+    "asset": "characters/FLITWICK/EXP-04_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-01-E02-04": {
+    "speaker": "FLITWICK",
+    "expression": "neutral",
+    "asset": "characters/FLITWICK/EXP-04_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-01-E02-05": {
+    "speaker": "KEEPER",
+    "expression": "neutral",
+    "asset": "characters/KEEPER/EXP-10_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-01-E02-06": {
+    "speaker": "MCGONAGALL",
+    "expression": "neutral",
+    "asset": "characters/MCGONAGALL/EXP-02_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-02-E01-01": {
+    "speaker": "MCGONAGALL",
+    "expression": "stern",
+    "asset": "characters/MCGONAGALL/EXP-02_stern.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-02-E01-02": {
+    "speaker": "FLITWICK",
+    "expression": "concentrating",
+    "asset": "characters/FLITWICK/EXP-04_concentrating.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-02-P01-01": {
+    "speaker": "DUMBLEDORE",
+    "expression": "thoughtful",
+    "asset": "characters/DUMBLEDORE/EXP-01_thoughtful.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-02-P01-02": {
+    "speaker": "MCGONAGALL",
+    "expression": "neutral",
+    "asset": "characters/MCGONAGALL/EXP-02_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-02-P01-WRONG": {
+    "speaker": "MCGONAGALL",
+    "expression": "stern",
+    "asset": "characters/MCGONAGALL/EXP-02_stern.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-02-P01-03": {
+    "speaker": "KEEPER",
+    "expression": "neutral",
+    "asset": "characters/KEEPER/EXP-10_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-02-P01-04": {
+    "speaker": "FLITWICK",
+    "expression": "concentrating",
+    "asset": "characters/FLITWICK/EXP-04_concentrating.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-02-P01-05": {
+    "speaker": "FLITWICK",
+    "expression": "concentrating",
+    "asset": "characters/FLITWICK/EXP-04_concentrating.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-02-P01-06": {
+    "speaker": "KEEPER",
+    "expression": "reconciled",
+    "asset": "characters/KEEPER/EXP-10_reconciled.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-02-P01-07": {
+    "speaker": "DUMBLEDORE",
+    "expression": "thoughtful",
+    "asset": "characters/DUMBLEDORE/EXP-01_thoughtful.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-02-P01-08": {
+    "speaker": "FLITWICK",
+    "expression": "neutral",
+    "asset": "characters/FLITWICK/EXP-04_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-02-E02-01": {
+    "speaker": "KEEPER",
+    "expression": "neutral",
+    "asset": "characters/KEEPER/EXP-10_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-02-E02-02": {
+    "speaker": "MCGONAGALL",
+    "expression": "neutral",
+    "asset": "characters/MCGONAGALL/EXP-02_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-02-E02-03": {
+    "speaker": "DUMBLEDORE",
+    "expression": "stern",
+    "asset": "characters/DUMBLEDORE/EXP-01_stern.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-03-E01-01": {
+    "speaker": "KEEPER",
+    "expression": "reconciled",
+    "asset": "characters/KEEPER/EXP-10_reconciled.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-03-E01-02": {
+    "speaker": "KEEPER",
+    "expression": "reconciled",
+    "asset": "characters/KEEPER/EXP-10_reconciled.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-03-E01-03": {
+    "speaker": "MCGONAGALL",
+    "expression": "neutral",
+    "asset": "characters/MCGONAGALL/EXP-02_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-03-E01-04": {
+    "speaker": "DUMBLEDORE",
+    "expression": "neutral",
+    "asset": "characters/DUMBLEDORE/EXP-01_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-03-E01-05": {
+    "speaker": "DUMBLEDORE",
+    "expression": "stern",
+    "asset": "characters/DUMBLEDORE/EXP-01_stern.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-03-CS-A01": {
+    "speaker": "KEEPER",
+    "expression": "neutral",
+    "asset": "characters/KEEPER/EXP-10_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-03-CS-A02": {
+    "speaker": "DUMBLEDORE",
+    "expression": "thoughtful",
+    "asset": "characters/DUMBLEDORE/EXP-01_thoughtful.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-03-CS-A03": {
+    "speaker": "KEEPER",
+    "expression": "neutral",
+    "asset": "characters/KEEPER/EXP-10_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-03-CS-A04": {
+    "speaker": "KEEPER",
+    "expression": "reconciled",
+    "asset": "characters/KEEPER/EXP-10_reconciled.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-03-CS-A05": {
+    "speaker": "MCGONAGALL",
+    "expression": "neutral",
+    "asset": "characters/MCGONAGALL/EXP-02_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-03-CS-B01": {
+    "speaker": "KEEPER",
+    "expression": "neutral",
+    "asset": "characters/KEEPER/EXP-10_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-03-CS-B02": {
+    "speaker": "FLITWICK",
+    "expression": "concentrating",
+    "asset": "characters/FLITWICK/EXP-04_concentrating.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-03-CS-B03": {
+    "speaker": "KEEPER",
+    "expression": "neutral",
+    "asset": "characters/KEEPER/EXP-10_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-03-CS-B04": {
+    "speaker": "DUMBLEDORE",
+    "expression": "neutral",
+    "asset": "characters/DUMBLEDORE/EXP-01_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-03-CS-B05": {
+    "speaker": "KEEPER",
+    "expression": "reconciled",
+    "asset": "characters/KEEPER/EXP-10_reconciled.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-03-CS-B06": {
+    "speaker": "FLITWICK",
+    "expression": "concentrating",
+    "asset": "characters/FLITWICK/EXP-04_concentrating.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-03-CS-C01": {
+    "speaker": "KEEPER",
+    "expression": "neutral",
+    "asset": "characters/KEEPER/EXP-10_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-03-CS-C02": {
+    "speaker": "DUMBLEDORE",
+    "expression": "thoughtful",
+    "asset": "characters/DUMBLEDORE/EXP-01_thoughtful.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-03-CS-C03": {
+    "speaker": "KEEPER",
+    "expression": "neutral",
+    "asset": "characters/KEEPER/EXP-10_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-03-CS-C04": {
+    "speaker": "DUMBLEDORE",
+    "expression": "neutral",
+    "asset": "characters/DUMBLEDORE/EXP-01_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-03-CS-C05": {
+    "speaker": "KEEPER",
+    "expression": "neutral",
+    "asset": "characters/KEEPER/EXP-10_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-03-CS-C07": {
+    "speaker": "MCGONAGALL",
+    "expression": "neutral",
+    "asset": "characters/MCGONAGALL/EXP-02_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-03-E02-01": {
+    "speaker": "DUMBLEDORE",
+    "expression": "thoughtful",
+    "asset": "characters/DUMBLEDORE/EXP-01_thoughtful.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-04-CS01-02": {
+    "speaker": "FLITWICK",
+    "expression": "enthusiastic",
+    "asset": "characters/FLITWICK/EXP-04_enthusiastic.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-04-CS01-03": {
+    "speaker": "MCGONAGALL",
+    "expression": "composed",
+    "asset": "characters/MCGONAGALL/EXP-02_composed.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-04-CS01-04": {
+    "speaker": "PEEVES",
+    "expression": "laughing",
+    "asset": "characters/PEEVES/EXP-03_laughing.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-04-CS01-05": {
+    "speaker": "MCGONAGALL",
+    "expression": "neutral",
+    "asset": "characters/MCGONAGALL/EXP-02_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-04-CS01-06": {
+    "speaker": "PEEVES",
+    "expression": "laughing",
+    "asset": "characters/PEEVES/EXP-03_laughing.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-04-PEE-H": {
+    "speaker": "PEEVES",
+    "expression": "laughing",
+    "asset": "characters/PEEVES/EXP-03_laughing.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-04-END-A": {
+    "speaker": "DUMBLEDORE",
+    "expression": "thoughtful",
+    "asset": "characters/DUMBLEDORE/EXP-01_thoughtful.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-04-END-B": {
+    "speaker": "DUMBLEDORE",
+    "expression": "neutral",
+    "asset": "characters/DUMBLEDORE/EXP-01_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-04-END-C": {
+    "speaker": "DUMBLEDORE",
+    "expression": "thoughtful",
+    "asset": "characters/DUMBLEDORE/EXP-01_thoughtful.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-04-E01-01": {
+    "speaker": "DUMBLEDORE",
+    "expression": "neutral",
+    "asset": "characters/DUMBLEDORE/EXP-01_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-04-CS02-02": {
+    "speaker": "DUMBLEDORE",
+    "expression": "thoughtful",
+    "asset": "characters/DUMBLEDORE/EXP-01_thoughtful.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-04-CS02-03": {
+    "speaker": "DUMBLEDORE",
+    "expression": "thoughtful",
+    "asset": "characters/DUMBLEDORE/EXP-01_thoughtful.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-04-CS02-04": {
+    "speaker": "DUMBLEDORE",
+    "expression": "neutral",
+    "asset": "characters/DUMBLEDORE/EXP-01_neutral.png",
+    "method": "draft keyword cue; Story review"
+  },
+  "A3-04-CS02-05": {
+    "speaker": "DUMBLEDORE",
+    "expression": "neutral",
+    "asset": "characters/DUMBLEDORE/EXP-01_neutral.png",
+    "method": "draft keyword cue; Story review"
+  }
+}
