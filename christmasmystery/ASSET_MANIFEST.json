@@ -1,6 +1,6 @@
 {
-  "release": "V5.4 RC1 integration candidate",
-  "baseline": "Hogwarts_Christmas_V5.4_Directors_Cut_Hotfix.zip",
+  "release": "V5.4 RC2",
+  "baseline": "Hogwarts_Christmas_V5.4_RC1_GM_Testing.zip",
   "asset_ids": {
     "BG-01": "assets/v5/backgrounds/BG-01_CastleExterior.png",
     "BG-02": "assets/v5/backgrounds/BG-02_GreatHall.png",
@@ -30,7 +30,27 @@
     "DC-CLOCK": "assets/rc1/backgrounds/DC-BG-07_HiddenClockRoom.png",
     "DC-FROZEN-HALL": "assets/rc1/backgrounds/DC-BG-02_FrozenGreatHall.png",
     "DC-FROZEN-LIB": "assets/rc1/backgrounds/DC-BG-03_FrozenLibrary.png",
-    "DC-FROZEN-COURT": "assets/rc1/backgrounds/DC-BG-05_FrozenCourtyard.png"
+    "DC-FROZEN-COURT": "assets/rc1/backgrounds/DC-BG-05_FrozenCourtyard.png",
+    "RC2-DUMBLEDORE-COMIC": "assets/rc2/dumbledore-comic.png",
+    "RC2-DUMBLEDORE": "assets/rc2/dumbledore.png",
+    "RC2-ENVELOPE-CLOCK": "assets/rc2/envelope-clock.png",
+    "RC2-FLITWICK": "assets/rc2/flitwick.png",
+    "RC2-HAT-SEATED": "assets/rc2/hat-seated.png",
+    "RC2-KEEPER-REACHING": "assets/rc2/keeper-reaching.png",
+    "RC2-KEEPER": "assets/rc2/keeper.png",
+    "RC2-LIBRARY-SEARCH": "assets/rc2/library-search.jpg",
+    "RC2-MCGONAGALL-BELL-MEDIUM": "assets/rc2/mcgonagall-bell-medium.png",
+    "RC2-MCGONAGALL-CONCERN": "assets/rc2/mcgonagall-concern.png",
+    "RC2-MCGONAGALL": "assets/rc2/mcgonagall.png",
+    "RC2-MIRROR-REVERSE": "assets/rc2/mirror-reverse.png",
+    "RC2-OWL-0": "assets/rc2/owl-0.png",
+    "RC2-OWL-1": "assets/rc2/owl-1.png",
+    "RC2-OWL-2": "assets/rc2/owl-2.png",
+    "RC2-PEEVES": "assets/rc2/peeves.png",
+    "RC2-PINCE": "assets/rc2/pince.png",
+    "RC2-SEAL-CLOCK": "assets/rc2/seal-clock.png",
+    "RC2-SNAPE": "assets/rc2/snape.png",
+    "RC2-WINDOW-BARS": "assets/rc2/window-bars.png"
   },
   "audio": {
     "thirteen_bells": "assets/audio/thirteen_bells.wav",
@@ -87,11 +107,6 @@
       "path": "assets/images/observatory.webp",
       "sha256": "3f39f1d87f6cb2d8153513d2f0b35450ba5098ea4c081cfef18247c48a5e6032",
       "bytes": 17264
-    },
-    {
-      "path": "assets/manifest.json",
-      "sha256": "2208acb0b678b52737aee865e84ca1807e4e5a909ffea7b72015cf2536d5c5c3",
-      "bytes": 1608
     },
     {
       "path": "assets/props/cache.html",
@@ -609,6 +624,106 @@
       "bytes": 2178162
     },
     {
+      "path": "assets/rc2/dumbledore-comic.png",
+      "sha256": "fa45615132d897ee9ea05037f49d0371ccb42b39306523b28210053d8d9fd2c4",
+      "bytes": 780299
+    },
+    {
+      "path": "assets/rc2/dumbledore.png",
+      "sha256": "c3a408526336f74858c0cb68cf96ad2dca5816588ffbc6cf810f96d6536f13bd",
+      "bytes": 412960
+    },
+    {
+      "path": "assets/rc2/envelope-clock.png",
+      "sha256": "1379544234ddac8e57333be00f46d66cc9464ef5d3fd6b286c0a617b35e21480",
+      "bytes": 474558
+    },
+    {
+      "path": "assets/rc2/flitwick.png",
+      "sha256": "2f9e410fdaa2da092811f1e9e17f8bb827b2cc5427aa35d4559054b241b91fb6",
+      "bytes": 591820
+    },
+    {
+      "path": "assets/rc2/hat-seated.png",
+      "sha256": "96b36f840f510c8725060343b017d870c4da93659e56d11e499f45e06d46f446",
+      "bytes": 427275
+    },
+    {
+      "path": "assets/rc2/keeper-reaching.png",
+      "sha256": "2eb80a833e9c6fa77f61e7993286f1fdc7ba862b073593f04e6e495466f09916",
+      "bytes": 422825
+    },
+    {
+      "path": "assets/rc2/keeper.png",
+      "sha256": "9f83f46caacbf43a2976ee7ef025f99d55fc63a776cd8227fa16cc53abe2495b",
+      "bytes": 355423
+    },
+    {
+      "path": "assets/rc2/library-search.jpg",
+      "sha256": "c4b91f4851db85912d4966cc41634fe181aa543cb7aeeafa5c8a5b6e65d21a91",
+      "bytes": 1493598
+    },
+    {
+      "path": "assets/rc2/mcgonagall-bell-medium.png",
+      "sha256": "7f5f8a4a8ebbcc59aabea735ec4d7ac9276547173eb17d4b149cd51c4d11e2b2",
+      "bytes": 427688
+    },
+    {
+      "path": "assets/rc2/mcgonagall-concern.png",
+      "sha256": "7e046f829816665e2ffa43483c2bcb86caa76a53b8475146c6aadf2bd524dc80",
+      "bytes": 702302
+    },
+    {
+      "path": "assets/rc2/mcgonagall.png",
+      "sha256": "4b8e66d5d2138b62ed4d74490293cc732ac2c877a38ed541405c5c5f633341f3",
+      "bytes": 411771
+    },
+    {
+      "path": "assets/rc2/mirror-reverse.png",
+      "sha256": "7586799643c9b4183314f0fe190e6d1333bd227d9ce7061870ca481ac164ab47",
+      "bytes": 182835
+    },
+    {
+      "path": "assets/rc2/owl-0.png",
+      "sha256": "98cdeea4319607e72f331ecad355ed07e53659209589d31bfd9afecbdc75977a",
+      "bytes": 97308
+    },
+    {
+      "path": "assets/rc2/owl-1.png",
+      "sha256": "ac2af1309dff5cf381641112bd24632809c91c76fffa3f336465ff2604ce7f32",
+      "bytes": 117022
+    },
+    {
+      "path": "assets/rc2/owl-2.png",
+      "sha256": "da5bafab385b722f4fda8eb6907ca4e1f76946025b9e7d7896eb52e596a5c0ad",
+      "bytes": 87089
+    },
+    {
+      "path": "assets/rc2/peeves.png",
+      "sha256": "993b82d708deb4e0196654f9faaa4b0f2ec4208acb7157eaad0b68fb9aa37637",
+      "bytes": 498651
+    },
+    {
+      "path": "assets/rc2/pince.png",
+      "sha256": "70e416d0d0233552956ca2dcfa30d479f41aa9b353b49ce28223a461d155a78e",
+      "bytes": 505489
+    },
+    {
+      "path": "assets/rc2/seal-clock.png",
+      "sha256": "9a5f1aaa15c9cbbf802a4173b4fefaed7b56e7f1e0a06bfa8324ecd561b8fea5",
+      "bytes": 343038
+    },
+    {
+      "path": "assets/rc2/snape.png",
+      "sha256": "2b2940d35ada3f6e94fd63e37d7b5ad4be8eefcc9d3c99da1f0e74a5b93aeb5c",
+      "bytes": 120311
+    },
+    {
+      "path": "assets/rc2/window-bars.png",
+      "sha256": "f9873bbc4f8ba767becbdd1fe4c34c912f6fde1eb969acf600f6d1e38b595105",
+      "bytes": 4226585
+    },
+    {
       "path": "assets/runtime/ELSPETH.png",
       "sha256": "c9c89e042115966033815ce6b313b9cb16fc24cbfa1d07b99825d1c2d5affa86",
       "bytes": 126990
@@ -1122,6 +1237,12 @@
       "path": "assets/v5/source_documents/phase_one_asset_manifest.csv",
       "sha256": "ad846a3e89d81ff7df7a872d5a0736aa6f905b5612fecfad3aa4615f4e3fc2ab",
       "bytes": 4170
+    },
+    {
+      "path": "assets/manifest.json",
+      "sha256": "420902ecc4f31fd3d020df422b1785321758eb5ee6013f0cf85876e1c0f4defe",
+      "bytes": 2606
     }
-  ]
+  ],
+  "derivative_provenance": "Runtime crops, masks, orientation, compositing and seal correction from existing approved media; interim variants, not newly approved character designs. See tests/build_rc2_assets.py."
 }

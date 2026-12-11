@@ -1,2 +1,2 @@
-# Project status
-V5.4 RC1 integration candidate built from hotfix; state and browser-control regression passed. Full artwork/device review, line-by-line staging, final recording and animation remain open. See INTEGRATION_REPORT.md and KNOWN_ISSUES.md.
+# RC2 status
+Integrated visual and interaction revision, state and inline Chromium control tests passed. Approval screenshots ready for Creative Director review. Device test, visual approval, bespoke character art, final audio and animation, and timed family playthrough pending. RC1 GM Testing rollback unchanged. See KNOWN_ISSUES.md.

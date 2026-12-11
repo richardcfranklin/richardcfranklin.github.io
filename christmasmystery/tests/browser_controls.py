@@ -13,7 +13,7 @@ with sync_playwright() as p:
  def setup(n):
   page=b.new_page(viewport={'width':1280,'height':720} if n!=10 else {'width':1024,'height':768},reduced_motion='reduce');page.set_default_timeout(3500);page.on('pageerror',lambda e:errors.append(str(e)));page.set_content(html,wait_until='domcontentloaded',timeout=6000)
   page.evaluate('''assets=>{window.__assets=assets;window.__save={};Object.defineProperty(window,'localStorage',{configurable:true,value:{getItem:k=>window.__save[k]??null,setItem:(k,v)=>window.__save[k]=String(v),clear:()=>window.__save={}}});const d=Object.getOwnPropertyDescriptor(Element.prototype,'innerHTML');Object.defineProperty(Element.prototype,'innerHTML',{configurable:true,get:d.get,set(v){d.set.call(this,v.replace(/src="(assets\\/[^\"]+)"/g,(m,p)=>'src="'+(window.__assets[p]||p)+'"'))}})}''',assets)
-  for f in ['assets','data','story','state','bell-track','audio','hotfix','visual','rc-art','game','authorized','later','rc-final']:
+  for f in ['assets','data','story','state','bell-track','audio','hotfix','visual','rc-art','game','authorized','later','rc-final','rc2']:
    src=(root/'js'/f'{f}.js').read_text()
    if f in ('assets','rc-art'):src+='\nfor(const k in ASSETS)if(window.__assets[ASSETS[k]])ASSETS[k]=window.__assets[ASSETS[k]];'
    page.add_script_tag(content=src)
@@ -40,7 +40,7 @@ with sync_playwright() as p:
    click('libraryFinish');step('mirrorTurn');step('borrow')
   if room=='potions':
    for i,v in enumerate([1,2,0]):page.locator(f'[data-bottle="{i}"]').evaluate('(el,v)=>{el.value=String(v);el.dispatchEvent(new Event("input",{bubbles:true}))}',v)
-   step('checkPotions');step('transferDone')
+   step('checkPotions')
   if room=='courtyard':
    for i in range(3):step(f'peeves:{i}:0')
   if room=='astronomy':step('star:2');step('starDone')

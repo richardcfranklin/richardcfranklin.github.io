@@ -1,0 +1,28 @@
+/tmp/rc2/Hogwarts_Christmas_V5.4_RC1/tests/rc2_browser.py:32: SyntaxWarning: invalid escape sequence '\/'
+  paths=page.evaluate('''()=>{let all=[...document.querySelectorAll('#scene img')].map(i=>i.getAttribute('src')).filter(p=>p&&p.startsWith('assets/'));let b=document.querySelector('#scene').style.backgroundImage.match(/assets\/[^"')]+/);if(b)all.push(b[0]);return [...new Set(all)]}''')
+/tmp/rc2/Hogwarts_Christmas_V5.4_RC1/tests/rc2_browser.py:34: SyntaxWarning: invalid escape sequence '\/'
+  page.evaluate('''map=>{for(const i of document.querySelectorAll('#scene img')){let p=i.getAttribute('src');if(map[p])i.src=map[p]}let el=document.querySelector('#scene'),m=el.style.backgroundImage.match(/assets\/[^"')]+/);if(m&&map[m[0]])el.style.backgroundImage='url("'+map[m[0]]+'")'}''',mapping)
+/tmp/rc2/Hogwarts_Christmas_V5.4_RC1/tests/rc2_browser.py:35: SyntaxWarning: invalid escape sequence '\('
+  page.evaluate('''async()=>{await Promise.all([...document.querySelectorAll('#scene img')].map(i=>i.decode().catch(()=>{})));let bg=document.querySelector('#scene').style.backgroundImage.match(/^url\("?(.*?)"?\)$/);if(bg){let i=new Image();i.src=bg[1];await i.decode().catch(()=>{})}}''')
+rendered 01-library-search 1 art paths
+rendered 02-mirror-engraving-dialogue 2 art paths
+rendered 03-mirror-reverse 3 art paths
+rendered 04-witness-report 1 art paths
+rendered 05-witness-filed 1 art paths
+rendered 06-archive-record 1 art paths
+rendered 07-archive-filed 1 art paths
+rendered 08-memory-warm 1 art paths
+rendered 09-clock-room 1 art paths
+rendered 10-ending-choices 1 art paths
+rendered 11-christmas-celebration 2 art paths
+Six-player browser control path complete; actual artwork loaded for 11 frames; no page exceptions.
+rendered 12-owl-window 5 art paths
+rendered 13-hat-on-stool 2 art paths
+rendered 14-snape-medium 2 art paths
+rendered 15-peeves-medium 2 art paths
+rendered 16-dumbledore-medium 2 art paths
+rendered 17-mcgonagall-bell 2 art paths
+rendered 18-tablet-witness 1 art paths
+rendered 19-tablet-archive 1 art paths
+rendered 20-keeper-reflection 3 art paths
+Tablet-size staging screenshots complete; no page exceptions.
