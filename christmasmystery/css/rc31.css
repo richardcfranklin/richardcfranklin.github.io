@@ -1,0 +1,36 @@
+/* RC3.1 presentation refinements */
+header{background:linear-gradient(to bottom,rgba(8,10,14,.62),rgba(8,10,14,.14));backdrop-filter:blur(3px)}
+header .small{opacity:.88}
+#journalBtn,#invBtn{display:none!important}
+header button{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.28)}
+.rc31Portrait{max-height:min(62vh,620px);object-fit:contain;filter:drop-shadow(0 16px 24px rgba(0,0,0,.35))}
+.rc31KeeperGlow{position:relative;display:flex;justify-content:center;align-items:flex-end;min-height:42vh}
+.rc31KeeperGlow:before{content:'';position:absolute;width:48vmin;height:48vmin;border-radius:50%;background:radial-gradient(circle,rgba(177,221,234,.28),rgba(109,166,191,.18) 42%,rgba(0,0,0,0) 72%);filter:blur(10px)}
+.rc31KeeperArt{position:relative;max-height:min(60vh,560px)}
+.rc31LetterScreen{background:rgba(0,0,0,.72);border-color:rgba(255,255,255,.16)}
+.rc31LetterStage{display:grid;grid-template-columns:minmax(280px,1.1fr) minmax(260px,.9fr);gap:18px;align-items:center}
+.rc31LetterBlack{background:#000;border-radius:16px;padding:16px;display:flex;justify-content:center;align-items:center;min-height:50vh}
+.rc31LetterBlack img{max-width:100%;max-height:48vh;object-fit:contain;box-shadow:0 16px 32px rgba(0,0,0,.45)}
+.rc31Envelope .envelope{max-width:min(48vw,360px)}
+.rc31SealPanel{position:relative;display:flex;justify-content:center;align-items:center;min-height:220px}.rc31SealPanel .sealGlow{position:absolute;inset:auto;opacity:.8}.rc31Seal{max-width:220px;position:relative;border-radius:50%;box-shadow:0 10px 24px rgba(0,0,0,.25)}
+.rc31ArchivePanel .mirrorReverse{max-width:240px;margin:auto}
+.rc31ArchiveRefs{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:14px 0}
+.rc31ArchiveSide{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:10px;text-align:center}
+.rc31ArchiveSide img{max-width:100%;max-height:260px;object-fit:contain;border-radius:10px;box-shadow:0 8px 16px rgba(0,0,0,.18)}
+.rc31ScrapDeck{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.rc31ScrapCard{display:flex;flex-direction:column;gap:8px;align-items:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:10px;color:inherit}
+.rc31ScrapCard img{width:100%;height:120px;object-fit:cover;border-radius:8px;background:#f7f0df}
+.rc31ScrapCard span{font-size:.83rem;line-height:1.2}
+.rc31ReadPaper{display:flex;flex-direction:column;gap:10px}.rc31ReadPaper img{max-width:100%;max-height:340px;object-fit:contain;background:#f7f0df;border-radius:10px;padding:6px}
+.rc31ReadControls{display:flex;justify-content:center}
+.rc31Bottle .rc31PotionFrame{display:flex;justify-content:center;align-items:center;min-height:220px;border-radius:18px;background:rgba(255,255,255,.05)}
+.rc31PotionArt{max-height:200px;object-fit:contain}
+.rc31Frozen{box-shadow:inset 0 0 0 1px rgba(180,215,235,.55),0 0 22px rgba(170,210,240,.2)}
+.rc31Warm{box-shadow:0 0 26px rgba(255,203,105,.28),inset 0 0 18px rgba(255,203,105,.18)}
+.rc2FireDim::after{background:rgba(0,0,0,.72)!important}
+.rc31AirChange{animation:rc31air 2s ease both}
+@keyframes rc31air{0%{filter:none}30%{filter:brightness(.75) saturate(.8)}60%{filter:brightness(1.08) saturate(1.15)}100%{filter:none}}
+.rc31SavedSeat{margin-bottom:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:16px;overflow:hidden}
+.rc31SavedSeatArt{position:relative;height:180px;overflow:hidden}.rc31SavedSeatArt img{width:100%;height:100%;object-fit:cover;transform:scale(1.18);transform-origin:center 62%;filter:saturate(1.04) brightness(1.05)}
+.rc31SavedSeatCaption{padding:10px 14px;text-align:center;font-style:italic}
+@media (max-width:900px){.rc31LetterStage,.rc31ArchiveRefs{grid-template-columns:1fr}.rc31SavedSeatArt{height:140px}}
