@@ -1,0 +1,2 @@
+# Narrative reference library
+Original locked narrative Bible, authorized encounter scripts, recording catalogs and director's-cut handoff are retained here as production reference. Some earlier documents describe Act I-only scope, old puzzle layouts or historical art requests. The current executable SCRIPT and AUTH tables, current game behavior, and approved later Creative Director notes supersede earlier wording. Use PROJECT_STATUS.md and docs/SOURCE_MAP.md for the current release scope; do not restore an earlier design during a behavior-preserving cleanup.

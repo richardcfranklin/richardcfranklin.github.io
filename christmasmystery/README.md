@@ -1,12 +1,39 @@
 # Hogwarts Christmas: The Thirteenth Bell
-## V5.4 RC2 — Interactive and Visual Restoration
+## V5.4 RC3.2 — Consolidated Code / Clean Assets
 
-Based on the RC1 GM Testing executable. Three acts, 18 clues, three endings, 3–10 players, six default. Intended duration 90 minutes, not timed again. All 25 isolated GM jumps preserved.
+**Authoritative development baseline.** This is the complete code-only replacement for the working Windows-fixed clean-assets installation. It is not another patch, and it contains no `assets/` directory. Preserve the already-migrated media library exactly as it is.
 
-### Start
-Extract the entire archive. Open index.html in Chrome or Edge, or run `python3 -m http.server 8000` (macOS/Linux) / `py -m http.server 8000` (Windows) in the extracted application folder, then open http://localhost:8000/. For iPad on a trusted local network, use the host computer's LAN address and port. No required internet or API. GitHub Pages deployment: replace the entire game directory together, including new JS and assets; refresh the page. Begin a fresh game. RC2 uses `hogwarts_christmas_v54_rc2` and its own test/checkpoint storage; RC1 saves are not migrated or overwritten.
+### Install on your computer
+1. Back up the working game directory (or commit it to Git). Do not delete the only copy of your artwork or your repository's `.git` directory.
+2. In the game directory containing the working `index.html`, keep the entire `assets/` folder. Move the old game-specific files and folders outside that directory for rollback. Do not combine the old and new JavaScript trees.
+3. Extract this ZIP into that game directory, with `index.html` directly beside `assets/` (not inside an extra nested folder). The archive contains all required code, documentation and tests; do not apply older RC patches.
+4. Optional: run `python .\verify_assets.py` in PowerShell from the game directory. It validates the same 188 media files plus three supporting asset files; it never modifies or deletes anything. No migration is required.
+5. Open `index.html` in Chrome or Edge. For GitHub Pages, commit/push the game directory changes and refresh after deployment. The visible version stays **RC3.2** because gameplay has not changed. Script/style query strings use `v=3.2-clean-code` to avoid stale cached code.
 
-F8 or the gear opens the GM panel. Choose **Jump to any area — puzzle testing**, pick a destination, and use **Return to normal adventure** afterwards. Print invitations and cache props from assets/props. Bell preview remains available independently of story progress. Voice-off and caption fallbacks remain. See GM_GUIDE.md, CREATIVE_DIRECTOR_GUIDE.md, TEST_REPORT.md and KNOWN_ISSUES.md.
+For the real game, use the normal adventure (not a GM test session). Open the floating gear or F8 for GM controls, voice, fullscreen, journal, inventory, Castle Magic and isolated test destinations. Printables are in the existing `assets/props/invitations.html` and `assets/props/cache.html`.
 
-### Development
-`js/rc2.js` is the integration layer; it preserves existing stable state and puzzle IDs. Runtime derivatives are in assets/rc2; originals are retained. tests/build_rc2_assets.py documents the derivative process. Run node tests/state.cjs, node tests/gm-test-jump.cjs and node tests/rc2_board.cjs. tests/rc2_browser.py is the Chromium inline screenshot/control harness; it uses a local storage shim and display-sized copies of the actual artwork. See test logs. No device or production-server certification is implied. Story authority remains the locked Bible and RC1 Story package, amended by the RC2 Creative Director feedback recorded in CHANGELOG.md.
+### Folder layout
+```
+index.html
+js/                        12 active scripts; load order in index.html
+css/game.css               all presentation rules, original cascade order
+assets/                    existing Windows-fixed media library (not in ZIP)
+ASSET_MANIFEST.json         authoritative media contract
+verify_assets.py            optional read-only media verification
+story/                     original narrative and recording references
+       directors-cut/      historical director's-cut reference package
+tests/                    current state/control, asset and comparison tests
+docs/                     current development and QA guidance
+README.md
+PROJECT_STATUS.md
+CHANGELOG.md
+```
+
+### Development and testing
+- Read `PROJECT_STATUS.md` and `docs/SOURCE_MAP.md` before making changes. Current runtime tables and code are authoritative for behavior; old story documents are design references, not an excuse to revert approved dialogue.
+- Run `node tests/run-all.cjs` from the game root (Node.js is optional for play, required for these developer tests). Add `--installed` to check media-file existence as well.
+- Read `docs/TEST_REPORT.md` for executed results and limitations. `docs/history/` is for provenance only, not deployment instructions.
+- Preserve the save namespace `hogwarts_christmas_v54_rc2`, all stable scene/action/clue/dialogue IDs and the installed asset filenames. The same browser/origin can continue existing saves. Moving to a different origin may create a separate browser storage area, as before.
+- Future development deliveries should contain the entire code tree plus the updated manifest, and a separate media update only when necessary. Do not reintroduce release-specific media folders.
+
+No new puzzle or voice integrations are included in this cleanup. See the project status for RC4.

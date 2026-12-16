@@ -63,3 +63,32 @@
 @keyframes rc2OwlApproach{0%{left:86%;top:25%;transform:translate(-50%,-50%) scale(.24)}45%{left:80%;top:30%;transform:translate(-50%,-50%) scale(.55)}100%{left:76.6%;top:35%;transform:translate(-50%,-50%) scale(1.02)}}
 @media(prefers-reduced-motion:reduce){.rc2OwlTrack{left:76.6%;top:35%;transform:translate(-50%,-50%) scale(1.02)}}
 .rc2ReviewRack{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;background:#573e28;padding:8px;border:1px solid #a88c61;border-radius:6px}.rc2ReviewArchive{grid-template-columns:repeat(3,minmax(0,1fr))}.rc2ReviewSlot{display:flex;flex-wrap:wrap;gap:4px;align-content:start;border:1px solid #b79a69;background:#392c20;border-radius:4px;padding:6px;font-size:clamp(12px,1.2vw,16px);min-width:0}.rc2ReviewSlot>b{width:100%;color:#ead5af;font-size:.85em}.rc2ReviewSlot>button{flex:1 1 80px;text-align:left;margin:0;padding:7px;font-size:.8em;min-height:44px;white-space:normal;line-height:1.2;background:#e6d3a9}.rc2ReviewDetail{color:#3b2b1c;background:#ebdab1;padding:10px;margin-top:7px;font-size:clamp(13px,1.2vw,17px);line-height:1.4}.rc2EvidencePanel [data-act^="rc2edit:"]{font-size:.8em;min-height:44px;margin-left:0}.rc2ClockActive:after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#27497422,transparent 60%,#27497422);z-index:0}
+
+/* Compact HUD and final RC3.2 presentation. */
+#compactHud{position:fixed;top:6px;right:8px;z-index:8;background:none;padding:0;display:flex;gap:6px;width:auto;pointer-events:none}
+#compactHud button{pointer-events:auto;background:#24221dd9;color:#fff1d5;border:1px solid #b7a079;min-width:44px;min-height:44px;margin:0;font-size:20px;opacity:.86}
+#gmTestBadge{font-size:12px;background:#302617;color:#ffdc84;padding:5px 8px;border-radius:5px}
+#scene{width:100%;height:100vh;height:100dvh;min-height:0;max-height:none;aspect-ratio:auto;background-size:contain}
+#gmPanel,#ledger{top:56px;max-height:calc(100dvh - 68px);z-index:12}#ledger{z-index:14}
+.rc32GMTools{font-size:.85em;padding:8px;border-bottom:1px solid #b7a07955}
+.rc32Build{position:fixed;left:8px;top:8px;z-index:7;font:12px Georgia,serif;color:#fff0d5;background:#171713a0;padding:4px 7px;border-radius:4px;pointer-events:none}
+.rc32Letter{position:absolute;inset:0;background:#000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:12px;z-index:3}
+.rc32Letter img{max-width:92%;height:auto;max-height:calc(100% - 80px);object-fit:contain;min-height:0}
+.rc32Letter .dialogueNav{width:min(94%,780px)}
+.rc32Potion{height:clamp(80px,24vh,230px);max-width:100%;object-fit:contain;border-radius:6px}
+.rc32ArchiveImg{width:100%;max-height:120px;object-fit:contain;display:block;margin:auto}
+.rc32ReadImg{max-height:32vh;max-width:100%;object-fit:contain;display:block;margin:auto}
+.rc32Refs{display:flex;justify-content:space-between;gap:12px;align-items:center;margin:6px 0}.rc32Refs img{height:90px;max-width:45%;object-fit:contain}
+.rc32Air{animation:rc32air 1.5s ease-out}@keyframes rc32air{0%{filter:brightness(.7) saturate(.5)}45%{filter:brightness(1.16)}100%{filter:none}}
+.rc32Seat{position:absolute;inset:0;background-position:center;background-size:cover;animation:rc32seat 5s ease-out both;pointer-events:none;z-index:-1}@keyframes rc32seat{from{transform:scale(1)}to{transform:scale(1.06)}}
+.rc2FireDim::after{background:rgba(0,0,0,.78)!important}
+@media(prefers-reduced-motion:reduce){.rc32Air,.rc32Seat{animation:none}}
+
+/* Compact the archive while keeping the selected text readable. */
+.rc2ArchivePanel .rc32ArchiveImg{max-height:72px}
+.rc2ArchivePanel .rc2Document{min-height:114px;padding:6px;gap:3px}
+.rc2ArchivePanel .rc2ReadArea{flex-direction:column;align-items:center;gap:6px}
+.rc2ArchivePanel .rc32ReadImg{max-height:24vh}
+.rc2ArchivePanel .rc32Refs img{height:62px}
+.rc2ArchivePanel .rc2DocumentDeck{gap:5px}
+.rc2ArchivePanel .rc2EvidenceWorkspace{align-items:start}
