@@ -1,0 +1,38 @@
+/* v0.4 supplied illustrated hall and hotspot geometry; scoped to this encounter. */
+#witnessReports{position:absolute;inset:0;z-index:2;background:#111923;color:#eee5cf;overflow:auto;font:clamp(14px,1.45vw,21px) Georgia,serif}
+#witnessReports .wrMain{min-height:100%;max-width:1600px;margin:auto;padding:12px 18px;display:flex;flex-direction:column;align-items:center;gap:6px;justify-content:center}
+#witnessReports .wrHeader{width:100%;padding-right:44px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+#witnessReports h2{margin:0;color:#f0d499;font-size:clamp(23px,3vw,39px)}
+#witnessReports p{margin:5px 0;line-height:1.4}
+#witnessReports .wrHall{position:relative;isolation:isolate;width:min(100%,calc((100dvh - 175px)*1672/941));aspect-ratio:1672/941;background-position:center;background-size:100% 100%;border:2px solid #a68c60;border-radius:8px;flex-shrink:0;overflow:hidden}
+#witnessReports button{font:inherit;cursor:pointer;color:#f5e7c9;background:#24313e;border:1px solid #b99b67;border-radius:6px;padding:8px 12px;min-height:40px;margin:0}
+#witnessReports button:hover,#witnessReports button:focus-visible{background:#43546a;outline:2px solid #e4c58a}
+#witnessReports button:disabled{opacity:.5;cursor:default}
+#witnessReports .wrSpot{position:absolute;transform:translate(-50%,-50%);background:none;border:0;box-shadow:none;padding:0;min-height:0;min-width:0;overflow:visible;touch-action:manipulation}
+#witnessReports .wrSpot:hover,#witnessReports .wrSpot:focus-visible{outline:2px dashed #f3d59a;background:#f5dc9c16;border-radius:10px}
+#witnessReports .wrProf img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center bottom;pointer-events:none;filter:brightness(.83) saturate(.77) drop-shadow(0 4px 5px #07101b9a)}
+#witnessReports .wrTag{position:absolute;left:50%;top:100%;transform:translateX(-50%);white-space:nowrap;background:#17222ded;border:1px solid #b99b67;padding:5px 8px;border-radius:4px;color:#f3e3bd;font:clamp(10px,1.28vw,16px) Georgia,serif;box-shadow:0 2px 8px #0008}
+#witnessReports .wr-festive .wrTag{top:-7px;transform:translate(-50%,-100%)}
+#witnessReports .wrFound .wrTag{border-color:#a7d09a;color:#d1edc5}
+#witnessReports .wrToolbar{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+#witnessReports .wrToolbar button:first-child{background:#634b28;border-color:#e6c98c}
+#witnessReports .wrSmallMap{display:none}
+#witnessReports .wrModal{position:fixed;inset:0;display:grid;place-items:center;background:#080d15cf;padding:16px;z-index:4}
+#witnessReports .wrDialog{width:min(760px,100%);max-height:90dvh;overflow:auto;background:#202c3a;border:2px solid #b69b6a;border-radius:10px;padding:22px;box-shadow:0 15px 60px #0009}
+#witnessReports .wrDialog h2{font-size:clamp(21px,2.5vw,30px)}
+#witnessReports .wrIllustration{height:clamp(150px,27vh,240px);display:grid;place-items:center;position:relative;background:#121c28;border-radius:6px;margin:10px 0;overflow:hidden}
+#witnessReports .wrDetail{background-repeat:no-repeat}
+#witnessReports .wrIllustration img{height:95%;max-width:90%;object-fit:contain}
+#witnessReports .wrFloat{animation:wrLift 1.2s ease-out forwards;max-height:110px}
+@keyframes wrLift{from{transform:translateY(38px)}to{transform:translateY(-25px)}}
+#witnessReports .wrSnow{position:absolute;top:0;color:#dceaff;font-size:24px;animation:wrFall 1.8s linear infinite}
+@keyframes wrFall{to{transform:translateY(160px)}}
+#witnessReports .wrCaption{position:absolute;bottom:0;left:0;right:0;padding:5px;text-align:center;background:#131e2bdc}
+#witnessReports .wrProgramme{background:#e6d4ac;color:#3d2b1b;border-radius:4px;padding:8px 12px;text-align:center}
+#witnessReports .wrChoices{display:grid;gap:8px;margin:12px 0}
+#witnessReports .wrChoices button{text-align:left;min-height:44px}
+#witnessReports .wrEvidence{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;margin:10px 0}
+#witnessReports .wrEvidence article,#witnessReports .wrClue{border:1px solid #62727f;padding:10px;border-radius:4px}
+#witnessReports .wrSuccess{color:#c3e1b5}
+@media(max-width:650px){#witnessReports .wrMain{padding:8px;justify-content:flex-start}#witnessReports .wrHall{width:100%}#witnessReports .wrTag{font-size:9px;padding:3px 4px}#witnessReports .wrSmallMap{display:grid;grid-template-columns:1fr 1fr;gap:6px;width:100%}#witnessReports .wrSmallMap button{min-height:44px;font-size:14px}#witnessReports .wrDialog{padding:14px}}
+@media(prefers-reduced-motion:reduce){#witnessReports .wrFloat,#witnessReports .wrSnow{animation:none}}

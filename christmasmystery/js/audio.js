@@ -1,4 +1,4 @@
-function speech(t, person) { if (!s.voice || !window.speechSynthesis)
+function synthSpeech(t, person) { if (!s.voice || !window.speechSynthesis)
     return; try {
     speechSynthesis.cancel();
     let u = new SpeechSynthesisUtterance(t);
@@ -12,6 +12,29 @@ function speech(t, person) { if (!s.voice || !window.speechSynthesis)
     speechSynthesis.speak(u);
 }
 catch (e) { } }
+// Voice playback is mutually exclusive with synthesis, and follows manual line navigation.
+let lastDialogueVoice = null;
+function stopVoice() {
+    lastDialogueVoice = null;
+    RecordedVoiceRC4.stop();
+    if (window.speechSynthesis) try { speechSynthesis.cancel(); } catch (e) {}
+}
+function speech(t, person) {
+    stopVoice();
+    if (!s.voice || !t) return;
+    const rows = RecordedVoiceRC4.match(t,person);
+    if (!rows.length) { synthSpeech(t,person); return; }
+    RecordedVoiceRC4.play(rows,{onFailure:remaining=>{
+        // Typographic matches only. If the second Keeper clip fails, speak only its remaining words.
+        if(s.voice) synthSpeech(remaining.length===rows.length?t:remaining.map(r=>r.text).join(' '),person);
+    }});
+}
+function speakDialogue(t,person,force=false) {
+    const key=JSON.stringify([KEY,s.stage,s.next,s.line,person,t]);
+    if(!force&&lastDialogueVoice===key)return;
+    speech(t,person);
+    lastDialogueVoice=key;
+}
 // One decoded PCM recording, one source and one shared audio context. No per-strike audio creation.
 let bellContext = null, bellBuffer = null, bellDecode = null, bellSource = null, bellFrame = null, bellRun = 0, bellStart = 0, bellIsSilent = false;
 function bellCaption(n) { return n === 13 ? 'An unexpected thirteenth chime' : n === 12 ? '12 of 12' : n > 0 ? n + ' of 12' : 'Listen…'; }
@@ -43,7 +66,7 @@ function stopBellSequence() { bellRun++; if (bellFrame !== null && typeof cancel
 function bellStatus(t) { const el = $('bellStatus'); if (el)
     el.textContent = t; }
 function bellCountAt(t) { return t < 0 ? 0 : t >= 15 ? 13 : Math.min(12, Math.floor(t) + 1); }
-function startBellSequence(silent = false) { if (typeof stopBellPreview === 'function')
+function startBellSequence(silent = false) { stopVoice(); if (typeof stopBellPreview === 'function')
     stopBellPreview(); stopBellSequence(); const run = bellRun; s.chimeCount = 0; save(); const el = $('chimeCount'); if (el)
     el.textContent = bellCaption(0); bellIsSilent = silent; if (!silent) {
     unlockBellAudio();
@@ -101,7 +124,7 @@ else if (t >= 15)
 } bellFrame = requestAnimationFrame(() => tickBell(run)); }
 // Interruption policy: explicit restart, not silently skipping unheard strikes.
 if (typeof document !== 'undefined' && document.addEventListener)
-    document.addEventListener('visibilitychange', () => { if (document.hidden && s.stage === 'chimes') {
+    document.addEventListener('visibilitychange', () => { if(document.hidden)stopVoice(); if (document.hidden && s.stage === 'chimes') {
         stopBellSequence();
         bellStatus('Cinematic paused. Restart chimes when ready.');
     } });

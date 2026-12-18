@@ -92,3 +92,9 @@
 .rc2ArchivePanel .rc32Refs img{height:62px}
 .rc2ArchivePanel .rc2DocumentDeck{gap:5px}
 .rc2ArchivePanel .rc2EvidenceWorkspace{align-items:start}
+
+/* RC4 GM audition player */
+#auditionVoices .auditionEntry{border-top:1px solid #b7a07955;padding:7px 0}
+#auditionVoices .auditionEntry button{margin:0 0 3px}
+#auditionVoices .auditionEntry small{display:block;color:#c9b98f;font-size:.75em}
+#auditionVoices .auditionEntry p{margin:3px 0;font-size:.8em}

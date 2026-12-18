@@ -4,51 +4,18 @@
  * story.js, authorized.js, assets.js, game.js and later.js.
  */
 /* 1. Memory comparison, separation and cold-room staging. */
-// A matched pair of schematic experimental panels is a temporary substitute for the absent exact comparison artwork.
-const diffLabels = ['Song recollection', 'Festive wreath', 'Written test log'];
-function memoryTestRC() { let found = s.diffRC || []; return panel('Compare the two experiments', `<p>Both tests began with a remembered song, an empty vessel and a glowing wreath. Find exactly three differences in the results. Tap either panel.</p><div class="rcCompare">${[0, 1].map(i => `<div class="rcExperiment"><h3>Test ${i ? 'B — offered willingly' : 'A — taken without permission'}</h3><button class="rcThought" data-act="rcdiff:0" aria-pressed="${found.includes(0)}">${i ? '♫ Song remembered' : '◌ Song unavailable'}</button><button class="rcWreath" data-act="rcdiff:1" aria-pressed="${found.includes(1)}">${i ? '✦ Festive charm steady' : '○ Festive charm faltered'}</button><div class="rcDesk"><span aria-hidden="true">♙</span><button data-act="rcdiff:same">♫<br>Memory vessel: song echo</button></div><button class="rcLog" data-act="rcdiff:2" aria-pressed="${found.includes(2)}">${i ? 'Offered — original retained' : 'Taken — original unavailable'}</button></div>`).join('')}</div><p>${found.length}/3 differences found. ${safe(s.feedback52 || '')}</p>${found.length === 3 ? '<p>Which test left the original with its owner?</p>' + B('Test A', 'rcconclude:0') + B('Test B', 'rcconclude:1') : ''}${B('Hint', 'rcdiffhint')}${s.diffAssistedRC ? '<p>GM: both vessels contain an echo; only Test B preserves the original.</p>' : ''}`); }
 const renderRC = render;
 render = function () { renderRC(); if (s.stage === 'v5_consent')
-    $('game').innerHTML = memoryTestRC(); let cold = ['extracting', 'arrested'].includes(s.clockPhase); let bg = s.bg; if (cold && bg === 'BG-02')
+    $('game').innerHTML = MaraMemoryRC4.markup(); let cold = ['extracting', 'arrested'].includes(s.clockPhase); let bg = s.bg; if (cold && bg === 'BG-02')
     $('scene').style.backgroundImage = `url('${asset('DC-FROZEN-HALL')}')`; if (cold && bg === 'BG-03')
     $('scene').style.backgroundImage = `url('${asset('DC-FROZEN-LIB')}')`; if (cold && bg === 'BG-05')
     $('scene').style.backgroundImage = `url('${asset('DC-FROZEN-COURT')}')`; if (s.stage === 'dialogue' && s.queue[s.line]?.[2]?.startsWith('A2-06-CS01-'))
     $('scene').style.backgroundImage = `url('${mediaPath(RC + 'memories/DC-MEM-01_SistersChristmas.png')}')`; };
 const actRC = act;
-act = function (a) { if (s.stage === 'v5_consent' && (a.startsWith('rcdiff:') || a === 'rcdiffhint' || a.startsWith('rcconclude:') || a === 'v5:assist')) {
-    let k = a.split(':')[1];
-    s.diffRC ??= [];
-    if (a === 'v5:assist') {
-        s.diffRC = [0, 1, 2];
-        s.diffAssistedRC = true;
-        s.feedback52 = 'Review all three differences, then choose the test that preserves the original.';
-    }
-    else if (a === 'rcdiffhint') {
-        s.diffHintRC = (s.diffHintRC || 0) + 1;
-        s.feedback52 = ['Compare what is above the person.', 'Compare the wreath and the written test log.', 'The song, wreath and written log differ; the vessels match.'][Math.min(2, s.diffHintRC - 1)];
-        if (s.diffHintRC >= 3)
-            s.diffRC = [0, 1, 2];
-    }
-    else if (a.startsWith('rcdiff:')) {
-        if (k === 'same')
-            s.feedback52 = 'That detail is unchanged. An echo exists in both vessels.';
-        else if (!s.diffRC.includes(+k) && [0, 1, 2].includes(+k)) {
-            s.diffRC.push(+k);
-            s.feedback52 = 'Difference found: ' + diffLabels[+k];
-        }
-        else
-            s.feedback52 = 'Already found.';
-    }
-    else if (a.startsWith('rcconclude:')) {
-        if (k === '1' && s.diffRC.length === 3) {
-            finishPuzzle52('consent', !!s.diffAssistedRC);
-            return;
-        }
-        else
-            s.feedback52 = 'Both vessels contain echoes. Which person still remembers?';
-    }
-    render();
-    save();
+act = function (a) { if (s.stage === 'v5_triage' && (a.startsWith('witness:') || a === 'v5:assist' || /^v5:(select|check|accept|hint):triage(?:$|:)/.test(a) || /^rc2(?:card|place|unfile|review|edit):triage(?:$|:)/.test(a))) {
+    WitnessRC4.handle(a); return;
+} if (s.stage === 'v5_consent' && (a.startsWith('rcdiff:') || a === 'rcdiffhint' || a.startsWith('rcconclude:') || a.startsWith('mara:') || a === 'v5:assist' || /^v5:(select|check|accept|hint):consent(?:$|:)/.test(a))) {
+    MaraMemoryRC4.handle(a);
     return;
 } if (a === 'v5:hintSeparate') {
     s.feedback52 = 'The original is the memory with the sisters and their invitation. Keep that apart; return the other two.';
@@ -191,7 +158,7 @@ const rc2ClockOriginal = clockArt;
 clockArt = function () { return s.bg === 'DC-CLOCK' ? '' : rc2ClockOriginal(); };
 // Physical evidence board: tap a report/page, inspect it, then place it in a tray or chronological slot.
 // Existing P52 answer keys and validation are unchanged. This replaces the repetitive per-row question UI.
-const rc2BoardIds = ['triage', 'records'];
+const rc2BoardIds = ['records'];
 const rc2BoardLabels = { triage: ['Missing recollection', 'Failing festive charm', 'Unchanged'], records: ['1 · earliest', '2', '3', '4 · latest', 'School register', 'Object catalogue'] };
 const rc2ReportTitles = ['Warming charm', 'Professor Flitwick', 'Castle doorway', 'Enchanted snowfall', 'Student witness', 'Professor McGonagall'];
 // The short label identifies document type, not the correct category/chronological position.
@@ -214,13 +181,13 @@ function rc2EvidenceBoard(id) {
     const action = assist ? B('Continue with the evidence', 'v5:accept:' + id) : reviewed ? B('Confirm conclusion', 'v5:check:' + id) : B(id === 'triage' ? 'Did we remember right?' : 'Check the archive', 'rc2review:' + id);
     return `<div class="panel laterPanel rc2EvidencePanel ${id === 'records' ? 'rc2ArchivePanel' : ''}"><div class="rc2EvidenceHeader"><div><small>${id === 'triage' ? 'Great Hall · witness table' : 'Library · archive desk'}</small><h2>${safe(p.title)}</h2></div><span class="rc2Counter">${placed}/6 filed</span></div><p class="rc2Objective">${id === 'triage' ? 'Read each witness report and place it in the appropriate tray. Then decide what has changed.' : 'Put the four dated records in chronological order; file the school register and catalogue separately.'}</p>${reviewed && !assist ? (id === 'triage' ? '' : reviewRack) : `<div class="rc2EvidenceWorkspace"><div class="rc2DocumentDeck" aria-label="Documents">${cards}</div><div class="rc2ReadArea" aria-live="polite">${detail}</div><div class="rc2TrayStack ${id === 'records' ? 'rc2Timeline' : ''}" aria-label="Evidence destinations">${slots}</div></div>`}${assistedEvidence}${conclusions}<div class="rc2BoardFeedback"><p id="feedback52" role="status">${safe(s.feedback52 || '')}</p>${h ? `<p class="rc2Hint">${safe(rc2Display(id, p.hints[Math.min(h - 1, 2)]))}</p>` : ''}<div>${action}${!assist ? B('Hint', 'v5:hint:' + id) : ''}</div></div></div>`;
 }
-puzzle52 = function (id) { return rc2BoardIds.includes(id) ? rc2EvidenceBoard(id) : rc2BoardBase(id); };
+puzzle52 = function (id) { if(id === 'triage') return WitnessRC4.markup(); return rc2BoardIds.includes(id) ? rc2EvidenceBoard(id) : rc2BoardBase(id); };
 /* Dialogue and ending data are now defined in authorized.js and later.js. */
 const rc2OldRoom = startRoom;
 startRoom = function (id) { if (id === 'astronomy' && !s.done.includes(id)) {
     s.loc = id;
     s.bg = rooms[id][1];
-    talk([SCRIPT[5][0], L('NARRATOR', 'Professor Sinistra has left an observation exercise for the visiting students. The enchanted chart records twelve observations in each cycle. Complete the repeating pattern to check that the instrument is working properly.')], 'astronomy');
+    talk([SCRIPT[5][0], L('NARRATOR', 'Professor Sinistra has left an observation exercise for the visiting students. The enchanted instrument records twelve observations in each cycle. Align the Sun, Moon and Star beneath XII to check that the instrument is working properly.')], 'astronomy');
     return;
 } return rc2OldRoom(id); };
 // Retain the cause-and-effect teaching moment, not the old clickable cup UI. C03 is awarded on completion of dialogue.
@@ -358,9 +325,8 @@ render = function () {
 render();
 /* 3. Isolated GM encounter fixtures and test-state lifecycle. */
 /* Isolated GM test fixtures. Never write synthetic progress to the normal adventure. */
-const testTargets = [['Act I', [['opening', 'Opening / owl'], ['letter', 'Extra letter'], ['sorting', 'Sorting'], ['hub', 'Exploration map'], ['library', 'Library hidden objects'], ['potions', 'Potions deduction'], ['peeves0', 'Peeves choices'], ['astronomy', 'Astronomy chart'], ['charms', 'Physical Charms'], ['supper', 'Supper and bells']]], ['Act II', [['v5_triage', 'Witness reports'], ['v5_records', 'Archive reconstruction'], ['v5_keeper', 'Keeper encounter'], ['v5_cache', 'Physical cache'], ['v5_procedure', 'Stop / Separate / Restore'], ['v5_consent', 'Memory comparison'], ['v5_memoryIntro', 'Original memory cinematic'], ['v5_identity', 'Keeper identity']]], ['Act III', [['v5_clock', 'Clock / Winding Key'], ['v5_align', 'Place letter and mirror'], ['v5_echoes', 'Identify original memory'], ['v5_separate', 'Separate memories'], ['v5_ritual', 'Cooperative restoration'], ['v5_choice', 'Three endings'], ['epilogue', 'Christmas epilogue (repair sample)']]]];
-function stopTestAudio() { clearTimeout(timer); stopBellSequence(); stopBellPreview(); if (window.speechSynthesis)
-    speechSynthesis.cancel(); }
+const testTargets = [['Act I', [['opening', 'Opening / owl'], ['letter', 'Extra letter'], ['sorting', 'Sorting'], ['hub', 'Exploration map'], ['library', 'Library hidden objects'], ['potions', 'Potions deduction'], ['peeves0', 'Peeves choices'], ['astronomy', 'Celestial Clock'], ['charms', 'Physical Charms'], ['supper', 'Supper and bells']]], ['Act II', [['v5_triage', 'Witness reports'], ['v5_records', 'Archive reconstruction'], ['v5_keeper', 'Keeper encounter'], ['v5_cache', 'Physical cache'], ['v5_procedure', 'Stop / Separate / Restore'], ['v5_consent', 'Memory comparison'], ['v5_memoryIntro', 'Original memory cinematic'], ['v5_identity', 'Keeper identity']]], ['Act III', [['v5_clock', 'Clock / Winding Key'], ['v5_align', 'Place letter and mirror'], ['v5_echoes', 'Identify original memory'], ['v5_separate', 'Separate memories'], ['v5_ritual', 'Cooperative restoration'], ['v5_choice', 'Three endings'], ['epilogue', 'Christmas epilogue (repair sample)']]]];
+function stopTestAudio() { clearTimeout(timer); stopBellSequence(); stopBellPreview(); stopVoice(); }
 function testFixture(target, names, voice, cacheClues) {
     s = { ...d(), names: [...names], voice, cacheClues, gmTest: true };
     let act1 = ['library', 'potions', 'peeves0', 'astronomy', 'charms', 'supper'], later = target.startsWith('v5_') || target === 'epilogue';
@@ -545,7 +511,7 @@ const old32 = new Map([
     ["Keep that unusual letter and its contents safe. We may need to compare them with other evidence.", ["MCGONAGALL", "I can feel a strange magic is at work here. Something close by, but I do not know what it is. Something familiar, like an old student.", "A2-01-LO"]],
     ["Very well. Keep your belongings close, and tell me if anything else behaves strangely.", ["MCGONAGALL", "I can feel a strange magic is at work here. Something close by, but I do not know what it is. Something familiar, like an old student.", "A2-01-LC2"]],
     ["The register and some loose papers are filed under that mark. You may examine them. I must see to the books before the damp does.", ["PINCE", "Let me see that mirror. Hm…there’s a charmed compartment on here. People put them in books all the time to hide magical text from muggles.", "A2-02-E01-07"]],
-    ["Mara returned the displaced recollections before sealing her clock. Breaking it now, before recovering them, could destroy the stored impressions.", ["PINCE", "Mara returned the displaced recollections before sealing her clock. Breaking it now, before recovering them, could destroy the stored impressions.", "A2-02-E02-01"]],
+    ["Mara returned the displaced recollections before sealing her clock. Breaking it now, before recovering them, could destroy the stored impressions.", AUTH["A2-02-E02-01"]],
     ["The figure has gone. Mara's safety record mentioned tools kept away from the clock. If the clock is running again, those tools may be the only safe way to stop it.", ["NARRATOR", "The figure has gone. Mara's safety record mentioned memories kept away from the clock. If the clock is running again, those tools may be the only safe way to stop it.", "A2-03-E02-02"]],
     ["Three small marks appear on the parchment. The words settle into instructions for places in your own surroundings.", ["NARRATOR", "As you touch the seal, words begin to appear on the back of the letter.", "A2-04-E01-03"]],
     ["A winding key. Mara's note says it must be turned back to arrest the extraction. Do not use it until you reach the mechanism.", ["PINCE", "A winding key. Mara's note says it must be turned back to lock the extraction process and prevent any further memories from being extracted. Do not use it until you reach the mechanism.", "A2-04-FIND-K"]],
@@ -561,8 +527,18 @@ const old32 = new Map([
 // Migrate previously saved dialogue queues without resetting progress.
 function refresh32() { if (!Array.isArray(s.queue))
     return; s.queue = s.queue.map(a => { if (!Array.isArray(a))
-    return a; if (a[2] && AUTH[a[2]])
-    return AUTH[a[2]].slice(); return old32.has(a[1]) ? old32.get(a[1]).filter(x => x !== undefined) : a; }); }
+    return a; if (s.next === 'astronomy' && a[1] === 'Professor Sinistra has left an observation exercise for the visiting students. The enchanted chart records twelve observations in each cycle. Complete the repeating pattern to check that the instrument is working properly.')
+        return [a[0], 'Professor Sinistra has left an observation exercise for the visiting students. The enchanted instrument records twelve observations in each cycle. Align the Sun, Moon and Star beneath XII to check that the instrument is working properly.'];
+    if (a[2] && AUTH[a[2]])
+    return AUTH[a[2]].slice(); return old32.has(a[1]) ? old32.get(a[1]).filter(x => x !== undefined) : a; });
+    // Insert the new warning into an existing archive dialogue without moving the current line.
+    const archiveLine = s.queue.findIndex(a => a?.[2] === 'A2-02-E02-01');
+    if (s.stage === 'dialogue' && archiveLine >= 0 && !s.queue.some(a => a?.[2] === 'A2-02-E02-01B')) {
+        s.queue.splice(archiveLine + 1, 0, AUTH['A2-02-E02-01B'].slice());
+        if (s.line > archiveLine)
+            s.line++;
+    }
+}
 const img32 = (file, cls = '', alt = '') => `<img src="${mediaPath(RC32 + file)}" class="${cls}" alt="${safe(alt)}">`;
 const oldSpeaker32 = speakerArt;
 speakerArt = function (who, bg) {
@@ -576,7 +552,7 @@ speakerArt = function (who, bg) {
     if (who === 'FLITWICK')
         f = /Good gracious|warming charm is still/.test(t) ? 'flitwick-confused.png' : /Stopping the theft|protections in place/.test(t) ? 'flitwick-serious.png' : 'flitwick-curious.png';
     if (who === 'PINCE' || who === 'MADAM PINCE') {
-        if (/trying to remember|Let me see that mirror|journal entries/.test(t))
+        if (id === 'A2-02-E02-01B' || /trying to remember|Let me see that mirror|journal entries/.test(t))
             f = 'pince-confused.png';
     }
     if (who === 'PEEVES')
@@ -618,6 +594,23 @@ render();
 if (typeof document.createElement === 'function') {
     const badge = document.createElement('span');
     badge.className = 'rc32Build';
-    badge.textContent = 'RC3.2';
+    badge.textContent = 'RC4 development';
     document.body.appendChild(badge);
 }
+
+/* RC4 audition preview panel: never modifies the save or story progression. */
+const actVoiceRC4 = act;
+act = function(a) {
+    if(a.startsWith('audition:')){
+        if($('gmPanel').hidden)return;
+        if(a==='audition:stop'){stopVoice();const el=$('auditionVoiceStatus');if(el)el.textContent='Voice preview stopped.';}
+        else RecordedVoiceRC4.preview(a.slice(9));
+        return;
+    }
+    const wasOpen=!$('gmPanel').hidden;
+    actVoiceRC4(a);
+    if(a==='gm'){
+        if(wasOpen&&$('gmPanel').hidden)stopVoice();
+        if(!$('gmPanel').hidden&&typeof $('gmPanel').insertAdjacentHTML==='function'&&!document.getElementById('auditionVoices'))$('gmPanel').insertAdjacentHTML('beforeend',RecordedVoiceRC4.panel());
+    }
+};

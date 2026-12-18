@@ -8,7 +8,7 @@ function complete(id) { if (!s.done.includes(id)) {
     s.done.push(id);
     magic(1);
 } go('hub'); }
-function go(stage) { clearTimeout(timer); if (s.stage === 'chimes' && stage !== 'chimes')
+function go(stage) { stopVoice(); clearTimeout(timer); if (s.stage === 'chimes' && stage !== 'chimes')
     stopBellSequence(); s.stage = stage; render(); }
 function talk(lines, next, bg = s.bg) { s.queue = lines; s.line = 0; s.next = next; s.bg = bg; go('dialogue'); }
 const L = (who, text) => [who, text];
@@ -198,7 +198,7 @@ function render() { save(); let st = s.stage, bg = s.bg, html = ''; if (st === '
 else if (st === 'dialogue') {
     let [who, t] = s.queue[s.line];
     html = `${speakerArt(who, bg)}${bg === 'DC-HOME' && s.line === 1 ? owlArt() : ''}${who === 'LETTER' ? envelope() : who === 'SEAL' ? `<div class="bellLetter">${emblem()}</div>` : ''}${s.clockPhase === 'extracting' && who === 'UNKNOWN VOICE' && s.next === 'end' ? `<div class="bellLetter">${envelope()}${vi('effects/FX-05_SealGlow.png', 'sealGlow')}${s.inventory.mirror ? vi('props/library/OBJ-LIB-03_Mirror_Fading.png', 'bellMirror', 'Clouded reflection') : ''}</div>` : ''}<div class="dialogue"><strong>${safe(who)}</strong><p>${safe(t)}</p>${dialogueNav()}</div>`;
-    speech(t, who);
+    speakDialogue(t, who);
 }
 else if (st === 'delivery')
     html = panel('The letters have arrived!', `${owlArt(true)}<p>Your owl has arrived at the window with ${s.names.length} invitations and one extra envelope.</p><p class="gmCue">Game Master: distribute the physical letters.</p><details><summary>Read a Hogwarts invitation</summary><div class="rcInvitation"><h3>Hogwarts School of Witchcraft and Wizardry</h3><p>Dear ${safe(s.names[0])},</p><p>It is my considerable pleasure to invite you to Hogwarts for a rather extraordinary Christmas Eve.</p><p>Before beginning your formal magical education, you and your fellow students are invited to attend a special Christmas orientation, during which you will be Sorted, introduced to some of our most distinguished professors, and given an opportunity to discover a little of the magic that awaits you.</p><p>A Christmas supper will follow in the Great Hall.</p><p>No previous magical experience is necessary. Curiosity, however, is strongly encouraged.</p><p>We have saved you a place at our table.</p><p>Yours sincerely,<br>Albus Dumbledore, Headmaster</p><p>P.S. Do try to arrive before supper. The pudding has a rather unfortunate habit of disappearing.</p></div></details>${B('Letters delivered', 'delivered')}`);
@@ -236,8 +236,7 @@ else if (st.startsWith('peeves')) {
     html = panel(['Has McGonagall told you to behave yourselves?', 'If you could enchant one thing in the castle for Christmas, what would it be?', 'What should Peeves do about the mysterious stranger?'][n], `<img class="choiceSprite" src="assets/characters/peeves.png" alt="Peeves">` + peevesChoices[n].map(([t], i) => B(t, 'peeves:' + n + ':' + i)).join(''));
 }
 else if (st === 'astronomy' || st === 'starReveal') {
-    let reveal = st === 'starReveal';
-    html = panel('Christmas observation exercise — Professor Sinistra', `${astronomyArt(reveal)}${reveal ? '<p>An extra interval recorded between the close of one cycle and the beginning of the next. Observation inconsistent with ordinary temporal measurement. December 1891.</p>' + B('Continue', 'starDone') : `<p>Check Professor Sinistra’s instrument: complete observation 12 using the repeating pattern. ${safe(s.feedback || '')}</p>${['Large gold', 'Medium silver', 'Small copper'].map((t, i) => starAnswer(i, t)).join('')}${B('Hint', 'hint:astronomy')}${has('Astronomy') ? B('Consult ' + has('Astronomy').name, 'hint:astronomy') : ''}${B('Return to map', 'hub')}`}`);
+    html = ClockRC4.markup();
 }
 else if (st === 'charms')
     html = panel('Cooperative levitation', `${featherArt()}<p>Keep a balloon aloft for 30 seconds. Invite everyone to contribute once. Gentle taps only; clear a safe area. Seated alternative: pass a soft object or coordinate gestures.</p><h1 id="countdown">${s.remaining ?? 30}</h1>${B('Start 30-second timer', 'timer')}${B('Retry', 'retry')}<p>GM: confirm only actual participants, then record the result in the hidden panel.</p>${s.names.map((n, i) => B(((s.physicalParticipants || []).includes(i) ? '✓ ' : '') + n, 'physicalParticipant:' + i)).join('')}`);
@@ -247,7 +246,7 @@ else if (st === 'chimes') {
 else if (st === 'end')
     html = panel('The Thirteenth Bell', '<h3>Christmas is slipping away.</h3><p>End of Act I</p>');
 else if (st === 'revisit')
-    html = panel(rooms[s.loc][0], `<p>${s.loc === 'courtyard' ? 'Peeves remembers your conversation.' : s.loc === 'library' ? 'The mirror exhibition has been restored.' : s.loc === 'potions' ? 'Snape is investigating the warming charms.' : 'The chart has returned to normal.'}</p>${s.loc === 'library' ? B('Inspect the mirror and catalogue', 'mirrorRevisit') : ''}${B('Return to map', 'hub')}`); $('scene').style.backgroundImage = `url('${asset(bg)}')`; $('scene').classList.toggle('cold', s.clockPhase === 'extracting' && !['MARA', 'ELSPETH'].includes(s.stage === 'dialogue' ? s.queue[s.line]?.[0] : '')); $('game').innerHTML = html; $('voice').textContent = s.voice ? 'Voice on' : 'Voice off'; $('magic').textContent = 'Castle Magic ' + s.magic + '/10'; updateGMStatus(); }
+    html = panel(rooms[s.loc][0], `<p>${s.loc === 'courtyard' ? 'Peeves remembers your conversation.' : s.loc === 'library' ? 'The mirror exhibition has been restored.' : s.loc === 'potions' ? 'Snape is investigating the warming charms.' : 'The chart has returned to normal.'}</p>${s.loc === 'library' ? B('Inspect the mirror and catalogue', 'mirrorRevisit') : ''}${B('Return to map', 'hub')}`); $('scene').style.backgroundImage = `url('${asset(bg)}')`; $('scene').classList.toggle('cold', s.clockPhase === 'extracting' && !['MARA', 'ELSPETH'].includes(s.stage === 'dialogue' ? s.queue[s.line]?.[0] : '')); $('game').innerHTML = html; $('voice').textContent = s.voice ? 'Voice on' : 'Voice off'; $('magic').textContent = 'Castle Magic ' + s.magic + '/10'; updateGMStatus(); ClockRC4.sync(); }
 function act(a) { let [k, x, y] = a.split(':'); switch (k) {
     case 'add':
         if (s.names.length < 10)
@@ -278,7 +277,7 @@ function act(a) { let [k, x, y] = a.split(':'); switch (k) {
         break;
     case 'replay':
         if (s.stage === 'dialogue' && s.queue[s.line])
-            speech(s.queue[s.line][1], s.queue[s.line][0]);
+            speakDialogue(s.queue[s.line][1], s.queue[s.line][0], true);
         break;
     case 'delivered':
         talk(part(0, 2, 3), 'letter', 'BG-01');
@@ -381,17 +380,17 @@ function act(a) { let [k, x, y] = a.split(':'); switch (k) {
     case 'peeves':
         peevesPick(+x, +y);
         break;
-    case 'star':
-        if (+x === 2)
-            astroFinish();
-        else {
-            s.feedback = 'Examine the repeating groups of three observations.';
-            render();
-        }
+    case 'cc':
+        if (x === 'turn') ClockRC4.turn(+y);
+        else if (x === 'hint') ClockRC4.hint();
+        else if (x === 'specialty') ClockRC4.hint(true);
+        else if (x === 'undo') ClockRC4.undo();
+        else if (x === 'reset') ClockRC4.reset();
+        else if (x === 'sound') ClockRC4.sound();
         break;
     case 'starDone':
-        clue(5);
-        talk(part(5, 2, 4), 'astroDone');
+        if (ClockRC4.active() && s.celestialClock?.phase === 'solved' && s.journal.C05)
+            talk(part(5, 2, 4), 'astroDone');
         break;
     case 'hint': {
         let n = s.hints[x] = (s.hints[x] || 0) + 1;
@@ -453,7 +452,10 @@ function act(a) { let [k, x, y] = a.split(':'); switch (k) {
         }
         if (x === 'astronomy') {
             s.bg = 'BG-06';
-            astroFinish();
+            s.loc = 'astronomy';
+            if (!ClockRC4.active()) go('astronomy');
+            ClockRC4.assist();
+            $('gmPanel').hidden = true;
         }
         break;
     case 'magic':
@@ -542,8 +544,8 @@ function act(a) { let [k, x, y] = a.split(':'); switch (k) {
     case 'voice':
         s.voice = !s.voice;
         $('voice').textContent = s.voice ? 'Voice on' : 'Voice off';
-        if (!s.voice && window.speechSynthesis)
-            speechSynthesis.cancel();
+        if (!s.voice) stopVoice();
+        else if(s.stage==='dialogue'&&s.queue[s.line]) speakDialogue(s.queue[s.line][1],s.queue[s.line][0],true);
         save();
         break;
     case 'pause':
@@ -551,8 +553,7 @@ function act(a) { let [k, x, y] = a.split(':'); switch (k) {
         stopBellSequence();
         stopBellPreview();
         gmNotice('Audio and timer stopped. Restart the current effect when ready.');
-        if (window.speechSynthesis)
-            speechSynthesis.cancel();
+        stopVoice();
         break;
     case 'checkpoint':
         try {

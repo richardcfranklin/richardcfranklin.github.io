@@ -152,8 +152,13 @@ const AUTH = {
   ],
   "A2-02-E02-01": [
     "PINCE",
-    "Mara returned the displaced recollections before sealing her clock. Breaking it now, before recovering them, could destroy the stored impressions.",
+    "It appears Mara discovered that she was taking other people’s memories to save her own. She returned them, but now they are disappearing once again. The spell must still be running somewhere. We must try to find it and destroy it.",
     "A2-02-E02-01"
+  ],
+  "A2-02-E02-01B": [
+    "PINCE",
+    "But, destroying it before we return everyone’s memories could be disastrous. We need to ensure that all existing memories are returned, or else they may be lost forever.",
+    "A2-02-E02-01B"
   ],
   "A2-02-E02-02": [
     "PINCE",

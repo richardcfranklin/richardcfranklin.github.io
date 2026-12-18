@@ -1,14 +1,16 @@
 # Hogwarts Christmas: The Thirteenth Bell
 ## V5.4 RC3.2 — Consolidated Code / Clean Assets
 
-**Authoritative development baseline.** This is the complete code-only replacement for the working Windows-fixed clean-assets installation. It is not another patch, and it contains no `assets/` directory. Preserve the already-migrated media library exactly as it is.
+**Authoritative development baseline.** This private repository is the authoritative code-only successor to the working Windows-fixed clean-assets installation. It contains no `assets/` directory. Preserve the already-migrated media library exactly as it is.
 
-### Install on your computer
-1. Back up the working game directory (or commit it to Git). Do not delete the only copy of your artwork or your repository's `.git` directory.
-2. In the game directory containing the working `index.html`, keep the entire `assets/` folder. Move the old game-specific files and folders outside that directory for rollback. Do not combine the old and new JavaScript trees.
-3. Extract this ZIP into that game directory, with `index.html` directly beside `assets/` (not inside an extra nested folder). The archive contains all required code, documentation and tests; do not apply older RC patches.
-4. Optional: run `python .\verify_assets.py` in PowerShell from the game directory. It validates the same 188 media files plus three supporting asset files; it never modifies or deletes anything. No migration is required.
-5. Open `index.html` in Chrome or Edge. For GitHub Pages, commit/push the game directory changes and refresh after deployment. The visible version stays **RC3.2** because gameplay has not changed. Script/style query strings use `v=3.2-clean-code` to avoid stale cached code.
+### Install on your computer (GitHub)
+1. Back up the working game directory and preserve the entire clean `assets/` folder. Clone this private repository with GitHub Desktop into a separate local directory.
+2. Copy the existing consolidated `assets/` folder into the clone beside `index.html`. It is ignored by Git; do not upload it. Do not copy older code or apply historical release patches.
+3. Optional: run `python verify_assets.py` from the game directory to verify the local asset library.
+4. Open `index.html` in Chrome or Edge. For cross-device testing on a trusted home network, run `python -m http.server 8000` in the clone and open the computer's local IP address with port 8000 on your other devices.
+5. For subsequent updates, use Fetch/Pull in GitHub Desktop. Keep local artwork separate and use a branch for your own code edits.
+
+The build label remains **RC3.2**. The approved Pince wording revision is tracked in Git, including the new confused-expression dialogue box.
 
 For the real game, use the normal adventure (not a GM test session). Open the floating gear or F8 for GM controls, voice, fullscreen, journal, inventory, Castle Magic and isolated test destinations. Printables are in the existing `assets/props/invitations.html` and `assets/props/cache.html`.
 
@@ -34,6 +36,6 @@ CHANGELOG.md
 - Run `node tests/run-all.cjs` from the game root (Node.js is optional for play, required for these developer tests). Add `--installed` to check media-file existence as well.
 - Read `docs/TEST_REPORT.md` for executed results and limitations. `docs/history/` is for provenance only, not deployment instructions.
 - Preserve the save namespace `hogwarts_christmas_v54_rc2`, all stable scene/action/clue/dialogue IDs and the installed asset filenames. The same browser/origin can continue existing saves. Moving to a different origin may create a separate browser storage area, as before.
-- Future development deliveries should contain the entire code tree plus the updated manifest, and a separate media update only when necessary. Do not reintroduce release-specific media folders.
+- Future development changes are tracked in this repository. Media updates are separate and the manifest must be kept current. Do not reintroduce release-specific media folders.
 
-No new puzzle or voice integrations are included in this cleanup. See the project status for RC4.
+No new puzzle or voice integrations are included in this baseline and dialogue revision. See the project status for RC4.

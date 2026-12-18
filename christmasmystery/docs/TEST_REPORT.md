@@ -41,3 +41,7 @@ PASS: 112 distinct asset URLs observed in registry, helper families and GM fixtu
 PASS: all current state/control and asset-path tests.
 
 ```
+
+
+## Post-consolidation Pince revision
+Re-ran the complete Node regression suite with the approved replacement files. Both exact lines, confused portrait path, archive routes, next/previous navigation, old-save migration, 18 clues, three endings and 25 GM jump fixtures passed. This was an automated runtime test; manual device playtesting remains outstanding.

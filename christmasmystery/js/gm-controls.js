@@ -33,8 +33,7 @@ function gmJump() { const k = $('gmScenes')?.value, h = readGMHistory(); if (!k 
     gmNotice('Choose a previously reached scene first.');
     return;
 } if (!confirm('Restore ' + k + '? Later decisions and clues will be rolled back.'))
-    return; stopBellSequence(); if (window.speechSynthesis)
-    speechSynthesis.cancel(); const keys = Object.keys(h), cut = keys.indexOf(k); try {
+    return; stopBellSequence(); stopVoice(); const keys = Object.keys(h), cut = keys.indexOf(k); try {
     localStorage.setItem(KEY + '_scenes', JSON.stringify(Object.fromEntries(keys.slice(0, cut + 1).map(id => [id, h[id]]))));
 }
 catch (e) { } s = JSON.parse(JSON.stringify(h[k])); lastGMScene = null; go(s.stage); gmNotice('Restored ' + k + '.'); }
@@ -47,7 +46,7 @@ function stopBellPreview() { previewRun++; if (previewSource) {
     catch (e) { }
     previewSource = null;
 } }
-function previewBells() { if (s.stage === 'chimes') {
+function previewBells() { stopVoice(); if (s.stage === 'chimes') {
     startBellSequence(false);
     return;
 } stopBellPreview(); const run = previewRun; unlockBellAudio(); if (!bellDecode) {

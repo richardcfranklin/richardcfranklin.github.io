@@ -2,9 +2,9 @@
   "baseline": "V5.4 RC3.2 intact pre-consolidation archive",
   "policy": "Conservative retained runtime and fallback assets; no image resizing or re-encoding",
   "original_bytes": 330684889,
-  "canonical_media_bytes": 183587576,
+  "canonical_media_bytes": 192873464,
   "original_files": 299,
-  "canonical_media_files": 188,
+  "canonical_media_files": 223,
   "media": [
     {
       "source": "assets/audio/thirteen_bells.wav",
@@ -1697,6 +1697,246 @@
       "width": 768,
       "height": 1024,
       "mode": "RGB"
+    },
+    {
+      "source": "Celestial_Clock_v0.3_GameDev_Handoff/assets/cabinet.webp",
+      "destination": "assets/props/astronomy/celestial-clock-cabinet.webp",
+      "bytes": 357476,
+      "sha256": "b5291efb3a1944b4426424a1a1b76a4cc18f5c1567a7af8506eca2263bef237d"
+    },
+    {
+      "source": "Celestial_Clock_v0.3_GameDev_Handoff/assets/center.png",
+      "destination": "assets/props/astronomy/celestial-clock-center.png",
+      "bytes": 114583,
+      "sha256": "38505feeae3a627a04c7dccce941e1fcc6e942bb54356c025d9e7a92306a0033"
+    },
+    {
+      "source": "Celestial_Clock_v0.3_GameDev_Handoff/assets/meridian.png",
+      "destination": "assets/props/astronomy/celestial-clock-meridian.png",
+      "bytes": 17299,
+      "sha256": "e925cddc6350b021a77ec83f9c1680044c501e4ad9527ceef8d1ace9b77c1c72"
+    },
+    {
+      "source": "Celestial_Clock_v0.3_GameDev_Handoff/assets/moon-button.webp",
+      "destination": "assets/props/astronomy/celestial-clock-moon-button.webp",
+      "bytes": 32022,
+      "sha256": "ad688934ab03de5b8432760f2d68d29d62a988d37f324aa3fc1bc4f3312621d8"
+    },
+    {
+      "source": "Celestial_Clock_v0.3_GameDev_Handoff/assets/moon-ring.png",
+      "destination": "assets/props/astronomy/celestial-clock-moon-ring.png",
+      "bytes": 790647,
+      "sha256": "29b083add2d7867166d12af214f909afe9383a5bc76d2f46a4459f14061561ff"
+    },
+    {
+      "source": "Celestial_Clock_v0.3_GameDev_Handoff/assets/star-button.webp",
+      "destination": "assets/props/astronomy/celestial-clock-star-button.webp",
+      "bytes": 31282,
+      "sha256": "36dfbc36391b3d6e72254a6f71072e5d0a1e8eed0cb1165c8fc3b1c6c30c34e0"
+    },
+    {
+      "source": "Celestial_Clock_v0.3_GameDev_Handoff/assets/star-ring.png",
+      "destination": "assets/props/astronomy/celestial-clock-star-ring.png",
+      "bytes": 755973,
+      "sha256": "a14c443488c28c89cf67cab4eef3282728a181137606af68be99a05d732e394a"
+    },
+    {
+      "source": "Celestial_Clock_v0.3_GameDev_Handoff/assets/sun-button.webp",
+      "destination": "assets/props/astronomy/celestial-clock-sun-button.webp",
+      "bytes": 33312,
+      "sha256": "144be092459358fbc65302f95861ec6838009c658721369d39900d4b7b4a0911"
+    },
+    {
+      "source": "Celestial_Clock_v0.3_GameDev_Handoff/assets/sun-ring.png",
+      "destination": "assets/props/astronomy/celestial-clock-sun-ring.png",
+      "bytes": 920444,
+      "sha256": "a6036d765a90ffe5ca6b9df1ba5ba1c4658a4a8bb87631305962725237d45a33"
+    },
+    {
+      "source": "Celestial_Clock_v0.3_GameDev_Handoff/assets/xiii.png",
+      "destination": "assets/props/astronomy/celestial-clock-xiii.png",
+      "bytes": 47801,
+      "sha256": "dc17c6da2898c1b35709f10eb95eac95aed3feb27f8111448747c323baf5b1b7"
+    },
+    {
+      "source": "Mara_Christmas_Memory_Playable(3).html embedded PNG",
+      "destination": "assets/props/memory/mara-christmas-comparison.png",
+      "bytes": 3908806,
+      "sha256": "9f244b17f846f88aa60d2c8d777a77c696ad7600e15a788c1736994424c5200b",
+      "width": 1448,
+      "height": 1086
+    },
+    {
+      "source": "Christmas_Catastrophe_v0.4_Integrated_Hall(1).html embedded hall",
+      "destination": "assets/props/witness/hall.webp",
+      "bytes": 538304,
+      "sha256": "04373cf293c3632de9140f8db0a1753901264ce11ca1c9b30e934fba549398a3",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "source": "Christmas_Catastrophe_v0.4_Integrated_Hall(1).html embedded feather",
+      "destination": "assets/props/witness/feather.webp",
+      "bytes": 49348,
+      "sha256": "1d54a7e5938039320143dd7fa7c160473773b75619ae721ac0abc534f87767ed",
+      "width": 520,
+      "height": 249
+    },
+    {
+      "source": "Christmas_Catastrophe_v0.4_Integrated_Hall(1).html embedded mcgonagall",
+      "destination": "assets/props/witness/mcgonagall.webp",
+      "bytes": 82604,
+      "sha256": "cc2aff10c5e605cd3a6a77ee983e8702fa4ca10aab0a2cd7ea429cbb399b828c",
+      "width": 510,
+      "height": 680
+    },
+    {
+      "source": "Christmas_Catastrophe_v0.4_Integrated_Hall(1).html embedded flitwick",
+      "destination": "assets/props/witness/flitwick.webp",
+      "bytes": 137088,
+      "sha256": "1f52eaf8fc67ed6a32b0f08f9624725cdfe8dbc6b4bc3b30081938bea208fc01",
+      "width": 520,
+      "height": 650
+    },
+    {
+      "source": "approved_78c3a006.zip/audio/aud_dumbledore_01.mp3",
+      "destination": "assets/audio/auditions/aud_dumbledore_01.mp3",
+      "bytes": 103278,
+      "sha256": "3d5b659215ef35bf6237d0889be301134706774532bf9d04d09fe71350faef30",
+      "duration_seconds": 6.426
+    },
+    {
+      "source": "approved_78c3a006.zip/audio/aud_dumbledore_02.mp3",
+      "destination": "assets/audio/auditions/aud_dumbledore_02.mp3",
+      "bytes": 17597,
+      "sha256": "e84fcff20f051a2613892f1898c45fe345e750502cf44c3d4adb40535c2a7449",
+      "duration_seconds": 1.071
+    },
+    {
+      "source": "approved_78c3a006.zip/audio/aud_mcgonagall_01.mp3",
+      "destination": "assets/audio/auditions/aud_mcgonagall_01.mp3",
+      "bytes": 36581,
+      "sha256": "3a289ed95d2ad222d6775956dc437cda7fe152bee3fadf4efbcf1ec8fe662df2",
+      "duration_seconds": 1.228
+    },
+    {
+      "source": "approved_78c3a006.zip/audio/aud_mcgonagall_02.mp3",
+      "destination": "assets/audio/auditions/aud_mcgonagall_02.mp3",
+      "bytes": 39331,
+      "sha256": "66e4aebfaa202710dd4f308f8a4af17c4885534e97c8cf689bc0dcc175d3fc1b",
+      "duration_seconds": 2.429
+    },
+    {
+      "source": "approved_78c3a006.zip/audio/aud_sorting_hat_01.mp3",
+      "destination": "assets/audio/auditions/aud_sorting_hat_01.mp3",
+      "bytes": 145910,
+      "sha256": "8d0e2f05a1a290d6733fc44fdf79d484df0d35d07799548ca7d6c1266583db5e",
+      "duration_seconds": 9.091
+    },
+    {
+      "source": "approved_78c3a006.zip/audio/aud_sorting_hat_02.mp3",
+      "destination": "assets/audio/auditions/aud_sorting_hat_02.mp3",
+      "bytes": 167644,
+      "sha256": "7c1ee7d63c68e052a024ddf78aa3eaebe60de1dcf2be618075d2761b3a9f2a9b",
+      "duration_seconds": 10.449
+    },
+    {
+      "source": "approved_78c3a006.zip/audio/aud_peeves_01.mp3",
+      "destination": "assets/audio/auditions/aud_peeves_01.mp3",
+      "bytes": 103278,
+      "sha256": "392f5e224634790f1cc96e71efe3d8e740c1d3067d16aeba91c3a93794ddbd42",
+      "duration_seconds": 6.426
+    },
+    {
+      "source": "approved_78c3a006.zip/audio/aud_peeves_02.mp3",
+      "destination": "assets/audio/auditions/aud_peeves_02.mp3",
+      "bytes": 108712,
+      "sha256": "f4e827725850f958e2903942f44c6b0584940ee81612495bde245cabc4c1c739",
+      "duration_seconds": 6.766
+    },
+    {
+      "source": "approved_78c3a006.zip/audio/aud_flitwick_01.mp3",
+      "destination": "assets/audio/auditions/aud_flitwick_01.mp3",
+      "bytes": 80291,
+      "sha256": "2d69236a0fff0f60a4b7b1b0ea853e892905278ca13cdaf07e6d89d6ee8ac3a3",
+      "duration_seconds": 4.989
+    },
+    {
+      "source": "approved_78c3a006.zip/audio/aud_flitwick_02.mp3",
+      "destination": "assets/audio/auditions/aud_flitwick_02.mp3",
+      "bytes": 84470,
+      "sha256": "5d82244f1b1121e733baae9783d28b9c9f63e6919f7f8f0088df07fd299c4caf",
+      "duration_seconds": 5.251
+    },
+    {
+      "source": "approved_78c3a006.zip/audio/aud_snape_01.mp3",
+      "destination": "assets/audio/auditions/aud_snape_01.mp3",
+      "bytes": 49780,
+      "sha256": "87bf776f57b93f41ff96c6b233060c32e86daa490ed2c35fc121cef2319d72f1",
+      "duration_seconds": 3.082
+    },
+    {
+      "source": "approved_78c3a006.zip/audio/aud_snape_02.mp3",
+      "destination": "assets/audio/auditions/aud_snape_02.mp3",
+      "bytes": 56049,
+      "sha256": "1ef379aeca4ae3d66ec94fc49351416cb843c23406f790be0bcb57faca3d6d91",
+      "duration_seconds": 3.474
+    },
+    {
+      "source": "approved_78c3a006.zip/audio/aud_madam_pince_01.mp3",
+      "destination": "assets/audio/auditions/aud_madam_pince_01.mp3",
+      "bytes": 126684,
+      "sha256": "653c3a8133af1d2cc9f01e6bc2eaedbae895c904911714badb70c29d3f048c0b",
+      "duration_seconds": 7.889
+    },
+    {
+      "source": "approved_78c3a006.zip/audio/aud_madam_pince_02.mp3",
+      "destination": "assets/audio/auditions/aud_madam_pince_02.mp3",
+      "bytes": 77783,
+      "sha256": "7e2fedea4d64d8035829d52525740535e1dfa7af397ed099da96dbd661c41dcc",
+      "duration_seconds": 4.833
+    },
+    {
+      "source": "approved_78c3a006.zip/audio/aud_mara_vale_01.mp3",
+      "destination": "assets/audio/auditions/aud_mara_vale_01.mp3",
+      "bytes": 51034,
+      "sha256": "6203c9cc459ac051f82a5f0b56b126cf4c78ad28bf2991e47740374f8623b0e4",
+      "duration_seconds": 3.161
+    },
+    {
+      "source": "approved_78c3a006.zip/audio/aud_mara_vale_02.mp3",
+      "destination": "assets/audio/auditions/aud_mara_vale_02.mp3",
+      "bytes": 67752,
+      "sha256": "5fc879bbb59220ebe42d3e44609fba13437d4df7d961e3b625508daf0825cc4a",
+      "duration_seconds": 4.206
+    },
+    {
+      "source": "approved_78c3a006.zip/audio/aud_elspeth_01.mp3",
+      "destination": "assets/audio/auditions/aud_elspeth_01.mp3",
+      "bytes": 38077,
+      "sha256": "e51645351a36d8b4be52549169c7ca7963575fb319f43a55a55ac9c1bdf9ecbd",
+      "duration_seconds": 2.351
+    },
+    {
+      "source": "approved_78c3a006.zip/audio/aud_elspeth_02.mp3",
+      "destination": "assets/audio/auditions/aud_elspeth_02.mp3",
+      "bytes": 41838,
+      "sha256": "8f79be8290b769f2ae168e58c31e7259246bd9ab60a7c8e1b5c86b20e7ab3781",
+      "duration_seconds": 2.586
+    },
+    {
+      "source": "approved_78c3a006.zip/audio/aud_the_keeper_01.mp3",
+      "destination": "assets/audio/auditions/aud_the_keeper_01.mp3",
+      "bytes": 24284,
+      "sha256": "c0ee2c910d3a566fb74c5ca329205ca23796e26616c5b489c0f24ef96f54f18c",
+      "duration_seconds": 1.489
+    },
+    {
+      "source": "approved_78c3a006.zip/audio/aud_the_keeper_02.mp3",
+      "destination": "assets/audio/auditions/aud_the_keeper_02.mp3",
+      "bytes": 48526,
+      "sha256": "89d773d29f1c5c73ac06e2005f107e2c041a921be82ed0ef1a8fc4cd34487bbf",
+      "duration_seconds": 3.004
     }
   ],
   "aliases": {

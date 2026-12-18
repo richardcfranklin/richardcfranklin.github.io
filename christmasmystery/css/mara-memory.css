@@ -1,0 +1,21 @@
+/* Responsive original 4:3 comparison; keep all artwork and hotspots together. */
+#maraMemory{position:absolute;inset:0;z-index:2;background:#191e25;color:#f4e5c8;display:flex;flex-direction:column;padding:clamp(8px,1.2vw,18px);gap:5px;overflow:auto;align-items:center;font:clamp(13px,1.5vw,21px) Georgia,serif}
+#maraMemory .maraHeading,#maraMemory .maraFooter{width:min(100%,1500px);display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+#maraMemory .maraHeading{padding-right:52px}
+#maraMemory h2{margin:0;font-size:clamp(19px,2.4vw,32px);color:#ecd29a}
+#maraMemory p{margin:0;text-align:center}
+#maraMemory .maraBoard{display:block;width:min(100%,calc((100dvh - 150px)*4/3));height:auto;max-height:calc(100dvh - 150px);min-height:0;flex:1 1 auto;touch-action:manipulation}
+#maraMemory button{font:inherit;padding:6px 12px;margin:0 3px;min-height:36px}
+#maraMemory .maraFooter{justify-content:center}
+#maraMemory .maraFooter>span{flex:1 1 200px;text-align:center}
+#maraMemory .maraHeading b{color:#f4d58d;white-space:nowrap}
+.maraTarget{fill:transparent;stroke:transparent;cursor:pointer;outline:none}
+.maraTarget:focus-visible{stroke:#fff4d7;stroke-width:3;stroke-dasharray:5 4}
+.maraMark{pointer-events:none}
+.maraMark ellipse{fill:#285e35;fill-opacity:.18;stroke:#baf7a2;stroke-width:3;stroke-dasharray:5 3}
+.maraMark circle{fill:#245c38;stroke:#f6f3d8;stroke-width:2.5}
+.maraMark path{stroke:#fff;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+#maraMemory .maraComplete{color:#baf7a2;font-weight:bold}
+.maraReview .maraRecords{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.maraReview .maraRecords p{background:#e8d9b9;color:#30261c;border:2px solid #b39a71;padding:16px;text-align:left}
+@media(max-width:650px){#maraMemory .maraBoard{width:100%;max-height:none;flex:0 0 auto}.maraReview .maraRecords{grid-template-columns:1fr}}

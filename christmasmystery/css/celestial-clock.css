@@ -1,0 +1,69 @@
+#celestialClock button{font:inherit;cursor:pointer;touch-action:manipulation}
+#celestialClock button:focus-visible,#celestialClock summary:focus-visible{outline:3px solid #fff0b4;outline-offset:4px}
+#celestialClock button:disabled{cursor:default}
+#celestialClock .eyebrow{font:600 10px/1.2 system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#c1a87f}
+#celestialClock .objective{font-size:clamp(14px,1.7vw,19px);margin:0;color:#e5d2aa}
+#celestialClock .board{position:relative;width:100%;aspect-ratio:1204/880;isolation:isolate;overflow:hidden;background:#222c36;border:1px solid #a18959;border-radius:9px 9px 2px 2px;box-shadow:0 8px 30px #0006,inset 0 0 0 2px #cfb27c44}
+#celestialClock .cabinet{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;pointer-events:none}
+#celestialClock .dial{position:absolute;left:49.6678%;top:56.0227%;width:69.7674%;aspect-ratio:1;transform:translate(-50%,-50%) scaleY(.97);pointer-events:none}
+#celestialClock .ring{position:absolute;inset:0;width:100%;height:100%;transform-origin:center;transition:transform .48s cubic-bezier(.25,.75,.23,1);will-change:transform;pointer-events:none}
+#celestialClock .ring.sun{z-index:1}
+#celestialClock .ring.moon{z-index:2}
+#celestialClock .ring.star{z-index:3}
+#celestialClock .center{position:absolute;left:38.095%;top:38.095%;width:23.81%;height:23.81%;z-index:4;pointer-events:none}
+#celestialClock .meridian{position:absolute;left:45.515%;top:8.295%;width:8.472%;height:7.159%;z-index:8;pointer-events:none}
+#celestialClock .alignment{position:absolute;z-index:5;left:50%;border:2px solid #ffe8a4;border-radius:100%;transform:translate(-50%,-50%);opacity:.42;border-style:dashed;box-shadow:none;transition:opacity .24s;pointer-events:none}
+#celestialClock .alignment.on{opacity:1;border-style:solid;box-shadow:0 0 13px 5px #f8d88295,inset 0 0 7px #ffeb9e88}
+#celestialClock .alignment.sun{top:9.762%;width:11.9%;height:11.9%}
+#celestialClock .alignment.moon{top:22.857%;width:10%;height:10%}
+#celestialClock .alignment.star{top:33.69%;width:8.57%;height:8.57%}
+#celestialClock .observation{position:absolute;z-index:9;left:49.67%;top:0.3%;width:24.17%;height:8.5%;transform:translateX(-50%);opacity:0;transition:opacity .9s;pointer-events:none}
+#celestialClock .observation.revealed{opacity:1;filter:drop-shadow(0 0 10px #ffdc8f)}
+#celestialClock .observations{position:absolute;z-index:6;left:49.668%;top:56.02%;width:69.767%;aspect-ratio:1;transform:translate(-50%,-50%) scaleY(.97);pointer-events:none}
+#celestialClock .observation-dot{position:absolute;width:1.7%;aspect-ratio:1;border:1px solid #c6a46f;border-radius:50%;transform:translate(-50%,-50%);opacity:0;background:#2c251e}
+#celestialClock .observations.active .observation-dot{opacity:1}
+#celestialClock .observation-dot.lit{background:#ffeeb6;box-shadow:0 0 10px 4px #ffcc68}
+#celestialClock .controls{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:7px 0 5px}
+#celestialClock .control{position:relative;display:block;overflow:hidden;padding:0;background:#24313c;border:1px solid #b49462;border-radius:8px;box-shadow:0 3px 6px #0008;transition:filter .12s,transform .12s}
+#celestialClock .control img{display:block;width:100%;height:auto;aspect-ratio:2.27;object-fit:cover;pointer-events:none}
+#celestialClock .control:hover:not(:disabled){filter:brightness(1.13)}
+#celestialClock .control:active:not(:disabled){transform:translateY(2px);filter:brightness(.9)}
+#celestialClock .control.moving{box-shadow:0 0 0 2px #ffdf8c,0 0 15px #e8c37677}
+#celestialClock .control.connected{box-shadow:0 0 0 1px #adbbc8,0 0 10px #9fc1de55}
+#celestialClock .control.aligned:after{content:'✓';position:absolute;top:4%;right:4%;font:bold clamp(14px,2vw,22px)/1 system-ui;color:#fdf2ca;background:#233d30;border:1px solid #d6c28a;border-radius:50%;width:1.35em;height:1.35em;display:grid;place-items:center}
+#celestialClock .control:disabled:not(.moving):not(.connected){filter:brightness(.92)}
+#celestialClock .statusline{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:25px;font:500 clamp(11px,1.3vw,14px)/1.35 system-ui,sans-serif;color:#dfd0b0}
+#celestialClock .statusline strong{font-weight:650;color:#f5dca4}
+#celestialClock .statusline span:last-child{text-align:right;white-space:nowrap}
+#celestialClock .tools{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:4px}
+#celestialClock .tool{border:1px solid #8a7654;border-radius:5px;background:#24313c;color:#eadabb;padding:6px 12px;font:500 13px/1.2 system-ui,sans-serif}
+#celestialClock .tool:hover:not(:disabled){background:#384657}
+#celestialClock .tool:disabled{opacity:.45}
+#celestialClock .panel{margin-top:8px;padding:12px 15px;border:1px solid #a58d60;border-radius:6px;background:#222d36;color:#f3e4c7;font-size:16px;line-height:1.45}
+#celestialClock .panel p{margin:5px 0}
+#celestialClock .panel strong{color:#ffe0a0}
+#celestialClock .stage{position:relative}
+#celestialClock .solution{position:absolute;z-index:12;left:7%;right:7%;bottom:2%;margin:0;padding:10px 12px;background:#e8d5aa;color:#382a1c;border:2px solid #957344;box-shadow:0 0 24px #e8ca7344;text-align:center}
+#celestialClock .solution h2{font-size:clamp(17px,2vw,24px);margin:0 0 6px;font-weight:normal}
+#celestialClock .solution p{font-size:clamp(12px,1.5vw,17px);margin:6px 0}
+#celestialClock .solution .date{letter-spacing:.1em;font-weight:bold}
+#celestialClock .solution strong{color:#382a1c}
+#celestialClock [hidden]{display:none!important}
+#celestialClock.no-motion .ring,#celestialClock.no-motion .alignment,#celestialClock.no-motion .observation,#celestialClock.no-motion .control{transition:none!important}
+#celestialClock{color:#f2e6ca;color-scheme:dark;background:#101922ed;border:1px solid #a18959;border-radius:10px;box-shadow:0 8px 35px #0008;width:min(96%,840px,calc((100dvh - 240px)*1.15));min-width:min(96%,340px);max-height:98%;overflow:auto;padding:8px 12px;text-align:center;font-family:Georgia,serif}
+#celestialClock h2{font-size:clamp(21px,2.2vw,30px);line-height:1.1;margin:0 0 4px;font-weight:normal}
+#celestialClock .objective{font-size:clamp(15px,1.6vw,20px);margin:0 0 6px}
+#celestialClock button{margin:0;touch-action:manipulation}
+#celestialClock .controls{margin:6px 0 4px}
+#celestialClock .control img{aspect-ratio:2.27;max-height:83px;object-fit:contain}
+#celestialClock .statusline{font-size:clamp(13px,1.4vw,18px)}
+#celestialClock .tool{min-height:36px;font-size:clamp(13px,1.2vw,16px)}
+#celestialClock .panel{width:auto;max-height:none}
+#celestialClock .solution{font-size:clamp(15px,1.6vw,20px);padding:10px 14px}
+#celestialClock .solution p{font-size:inherit}
+#celestialClock .solution h2{font-size:clamp(20px,2vw,25px)}
+#celestialClock .solution .date{margin-bottom:0}
+#celestialClock .narration{font-size:clamp(14px,1.35vw,18px);margin:5px 0}
+#celestialClock [hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){#celestialClock .ring,#celestialClock .alignment,#celestialClock .observation,#celestialClock .control{transition:none!important}}
+@media(max-width:700px){#celestialClock{width:96%;min-width:0;padding:8px;max-height:98%}#celestialClock .solution{position:relative;left:auto;right:auto;bottom:auto;margin-top:5px}#celestialClock .statusline{flex-wrap:wrap}#celestialClock .controls{gap:4px}#celestialClock .tool{min-height:44px}}

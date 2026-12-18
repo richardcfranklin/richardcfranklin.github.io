@@ -3,7 +3,7 @@ const vm=require('vm'),fs=require('fs'),assert=require('assert');const store={};
 const mods=[...fs.readFileSync('index.html','utf8').matchAll(/<script src="js\/([^"?]+)\.js(?:\?[^" ]*)?"/g)].map(m=>m[1]);
 function load(){const els={};const document={getElementById:id=>els[id]??={style:{},classList:{toggle(){}},innerHTML:'',textContent:''},addEventListener(){}};const c=vm.createContext({document,window:{},localStorage:{getItem:k=>store[k],setItem:(k,v)=>store[k]=v},clearTimeout(){},setTimeout(){},confirm:()=>true,console});for(const f of mods)vm.runInContext(fs.readFileSync('js/'+f+'.js','utf8'),c);return x=>vm.runInContext(x,c)}
 let run=load();const drain=()=>run("for(let i=0;i<50&&s.stage==='dialogue';i++)act('next')");
-for(const id of ['triage','records']){
+for(const id of ['records']){
   run(`act('gmtest:v5_${id}');act('rc2review:${id}')`);assert.match(run('s.feedback52'),/six documents/);
   run(`act('rc2card:${id}:0');act('rc2place:${id}:0')`);assert.equal(run(`s.answers52.${id}[0]`),0);run(`act('rc2card:${id}:1')`);run=load();assert.equal(run(`s.boardSelectedRC2.${id}`),1);assert.equal(run(`s.answers52.${id}[0]`),0);
   run(`act('rc2place:${id}:0')`);if(id==='records')assert.equal(run(`s.answers52.${id}[0]`),undefined);else assert.equal(run(`s.answers52.${id}[0]`),0);

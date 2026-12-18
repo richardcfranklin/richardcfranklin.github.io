@@ -24,7 +24,7 @@ function finishPuzzle52(id, assisted = false) { s.feedback52 = ''; s.reveal52 = 
 } if (id === 'records') {
     evidence(8, 9);
     s.cacheLeadKnown = true;
-    say52([line, 'A2-02-E02-01', 'A2-02-E02-02', s.rapport >= 4 || s.peevesFavor ? 'A2-02-PEE-H' : s.rapport > 0 ? 'A2-02-PEE-N' : 'A2-02-PEE-L'], s.rapport <= 0 && !s.peevesFavor ? 'v5_riddle' : 'v5_passage', 'BG-03');
+    say52([line, 'A2-02-E02-01', 'A2-02-E02-01B', 'A2-02-E02-02', s.rapport >= 4 || s.peevesFavor ? 'A2-02-PEE-H' : s.rapport > 0 ? 'A2-02-PEE-N' : 'A2-02-PEE-L'], s.rapport <= 0 && !s.peevesFavor ? 'v5_riddle' : 'v5_passage', 'BG-03');
 } if (id === 'procedure') {
     evidence(13);
     s.procedureKnown = true;

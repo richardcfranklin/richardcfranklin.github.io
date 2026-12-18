@@ -35,7 +35,7 @@ def main():
         print('\n'.join(errors), file=sys.stderr)
         print('Verification failed; no files were changed.', file=sys.stderr)
         return 1
-    print(f'PASS: {len(expected)} media files and {len(EXTRAS)} supporting asset files match the Windows-fixed RC3.2 baseline. No files changed.')
+    print(f'PASS: {len(expected)} media files and {len(EXTRAS)} supporting asset files match the current asset manifest. No files changed.')
     return 0
 
 if __name__ == '__main__':
